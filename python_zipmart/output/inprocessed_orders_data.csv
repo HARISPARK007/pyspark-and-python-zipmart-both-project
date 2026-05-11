@@ -1,0 +1,77 @@
+order_id,product_id,quantity,order_date,customer_city,payment_mode,order_status
+, P023,2,18-12-2024,Mumbai,upi,Cancelled
+,P015,0,27/12/2024,Delhi,Net Banking,Delivered
+,P011,3,23 February 2025,Chennai,UPI,Returned
+, P009,8,16-Feb-25,Hyderabad,UPI,Delivered
+,P020 ,5,16-12-2024,Pune,DEBIT CARD,Returned
+,P015,,03 February 2025,Bombay,CASH ON DELIVERY,Delivered
+,P013,7,18/12/2024,delhi,CC,Delivered
+,P019,1,02/13/2025,Pune ,UPI,Delivered
+,P017,3,03-12-2024,Pune,Cash on Delivery,Delivered
+,P030,10,26/01/2025,Kolkata,Net Banking,Delivered
+,P021,5,22/02/2025,KOLKATA,Credit Card,Delivered
+,P023,10,Dec 02 2024,Ahmedabad,Debit Card,Returned
+,P036,3,Dec 25 2024,MUMBAI,CASH ON DELIVERY,Delivered
+,P009,2,07 February 2025, Mumbai,Net Banking,Returned
+,P030,2,31 January 2025,Kolkata,Cash on Delivery,Returned
+,P011,9,19-Dec-24,hyderabad,credit card,Delivered
+,P019,10,06 January 2025,Kolkata,UPI,Delivered
+,P-008,7,14-12-2024,Pune,DC,Delivered
+,P039,10,01/25/2025,ahmedabad,Net Banking,Delivered
+,P023 ,1,24-Jan-25,Pune,upi,Delivered
+,P028 ,5,02/25/2025,Bengaluru,CREDIT CARD,Delivered
+,P039,3,21-Jan-25,mumbai,Credit Card,Delivered
+,P021,3,2025-02-08,pune,Cash on Delivery,Delivered
+,P004,0,20-01-2025,Mumbai ,CashonDelivery,Returned
+,P001,7,05-Feb-25,Delhi,UPI,Delivered
+,P001,3,2024-12-22,Delhi,UPI,Delivered
+,P032,10,Dec 07 2024, Mumbai,NetBanking,Delivered
+, P004,6,01/07/2025,AHMEDABAD,Credit Card,Cancelled
+,p014,10,05-Dec-24,Mumbai,cash on delivery,Returned
+,P007,8,17-Feb-25,Delhi,credit card,Delivered
+,P024,4,17-Jan-25,Chennai,UPI,Cancelled
+,P021 ,4,12/26/2024, Mumbai,Cash_on_Delivery,Delivered
+,P036,3,20/01/2025,Hyderabad,Credit Card,Cancelled
+,P037,8,01/19/2025,AHMEDABAD,Debit Card,Returned
+,P018,3,01/29/2025,Chennai,COD,Delivered
+,P038,10,12/18/2024,Kolkata,Cash on Delivery,Cancelled
+,P039,9,05-01-2025,pune,Net Banking,Delivered
+,P016 ,7,26-12-2024,Chennai,Cash on Delivery,Delivered
+,P003,1,14-02-2025,Hyderabad,Cash on Delivery,Returned
+,P008,3,01/06/2025,Bengaluru,Cash on Delivery,Returned
+,P037,5,12/15/2024,Kolkata,Cash on Delivery,Delivered
+,p024,10,28-12-2024,PUNE,Credit Card,Cancelled
+, P021,0,01/28/2025,Kolkata,Debit Card,Cancelled
+,P022,10,04-Dec-24,Delhi,Credit Card,Returned
+,P022,5,12 January 2025, Kolkata,Debit Card,Returned
+,p012,1,27/02/2025,Bengaluru,Debit_Card,Delivered
+,P023,2,28 February 2025,Delhi,upi,Returned
+,P003,8,18-02-2025,Mumbai,NET BANKING,Delivered
+,P011,3,04-Dec-24,Bengaluru,Debit Card,Delivered
+,P019,10,Dec 16 2024,Delhi,cash on delivery,Cancelled
+,P022 ,8,09-Jan-25,HYDERABAD,NetBanking,Cancelled
+,P001,,08-Dec-24,Kolkata,Net Banking,Delivered
+,P004,6,01/09/2025,KOLKATA,UPI,Delivered
+,P017,2,28-02-2025,DELHI,Cash on Delivery,Delivered
+,P024,3,Dec 11 2024,Mumbai,UPI,Returned
+,P004,-2,2025-02-09,Mumbai ,UPI,Delivered
+,P023 ,9,02/06/2025, Ahmedabad,CreditCard,Cancelled
+,P022,5,12 January 2025, Hyderabad,Credit Card,Returned
+,P001,10,Feb 24 2025,CHENNAI,Credit Card,Cancelled
+,P011,4,19-Dec-24,hyderabad,Credit Card,Returned
+,P027,7,26-Feb-25,CHENNAI,Debit Card,Delivered
+,P023,3,Jan 08 2025,kolkata,Credit Card,Cancelled
+,P020,3,02/19/2025,Delhi ,Net Banking,Cancelled
+,P026,4,2024-12-29,Delhi,CC,Delivered
+,P021,7,05/12/2024,Pune,Credit Card,Returned
+,p028,7,05 February 2025,Delhi,U.P.I,Cancelled
+,P014,7,12-Jan-25,Bengaluru,NET BANKING,Delivered
+,P002,9,2025-02-20,Ahmedabad,Cash on Delivery,Delivered
+,P002,2,12/25/2024,Chennai,Cash on Delivery,Delivered
+,P034,4,03-Dec-24,Delhi,UPI,Cancelled
+, P005,1,03 January 2025,Ahmedabad,UPI,Delivered
+,P-006,2,24-Feb-25, Bengaluru,DebitCard,Returned
+,P031,7,15-Feb-25,MUMBAI,Credit Card,Delivered
+,P002,9,2025-02-20,Ahmedabad,Cash on Delivery,Delivered
+,P028,9,08-Jan-25,mumbai,CREDIT CARD,Delivered
+,P015,10,27-12-2024, Kolkata,COD,Returned

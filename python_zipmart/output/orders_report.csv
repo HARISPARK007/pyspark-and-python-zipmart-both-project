@@ -1,0 +1,2001 @@
+order_id,product_id,quantity,order_date,customer_city,payment_mode,order_status,product_name,category,unit_price,total_cost
+ORD2263,P009,1.0,2025-02-10,Delhi,Cash On Delivery,Delivered,Amul Cheese Slices 200g,Dairy,135.0,135.0
+ORD1298,P003,10.0,2024-12-25,Pune,Cash On Delivery,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,1350.0
+ORD1060,P002,8.0,2025-05-02,Pune,Net Banking,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,2200.0
+ORD2697,P002,9.0,2024-12-13,Ahmedabad,Cash On Delivery,Delivered,Aashirvaad Atta 5kg,Staples,275.0,2475.0
+ORD1744,P008,2.0,2024-12-07,Mumbai,Net Banking,Delivered,Mother Dairy Curd 400g,Dairy,48.0,96.0
+ORD2544,P033,3.0,2025-01-05,Ahmedabad,Cash On Delivery,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,387.0
+ORD1977,P002,1.0,2024-12-13,Delhi,UPI,Delivered,Aashirvaad Atta 5kg,Staples,275.0,275.0
+ORD1353,P034,7.0,2025-01-29,Mumbai,Debit Card,Delivered,Dettol Handwash 250ml,Personal Care,89.0,623.0
+ORD2432,P033,2.0,2025-01-22,Delhi,Net Banking,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,258.0
+ORD2402,P007,1.0,2024-12-18,Bangalore,Net Banking,Cancelled,Amul Butter 500g,Dairy,285.0,285.0
+ORD1690,P035,9.0,2024-12-18,Chennai,Cash On Delivery,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,945.0
+ORD1944,P013,1.0,2025-02-28,Hyderabad,Cash On Delivery,Delivered,Britannia Good Day 120g,Snacks,30.0,30.0
+ORD2729,P011,4.0,2025-01-18,Mumbai,UPI,Delivered,Lay's Classic Salted 26g,Snacks,20.0,80.0
+ORD2996,P022,2.0,2024-12-09,Ahmedabad,Cash On Delivery,Delivered,Onion 1kg,Vegetables,28.0,56.0
+ORD2182,P037,8.0,2025-01-23,Bangalore,Net Banking,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,440.0
+ORD1856,P006,8.0,2024-12-20,Chennai,Debit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,544.0
+ORD1088,P013,10.0,2025-01-05,Hyderabad,Cash On Delivery,Returned,Britannia Good Day 120g,Snacks,30.0,300.0
+ORD2625,P018,5.0,2025-02-24,Bangalore,Credit Card,Cancelled,Red Bull 250ml,Beverages,125.0,625.0
+ORD2762,P021,4.0,2024-05-12,Delhi,Net Banking,Cancelled,Tomato 1kg,Vegetables,35.0,140.0
+ORD2692,P012,0.0,2024-12-07,Hyderabad,UPI,Returned,Bingo Mad Angles 90g,Snacks,35.0,0.0
+ORD1036,P015,8.0,2025-02-09,Ahmedabad,Credit Card,Cancelled,Parle-G Biscuits 800g,Snacks,65.0,520.0
+ORD2385,P021,2.0,2025-02-14,Ahmedabad,Debit Card,Returned,Tomato 1kg,Vegetables,35.0,70.0
+ORD2523,P023,5.0,2025-01-26,Kolkata,Net Banking,Delivered,Potato 1kg,Vegetables,25.0,125.0
+ORD2151,P029,2.0,2025-02-03,Ahmedabad,Debit Card,Returned,Colin Glass Cleaner 500ml,Household,95.0,190.0
+ORD2400,P003,2.0,2025-02-23,Ahmedabad,Cash On Delivery,Returned,Fortune Sunflower Oil 1L,Staples,135.0,270.0
+ORD1732,P036,4.0,2025-01-23,Kolkata,Debit Card,Returned,Maggi Noodles 70g,Ready to Cook,14.0,56.0
+MISSING_ORDER_ID,P023,2.0,2024-12-18,Mumbai,UPI,Cancelled,Potato 1kg,Vegetables,25.0,50.0
+ORD1066,P006,5.0,2025-02-22,Bangalore,UPI,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,340.0
+ORD1938,P001,9.0,2024-12-25,Chennai,Net Banking,Cancelled,Tata Salt 1kg,Staples,22.0,198.0
+ORD1035,P002,8.0,2025-01-01,Delhi,Cash On Delivery,Delivered,Aashirvaad Atta 5kg,Staples,275.0,2200.0
+ORD2886,P040,9.0,2024-12-01,Bangalore,Cash On Delivery,Cancelled,Haldiram Dal Makhani 300g,Ready to Cook,85.0,765.0
+ORD2600,P101,2.0,2025-01-27,Ahmedabad,Credit Card,Delivered,,,,
+ORD2005,P006,8.0,2025-01-26,Pune,UPI,Returned,Amul Full Cream Milk 1L,Dairy,68.0,544.0
+ORD1451,P016,8.0,2025-01-17,Delhi,Credit Card,Returned,Coca-Cola 750ml,Beverages,40.0,320.0
+ORD1126,P018,7.0,2025-02-19,Chennai,Debit Card,Delivered,Red Bull 250ml,Beverages,125.0,875.0
+ORD1745,P036,4.0,2025-01-04,Ahmedabad,Credit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,56.0
+ORD2634,P013,6.0,2025-02-07,Bangalore,UPI,Delivered,Britannia Good Day 120g,Snacks,30.0,180.0
+ORD1963,P018,5.0,2024-12-24,Pune,Credit Card,Returned,Red Bull 250ml,Beverages,125.0,625.0
+ORD1458,P026,2.0,2025-01-31,Mumbai,Credit Card,Cancelled,Surf Excel 1kg,Household,195.0,390.0
+ORD2742,P029,2.0,2025-01-02,Chennai,Credit Card,Delivered,Colin Glass Cleaner 500ml,Household,95.0,190.0
+ORD2338,P026,10.0,2024-12-28,Delhi,Net Banking,Returned,Surf Excel 1kg,Household,195.0,1950.0
+ORD2590,P032,5.0,2025-01-03,Chennai,UPI,Returned,Head & Shoulders 340ml,Personal Care,299.0,1495.0
+ORD2358,P039,3.0,2025-02-22,Hyderabad,Credit Card,Cancelled,Sunfeast Yippee Noodles,Ready to Cook,14.0,42.0
+ORD2249,P039,9.0,2024-12-18,Mumbai,Credit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,126.0
+MISSING_ORDER_ID,P015,0.0,2024-12-27,Delhi,Net Banking,Delivered,Parle-G Biscuits 800g,Snacks,65.0,0.0
+ORD2431,P016,9.0,2025-01-25,Hyderabad,Credit Card,Delivered,Coca-Cola 750ml,Beverages,40.0,360.0
+ORD2889,P016,0.0,2024-12-10,Mumbai,Debit Card,Delivered,Coca-Cola 750ml,Beverages,40.0,0.0
+ORD1279,P039,10.0,2025-07-01,Ahmedabad,Credit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,140.0
+ORD1567,P007,2.0,2025-01-12,Chennai,UPI,Cancelled,Amul Butter 500g,Dairy,285.0,570.0
+MISSING_ORDER_ID,P011,3.0,2025-02-23,Chennai,UPI,Returned,Lay's Classic Salted 26g,Snacks,20.0,60.0
+ORD1896,P012,8.0,2025-10-02,Hyderabad,Credit Card,Cancelled,Bingo Mad Angles 90g,Snacks,35.0,280.0
+ORD2257,P011,6.0,2025-02-27,Hyderabad,Debit Card,Cancelled,Lay's Classic Salted 26g,Snacks,20.0,120.0
+ORD2966,P022,10.0,2024-12-19,Kolkata,Net Banking,Returned,Onion 1kg,Vegetables,28.0,280.0
+ORD2914,P021,4.0,2025-01-10,Hyderabad,UPI,Delivered,Tomato 1kg,Vegetables,35.0,140.0
+MISSING_ORDER_ID,P009,8.0,2025-02-16,Hyderabad,UPI,Delivered,Amul Cheese Slices 200g,Dairy,135.0,1080.0
+ORD1828,P036,4.0,2025-02-11,Bangalore,Credit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,56.0
+ORD1727,P017,4.0,2025-02-02,Kolkata,Net Banking,Returned,Tropicana Orange 1L,Beverages,120.0,480.0
+ORD1737,P014,2.0,2025-02-28,Bangalore,Credit Card,Delivered,Haldiram Bhujia 200g,Snacks,80.0,160.0
+ORD2855,P012,3.0,2025-02-09,Hyderabad,Net Banking,Delivered,Bingo Mad Angles 90g,Snacks,35.0,105.0
+ORD1003,P004,10.0,2025-01-18,Delhi,Debit Card,Returned,India Gate Basmati 1kg,Staples,110.0,1100.0
+ORD2277,P006,1.0,2025-02-15,Pune,Cash On Delivery,Returned,Amul Full Cream Milk 1L,Dairy,68.0,68.0
+ORD1747,P009,8.0,2024-12-10,Bangalore,UPI,Delivered,Amul Cheese Slices 200g,Dairy,135.0,1080.0
+ORD2739,P001,2.0,2025-01-11,Bangalore,Credit Card,Delivered,Tata Salt 1kg,Staples,22.0,44.0
+ORD1127,P035,6.0,2025-01-10,Pune,Cash On Delivery,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,630.0
+ORD2034,P011,7.0,2024-12-21,Mumbai,Debit Card,Cancelled,Lay's Classic Salted 26g,Snacks,20.0,140.0
+ORD1561,P014,4.0,2025-02-28,Mumbai,UPI,Delivered,Haldiram Bhujia 200g,Snacks,80.0,320.0
+ORD2877,P028,6.0,2024-08-12,Chennai,Debit Card,Delivered,Harpic Power Plus 500ml,Household,115.0,690.0
+ORD2527,P009,6.0,2025-02-24,Kolkata,Credit Card,Delivered,Amul Cheese Slices 200g,Dairy,135.0,810.0
+ORD2332,P036,10.0,2025-01-12,Ahmedabad,Debit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,140.0
+ORD1890,P019,4.0,2025-02-21,Chennai,Debit Card,Returned,Tata Tea Premium 500g,Beverages,220.0,880.0
+ORD1564,P008,1.0,2025-02-05,Chennai,Credit Card,Returned,Mother Dairy Curd 400g,Dairy,48.0,48.0
+ORD2943,P005,1.0,2025-01-01,Kolkata,Cash On Delivery,Delivered,Toor Dal 500g,Staples,68.0,68.0
+ORD1678,P035,7.0,2025-01-20,Bangalore,Cash On Delivery,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,735.0
+ORD1204,P018,1.0,2025-02-15,Delhi,Net Banking,Returned,Red Bull 250ml,Beverages,125.0,125.0
+ORD2019,P002,7.0,2025-02-27,Bangalore,Credit Card,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1925.0
+MISSING_ORDER_ID,P020,5.0,2024-12-16,Pune,Debit Card,Returned,Nescafe Classic 50g,Beverages,185.0,925.0
+ORD2046,P008,5.0,2025-11-01,Hyderabad,Net Banking,Delivered,Mother Dairy Curd 400g,Dairy,48.0,240.0
+ORD2220,P012,2.0,2025-02-13,Hyderabad,Credit Card,Delivered,Bingo Mad Angles 90g,Snacks,35.0,70.0
+ORD1499,P001,4.0,2025-01-20,Chennai,Debit Card,Delivered,Tata Salt 1kg,Staples,22.0,88.0
+ORD1325,P003,9.0,2025-02-23,Ahmedabad,Net Banking,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,1215.0
+ORD1118,P022,2.0,2025-02-25,Ahmedabad,Debit Card,Delivered,Onion 1kg,Vegetables,28.0,56.0
+ORD2063,P030,4.0,2024-12-23,Bangalore,Net Banking,Returned,Lizol Disinfectant 1L,Household,175.0,700.0
+ORD1361,P036,9.0,2024-12-30,Mumbai,Cash On Delivery,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,126.0
+ORD2670,P008,1.0,2024-12-24,Mumbai,Net Banking,Delivered,Mother Dairy Curd 400g,Dairy,48.0,48.0
+ORD2074,P015,10.0,2024-12-25,Kolkata,Credit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,650.0
+ORD2719,P034,4.0,2025-01-12,Pune,Debit Card,Cancelled,Dettol Handwash 250ml,Personal Care,89.0,356.0
+ORD1687,P027,3.0,2024-12-19,Delhi,Debit Card,Returned,Vim Dishwash Bar 200g,Household,35.0,105.0
+ORD2079,P030,3.0,2024-12-08,Kolkata,Cash On Delivery,Returned,Lizol Disinfectant 1L,Household,175.0,525.0
+ORD2043,P015,5.0,2025-02-20,Bangalore,Credit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,325.0
+ORD1939,P036,9.0,2025-01-21,Chennai,Credit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,126.0
+ORD2427,P004,7.0,2025-01-30,Ahmedabad,Credit Card,Returned,India Gate Basmati 1kg,Staples,110.0,770.0
+ORD2820,P002,4.0,2025-01-21,Kolkata,Net Banking,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1100.0
+ORD1993,P002,8.0,2025-01-03,Pune,Cash On Delivery,Delivered,Aashirvaad Atta 5kg,Staples,275.0,2200.0
+ORD2016,P023,1.0,2024-12-01,Mumbai,Net Banking,Delivered,Potato 1kg,Vegetables,25.0,25.0
+ORD2827,P036,9.0,2024-12-01,Hyderabad,UPI,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,126.0
+ORD2134,P034,10.0,2024-12-18,Hyderabad,UPI,Delivered,Dettol Handwash 250ml,Personal Care,89.0,890.0
+ORD2627,P031,9.0,2025-02-09,Hyderabad,Credit Card,Delivered,Dove Soap 100g,Personal Care,55.0,495.0
+ORD2792,P039,2.0,2025-02-15,Bangalore,Credit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,28.0
+ORD1316,P023,1.0,2025-02-26,Mumbai,Credit Card,Delivered,Potato 1kg,Vegetables,25.0,25.0
+ORD2320,P006,0.0,2024-12-01,Delhi,Credit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,0.0
+ORD1797,P032,2.0,2025-01-16,Hyderabad,Cash On Delivery,Delivered,Head & Shoulders 340ml,Personal Care,299.0,598.0
+ORD2244,P005,5.0,2025-01-02,Mumbai,UPI,Cancelled,Toor Dal 500g,Staples,68.0,340.0
+ORD1141,P024,5.0,2025-01-30,Ahmedabad,Credit Card,Cancelled,Spinach 250g,Vegetables,20.0,100.0
+ORD1299,P031,3.0,2025-02-21,Kolkata,Debit Card,Returned,Dove Soap 100g,Personal Care,55.0,165.0
+ORD1583,P035,7.0,2025-01-20,Hyderabad,Debit Card,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,735.0
+ORD2101,P032,8.0,2025-01-21,Hyderabad,Credit Card,Delivered,Head & Shoulders 340ml,Personal Care,299.0,2392.0
+ORD1396,P036,8.0,2025-02-05,Bangalore,Credit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,112.0
+ORD1537,P037,7.0,2024-12-20,Mumbai,Net Banking,Returned,MTR Upma Mix 200g,Ready to Cook,55.0,385.0
+ORD1735,P011,10.0,2025-01-28,Ahmedabad,UPI,Returned,Lay's Classic Salted 26g,Snacks,20.0,200.0
+ORD1885,P023,1.0,2024-12-02,Hyderabad,Credit Card,Delivered,Potato 1kg,Vegetables,25.0,25.0
+ORD1634,P024,9.0,2025-02-28,Mumbai,Net Banking,Delivered,Spinach 250g,Vegetables,20.0,180.0
+ORD2786,P037,9.0,2025-01-23,Delhi,Debit Card,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,495.0
+ORD1874,P009,1.0,2025-02-11,Ahmedabad,UPI,Returned,Amul Cheese Slices 200g,Dairy,135.0,135.0
+ORD2572,P036,4.0,2025-02-15,Bangalore,UPI,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,56.0
+ORD2384,P023,1.0,2025-01-06,Ahmedabad,UPI,Cancelled,Potato 1kg,Vegetables,25.0,25.0
+ORD2921,P040,6.0,2024-12-02,Chennai,UPI,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,510.0
+ORD1515,P023,1.0,2025-01-27,Pune,Net Banking,Delivered,Potato 1kg,Vegetables,25.0,25.0
+ORD2606,P025,3.0,2025-01-26,Mumbai,Cash On Delivery,Delivered,Capsicum 500g,Vegetables,45.0,135.0
+ORD1121,P019,8.0,2024-12-16,Hyderabad,Credit Card,Delivered,Tata Tea Premium 500g,Beverages,220.0,1760.0
+ORD2796,P025,6.0,2025-02-28,Ahmedabad,UPI,Delivered,Capsicum 500g,Vegetables,45.0,270.0
+ORD1551,P027,10.0,2025-02-13,Ahmedabad,UPI,Returned,Vim Dishwash Bar 200g,Household,35.0,350.0
+ORD1787,P021,10.0,2025-02-25,Chennai,Net Banking,Delivered,Tomato 1kg,Vegetables,35.0,350.0
+ORD2746,P039,2.0,2025-01-21,Pune,Debit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,28.0
+ORD2932,P035,10.0,2025-02-13,Mumbai,UPI,Returned,Himalaya Face Wash 100ml,Personal Care,105.0,1050.0
+ORD2549,P036,6.0,2025-01-07,Delhi,Debit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,84.0
+ORD1887,P039,2.0,2025-01-04,Chennai,UPI,Cancelled,Sunfeast Yippee Noodles,Ready to Cook,14.0,28.0
+ORD1437,P003,4.0,2025-01-08,Pune,Cash On Delivery,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,540.0
+ORD2592,P023,8.0,2024-12-06,Chennai,Cash On Delivery,Returned,Potato 1kg,Vegetables,25.0,200.0
+ORD1749,P016,10.0,2025-01-15,Chennai,Debit Card,Returned,Coca-Cola 750ml,Beverages,40.0,400.0
+ORD2136,P007,1.0,2024-12-13,Ahmedabad,Net Banking,Cancelled,Amul Butter 500g,Dairy,285.0,285.0
+ORD1293,P023,9.0,2025-02-13,Mumbai,UPI,Delivered,Potato 1kg,Vegetables,25.0,225.0
+ORD2499,P037,10.0,2025-01-30,Kolkata,UPI,Cancelled,MTR Upma Mix 200g,Ready to Cook,55.0,550.0
+ORD1544,P022,8.0,2025-02-20,Kolkata,Cash On Delivery,Cancelled,Onion 1kg,Vegetables,28.0,224.0
+ORD1174,P021,9.0,2025-01-22,Delhi,UPI,Delivered,Tomato 1kg,Vegetables,35.0,315.0
+ORD2924,P021,10.0,2024-12-30,Hyderabad,Net Banking,Delivered,Tomato 1kg,Vegetables,35.0,350.0
+ORD1177,P015,4.0,2025-02-22,Bangalore,Debit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,260.0
+ORD2447,P009,5.0,2025-02-11,Hyderabad,Cash On Delivery,Returned,Amul Cheese Slices 200g,Dairy,135.0,675.0
+ORD1998,P001,10.0,2025-01-09,Bangalore,Debit Card,Cancelled,Tata Salt 1kg,Staples,22.0,220.0
+ORD2557,P018,3.0,2025-02-16,Delhi,Cash On Delivery,Delivered,Red Bull 250ml,Beverages,125.0,375.0
+ORD1724,P025,3.0,2025-01-18,Pune,Cash On Delivery,Returned,Capsicum 500g,Vegetables,45.0,135.0
+ORD2585,P002,6.0,2025-01-22,Kolkata,UPI,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1650.0
+ORD2685,P039,6.0,2025-02-15,Chennai,Cash On Delivery,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,84.0
+ORD2563,P004,8.0,2025-02-16,Hyderabad,Net Banking,Delivered,India Gate Basmati 1kg,Staples,110.0,880.0
+ORD1393,P025,1.0,2025-01-15,Delhi,Credit Card,Delivered,Capsicum 500g,Vegetables,45.0,45.0
+ORD1792,P040,1.0,2025-01-02,Mumbai,Debit Card,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,85.0
+MISSING_ORDER_ID,P015,0.0,2025-02-03,Mumbai,Cash On Delivery,Delivered,Parle-G Biscuits 800g,Snacks,65.0,0.0
+ORD1685,P020,5.0,2025-02-15,Bangalore,Cash On Delivery,Delivered,Nescafe Classic 50g,Beverages,185.0,925.0
+MISSING_ORDER_ID,P013,7.0,2024-12-18,Delhi,Credit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,210.0
+ORD2419,P022,8.0,2025-01-10,Kolkata,Credit Card,Delivered,Onion 1kg,Vegetables,28.0,224.0
+MISSING_ORDER_ID,P019,1.0,2025-02-13,Pune,UPI,Delivered,Tata Tea Premium 500g,Beverages,220.0,220.0
+ORD2069,P015,2.0,2024-12-07,Hyderabad,Credit Card,Returned,Parle-G Biscuits 800g,Snacks,65.0,130.0
+ORD1667,P002,6.0,2025-01-24,Mumbai,Debit Card,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1650.0
+ORD1065,P033,3.0,2025-01-19,Bangalore,Cash On Delivery,Returned,Colgate Strong Teeth 300g,Personal Care,129.0,387.0
+ORD1703,P016,6.0,2024-12-18,Delhi,Net Banking,Delivered,Coca-Cola 750ml,Beverages,40.0,240.0
+ORD2239,P036,4.0,2024-12-14,Pune,UPI,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,56.0
+ORD2227,P015,1.0,2024-12-17,Bangalore,UPI,Delivered,Parle-G Biscuits 800g,Snacks,65.0,65.0
+ORD2334,P019,1.0,2024-12-10,Chennai,Cash On Delivery,Returned,Tata Tea Premium 500g,Beverages,220.0,220.0
+ORD1658,P034,5.0,2024-12-16,Chennai,Debit Card,Delivered,Dettol Handwash 250ml,Personal Care,89.0,445.0
+ORD2514,P039,6.0,2024-12-20,Kolkata,Credit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,84.0
+ORD2705,P011,1.0,2024-12-26,Delhi,Net Banking,Delivered,Lay's Classic Salted 26g,Snacks,20.0,20.0
+ORD1858,P015,8.0,2025-02-20,Delhi,Net Banking,Returned,Parle-G Biscuits 800g,Snacks,65.0,520.0
+ORD1975,P021,8.0,2024-12-21,Kolkata,Net Banking,Delivered,Tomato 1kg,Vegetables,35.0,280.0
+ORD1592,P006,5.0,2024-12-09,Kolkata,Debit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,340.0
+ORD1902,P002,9.0,2024-10-12,Delhi,Net Banking,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,2475.0
+ORD1595,P021,2.0,2025-02-01,Ahmedabad,Cash On Delivery,Delivered,Tomato 1kg,Vegetables,35.0,70.0
+ORD2014,P025,4.0,2025-02-14,Chennai,Debit Card,Delivered,Capsicum 500g,Vegetables,45.0,180.0
+ORD1654,P037,7.0,2024-12-30,Chennai,UPI,Returned,MTR Upma Mix 200g,Ready to Cook,55.0,385.0
+ORD2546,P013,10.0,2024-12-20,Kolkata,UPI,Cancelled,Britannia Good Day 120g,Snacks,30.0,300.0
+ORD2769,P006,6.0,2024-12-09,Kolkata,Net Banking,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,408.0
+ORD2909,P015,0.0,2024-12-16,Hyderabad,UPI,Delivered,Parle-G Biscuits 800g,Snacks,65.0,0.0
+ORD1920,P018,6.0,2025-02-09,Ahmedabad,UPI,Cancelled,Red Bull 250ml,Beverages,125.0,750.0
+ORD2817,P011,6.0,2025-01-25,Bangalore,UPI,Delivered,Lay's Classic Salted 26g,Snacks,20.0,120.0
+ORD2351,P028,2.0,2025-01-22,Bangalore,Credit Card,Cancelled,Harpic Power Plus 500ml,Household,115.0,230.0
+ORD2071,P010,8.0,2024-12-04,Hyderabad,Net Banking,Delivered,Nandini Paneer 200g,Dairy,90.0,720.0
+ORD1476,P018,5.0,2025-01-19,Chennai,Cash On Delivery,Cancelled,Red Bull 250ml,Beverages,125.0,625.0
+ORD2448,P006,4.0,2025-02-21,Mumbai,UPI,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,272.0
+ORD2271,P037,0.0,2025-01-18,Chennai,Net Banking,Cancelled,MTR Upma Mix 200g,Ready to Cook,55.0,0.0
+ORD1418,P028,2.0,2025-01-14,Mumbai,Debit Card,Cancelled,Harpic Power Plus 500ml,Household,115.0,230.0
+ORD2029,P015,4.0,2025-02-28,Chennai,Debit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,260.0
+ORD1185,P099,7.0,2025-02-17,Hyderabad,Cash On Delivery,Delivered,,,,
+ORD1502,P003,3.0,2024-12-21,Hyderabad,Net Banking,Cancelled,Fortune Sunflower Oil 1L,Staples,135.0,405.0
+ORD1772,P025,10.0,2025-02-21,Ahmedabad,Credit Card,Returned,Capsicum 500g,Vegetables,45.0,450.0
+ORD2913,P038,1.0,2025-03-01,Bangalore,Credit Card,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,40.0
+ORD2650,P017,6.0,2024-12-01,Ahmedabad,Cash On Delivery,Returned,Tropicana Orange 1L,Beverages,120.0,720.0
+ORD1569,P037,1.0,2025-01-18,Pune,UPI,Cancelled,MTR Upma Mix 200g,Ready to Cook,55.0,55.0
+ORD1405,P022,7.0,2025-01-11,Delhi,Cash On Delivery,Delivered,Onion 1kg,Vegetables,28.0,196.0
+ORD2936,P036,9.0,2024-12-23,Kolkata,UPI,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,126.0
+ORD2920,P008,7.0,2025-01-17,Mumbai,Net Banking,Delivered,Mother Dairy Curd 400g,Dairy,48.0,336.0
+ORD2272,P036,1.0,2025-02-01,Ahmedabad,Debit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,14.0
+ORD1865,P015,1.0,2025-02-27,Bangalore,Debit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,65.0
+ORD1719,P039,10.0,2024-12-25,Kolkata,UPI,Returned,Sunfeast Yippee Noodles,Ready to Cook,14.0,140.0
+ORD1364,P012,7.0,2025-02-12,Delhi,UPI,Cancelled,Bingo Mad Angles 90g,Snacks,35.0,245.0
+ORD2926,P025,8.0,2025-02-07,Hyderabad,Credit Card,Delivered,Capsicum 500g,Vegetables,45.0,360.0
+ORD2947,P027,6.0,2025-02-12,Chennai,UPI,Cancelled,Vim Dishwash Bar 200g,Household,35.0,210.0
+ORD2807,P033,6.0,2025-01-01,Ahmedabad,Debit Card,Cancelled,Colgate Strong Teeth 300g,Personal Care,129.0,774.0
+ORD1615,P023,2.0,2025-02-14,Delhi,Cash On Delivery,Returned,Potato 1kg,Vegetables,25.0,50.0
+ORD1891,P012,2.0,2025-04-02,Ahmedabad,Cash On Delivery,Delivered,Bingo Mad Angles 90g,Snacks,35.0,70.0
+ORD1238,P014,1.0,2025-01-17,Kolkata,Debit Card,Delivered,Haldiram Bhujia 200g,Snacks,80.0,80.0
+ORD1972,P040,7.0,2024-12-17,Pune,Credit Card,Returned,Haldiram Dal Makhani 300g,Ready to Cook,85.0,595.0
+MISSING_ORDER_ID,P017,3.0,2024-12-03,Pune,Cash On Delivery,Delivered,Tropicana Orange 1L,Beverages,120.0,360.0
+ORD1839,P021,3.0,2024-12-14,Mumbai,Debit Card,Delivered,Tomato 1kg,Vegetables,35.0,105.0
+ORD2655,P001,3.0,2024-12-28,Mumbai,Net Banking,Delivered,Tata Salt 1kg,Staples,22.0,66.0
+ORD2317,P007,6.0,2024-12-24,Mumbai,Net Banking,Delivered,Amul Butter 500g,Dairy,285.0,1710.0
+ORD1210,P013,2.0,2025-01-02,Delhi,Net Banking,Cancelled,Britannia Good Day 120g,Snacks,30.0,60.0
+ORD2683,P016,9.0,2025-03-02,Ahmedabad,UPI,Returned,Coca-Cola 750ml,Beverages,40.0,360.0
+ORD1767,P037,10.0,2024-12-09,Ahmedabad,Cash On Delivery,Returned,MTR Upma Mix 200g,Ready to Cook,55.0,550.0
+ORD1769,P028,7.0,2024-12-31,Delhi,Credit Card,Cancelled,Harpic Power Plus 500ml,Household,115.0,805.0
+ORD1780,P036,4.0,2025-02-07,Mumbai,UPI,Returned,Maggi Noodles 70g,Ready to Cook,14.0,56.0
+ORD2056,P020,7.0,2025-11-01,Mumbai,Cash On Delivery,Delivered,Nescafe Classic 50g,Beverages,185.0,1295.0
+ORD1994,P013,7.0,2025-01-29,Ahmedabad,Debit Card,Returned,Britannia Good Day 120g,Snacks,30.0,210.0
+ORD2726,P005,1.0,2025-01-10,Kolkata,Credit Card,Delivered,Toor Dal 500g,Staples,68.0,68.0
+ORD1871,P008,2.0,2025-02-15,Chennai,Debit Card,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,96.0
+ORD1881,P008,3.0,2025-01-17,Pune,Debit Card,Delivered,Mother Dairy Curd 400g,Dairy,48.0,144.0
+ORD1093,P027,1.0,2025-02-03,Pune,UPI,Delivered,Vim Dishwash Bar 200g,Household,35.0,35.0
+ORD2656,P007,10.0,2025-01-28,Pune,Net Banking,Delivered,Amul Butter 500g,Dairy,285.0,2850.0
+ORD1027,P036,8.0,2025-01-30,Hyderabad,Credit Card,Returned,Maggi Noodles 70g,Ready to Cook,14.0,112.0
+ORD1623,P022,1.0,2024-12-06,Delhi,Credit Card,Delivered,Onion 1kg,Vegetables,28.0,28.0
+ORD1120,P036,2.0,2025-01-26,Delhi,Debit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,28.0
+ORD2410,P009,2.0,2025-01-01,Hyderabad,Cash On Delivery,Delivered,Amul Cheese Slices 200g,Dairy,135.0,270.0
+ORD2416,P036,3.0,2024-12-25,Ahmedabad,Cash On Delivery,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,42.0
+ORD1096,P033,3.0,2024-12-31,Delhi,Credit Card,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,387.0
+ORD1226,P008,6.0,2025-01-10,Pune,Net Banking,Delivered,Mother Dairy Curd 400g,Dairy,48.0,288.0
+ORD2295,P101,6.0,2025-02-14,Kolkata,Cash On Delivery,Returned,,,,
+ORD2310,P025,2.0,2024-12-01,Ahmedabad,Debit Card,Returned,Capsicum 500g,Vegetables,45.0,90.0
+ORD1805,P022,3.0,2025-02-17,Pune,UPI,Delivered,Onion 1kg,Vegetables,28.0,84.0
+MISSING_ORDER_ID,P030,10.0,2025-01-26,Kolkata,Net Banking,Delivered,Lizol Disinfectant 1L,Household,175.0,1750.0
+ORD2919,P003,3.0,2025-08-02,Delhi,Debit Card,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,405.0
+ORD1033,P012,3.0,2024-12-31,Chennai,Credit Card,Returned,Bingo Mad Angles 90g,Snacks,35.0,105.0
+ORD2518,P027,7.0,2024-12-23,Hyderabad,Credit Card,Delivered,Vim Dishwash Bar 200g,Household,35.0,245.0
+MISSING_ORDER_ID,P021,5.0,2025-02-22,Kolkata,Credit Card,Delivered,Tomato 1kg,Vegetables,35.0,175.0
+ORD1272,P006,8.0,2025-01-30,Ahmedabad,Credit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,544.0
+ORD1278,P019,10.0,2024-12-23,Bangalore,Credit Card,Delivered,Tata Tea Premium 500g,Beverages,220.0,2200.0
+ORD1759,P005,9.0,2025-02-24,Mumbai,Cash On Delivery,Returned,Toor Dal 500g,Staples,68.0,612.0
+ORD2253,P016,0.0,2025-02-03,Pune,Cash On Delivery,Returned,Coca-Cola 750ml,Beverages,40.0,0.0
+ORD2636,P035,8.0,2024-12-13,Mumbai,UPI,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,840.0
+ORD2242,P033,7.0,2025-01-26,Chennai,Cash On Delivery,Returned,Colgate Strong Teeth 300g,Personal Care,129.0,903.0
+ORD1287,P021,3.0,2025-01-15,Delhi,Debit Card,Delivered,Tomato 1kg,Vegetables,35.0,105.0
+ORD2927,P031,9.0,2025-01-16,Chennai,Credit Card,Delivered,Dove Soap 100g,Personal Care,55.0,495.0
+ORD2700,P006,0.0,2025-01-23,Ahmedabad,Debit Card,Returned,Amul Full Cream Milk 1L,Dairy,68.0,0.0
+ORD2422,P003,0.0,2025-01-07,Delhi,Debit Card,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,0.0
+MISSING_ORDER_ID,P023,10.0,2024-12-02,Ahmedabad,Debit Card,Returned,Potato 1kg,Vegetables,25.0,250.0
+ORD2840,P026,9.0,2025-02-23,Kolkata,Cash On Delivery,Delivered,Surf Excel 1kg,Household,195.0,1755.0
+ORD2539,P034,8.0,2025-01-03,Kolkata,Cash On Delivery,Delivered,Dettol Handwash 250ml,Personal Care,89.0,712.0
+ORD2624,P005,8.0,2025-01-24,Mumbai,Cash On Delivery,Delivered,Toor Dal 500g,Staples,68.0,544.0
+ORD1409,P017,0.0,2024-12-25,Kolkata,Debit Card,Returned,Tropicana Orange 1L,Beverages,120.0,0.0
+ORD2663,P022,7.0,2025-09-01,Ahmedabad,Net Banking,Delivered,Onion 1kg,Vegetables,28.0,196.0
+ORD1818,P015,1.0,2025-02-09,Hyderabad,UPI,Delivered,Parle-G Biscuits 800g,Snacks,65.0,65.0
+ORD1487,P018,6.0,2025-02-27,Hyderabad,Debit Card,Delivered,Red Bull 250ml,Beverages,125.0,750.0
+ORD2255,P031,3.0,2025-02-15,Kolkata,Net Banking,Returned,Dove Soap 100g,Personal Care,55.0,165.0
+ORD2179,P014,9.0,2024-12-25,Hyderabad,Cash On Delivery,Delivered,Haldiram Bhujia 200g,Snacks,80.0,720.0
+ORD1132,P019,6.0,2025-02-03,Mumbai,UPI,Delivered,Tata Tea Premium 500g,Beverages,220.0,1320.0
+ORD2095,P030,4.0,2025-01-09,Mumbai,Cash On Delivery,Returned,Lizol Disinfectant 1L,Household,175.0,700.0
+ORD2184,P027,1.0,2025-01-24,Kolkata,UPI,Delivered,Vim Dishwash Bar 200g,Household,35.0,35.0
+ORD1283,P028,5.0,2025-10-02,Kolkata,Credit Card,Delivered,Harpic Power Plus 500ml,Household,115.0,575.0
+ORD2559,P039,5.0,2025-02-09,Mumbai,UPI,Returned,Sunfeast Yippee Noodles,Ready to Cook,14.0,70.0
+ORD2718,P013,3.0,2025-03-01,Bangalore,Net Banking,Returned,Britannia Good Day 120g,Snacks,30.0,90.0
+ORD2251,P040,2.0,2025-02-13,Ahmedabad,Credit Card,Returned,Haldiram Dal Makhani 300g,Ready to Cook,85.0,170.0
+ORD1212,P032,5.0,2024-12-06,Kolkata,UPI,Returned,Head & Shoulders 340ml,Personal Care,299.0,1495.0
+MISSING_ORDER_ID,P036,3.0,2024-12-25,Mumbai,Cash On Delivery,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,42.0
+ORD2574,P013,5.0,2025-01-21,Bangalore,Cash On Delivery,Returned,Britannia Good Day 120g,Snacks,30.0,150.0
+ORD2240,P036,7.0,2025-01-16,Chennai,Cash On Delivery,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,98.0
+ORD1369,P036,8.0,2025-02-07,Delhi,Credit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,112.0
+ORD1330,P035,9.0,2025-02-05,Pune,Cash On Delivery,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,945.0
+ORD1116,P022,1.0,2025-01-24,Bangalore,Cash On Delivery,Delivered,Onion 1kg,Vegetables,28.0,28.0
+ORD2957,P011,0.0,2025-02-02,Ahmedabad,Debit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,0.0
+ORD1439,P007,8.0,2025-01-02,Pune,Net Banking,Returned,Amul Butter 500g,Dairy,285.0,2280.0
+ORD2076,P036,10.0,2025-01-12,Pune,Net Banking,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,140.0
+ORD1904,P099,7.0,2025-01-21,Chennai,UPI,Cancelled,,,,
+ORD2781,P015,0.0,2025-01-28,Chennai,Credit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,0.0
+ORD2478,P035,6.0,2025-02-08,Kolkata,Cash On Delivery,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,630.0
+ORD1016,P009,5.0,2024-12-25,Ahmedabad,Credit Card,Delivered,Amul Cheese Slices 200g,Dairy,135.0,675.0
+ORD1412,P002,2.0,2025-01-31,Pune,UPI,Delivered,Aashirvaad Atta 5kg,Staples,275.0,550.0
+ORD1031,P011,7.0,2024-12-17,Hyderabad,Cash On Delivery,Cancelled,Lay's Classic Salted 26g,Snacks,20.0,140.0
+ORD2505,P020,1.0,2025-10-01,Chennai,Cash On Delivery,Delivered,Nescafe Classic 50g,Beverages,185.0,185.0
+ORD1378,P036,1.0,2024-12-05,Delhi,Cash On Delivery,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,14.0
+ORD2048,P023,8.0,2024-12-27,Pune,Credit Card,Returned,Potato 1kg,Vegetables,25.0,200.0
+ORD1317,P002,5.0,2025-01-19,Kolkata,Net Banking,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,1375.0
+ORD2104,P023,7.0,2024-12-05,Pune,Credit Card,Delivered,Potato 1kg,Vegetables,25.0,175.0
+ORD2327,P014,4.0,2025-01-26,Ahmedabad,Debit Card,Delivered,Haldiram Bhujia 200g,Snacks,80.0,320.0
+ORD1954,P037,9.0,2025-02-09,Kolkata,Cash On Delivery,Returned,MTR Upma Mix 200g,Ready to Cook,55.0,495.0
+ORD2607,P007,2.0,2025-02-13,Bangalore,Net Banking,Returned,Amul Butter 500g,Dairy,285.0,570.0
+ORD1507,P001,7.0,2024-12-18,Pune,Cash On Delivery,Cancelled,Tata Salt 1kg,Staples,22.0,154.0
+ORD2501,P036,7.0,2025-02-28,Chennai,Net Banking,Returned,Maggi Noodles 70g,Ready to Cook,14.0,98.0
+ORD2133,P019,2.0,2025-02-16,Delhi,Credit Card,Delivered,Tata Tea Premium 500g,Beverages,220.0,440.0
+ORD1709,P036,7.0,2024-12-24,Mumbai,UPI,Returned,Maggi Noodles 70g,Ready to Cook,14.0,98.0
+ORD1606,P012,0.0,2025-02-19,Kolkata,Credit Card,Delivered,Bingo Mad Angles 90g,Snacks,35.0,0.0
+MISSING_ORDER_ID,P009,2.0,2025-02-07,Mumbai,Net Banking,Returned,Amul Cheese Slices 200g,Dairy,135.0,270.0
+ORD1404,P033,6.0,2025-02-14,Kolkata,Cash On Delivery,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,774.0
+ORD1122,P015,2.0,2025-01-31,Kolkata,Cash On Delivery,Returned,Parle-G Biscuits 800g,Snacks,65.0,130.0
+ORD2860,P036,10.0,2025-02-22,Kolkata,Credit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,140.0
+ORD2488,P034,5.0,2025-01-04,Delhi,Net Banking,Delivered,Dettol Handwash 250ml,Personal Care,89.0,445.0
+ORD2197,P008,6.0,2025-02-27,Hyderabad,Debit Card,Delivered,Mother Dairy Curd 400g,Dairy,48.0,288.0
+ORD2955,P007,9.0,2025-02-14,Delhi,Debit Card,Delivered,Amul Butter 500g,Dairy,285.0,2565.0
+ORD2337,P021,2.0,2025-01-29,Ahmedabad,Credit Card,Cancelled,Tomato 1kg,Vegetables,35.0,70.0
+ORD2643,P020,9.0,2024-12-03,Hyderabad,Net Banking,Returned,Nescafe Classic 50g,Beverages,185.0,1665.0
+ORD1588,P008,2.0,2025-02-14,Ahmedabad,Cash On Delivery,Delivered,Mother Dairy Curd 400g,Dairy,48.0,96.0
+ORD1674,P016,0.0,2025-03-01,Chennai,Debit Card,Returned,Coca-Cola 750ml,Beverages,40.0,0.0
+ORD2348,P024,0.0,2025-01-26,Kolkata,Cash On Delivery,Returned,Spinach 250g,Vegetables,20.0,0.0
+ORD1360,P003,10.0,2025-02-21,Chennai,UPI,Cancelled,Fortune Sunflower Oil 1L,Staples,135.0,1350.0
+ORD1788,P032,5.0,2025-01-05,Delhi,Credit Card,Cancelled,Head & Shoulders 340ml,Personal Care,299.0,1495.0
+ORD2818,P036,1.0,2025-02-11,Hyderabad,Debit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,14.0
+ORD2331,P008,1.0,2025-02-20,Kolkata,Net Banking,Delivered,Mother Dairy Curd 400g,Dairy,48.0,48.0
+ORD1013,P016,2.0,2025-05-02,Ahmedabad,UPI,Delivered,Coca-Cola 750ml,Beverages,40.0,80.0
+ORD2982,P019,7.0,2025-01-24,Chennai,Cash On Delivery,Delivered,Tata Tea Premium 500g,Beverages,220.0,1540.0
+ORD2141,P023,0.0,2025-01-28,Pune,UPI,Cancelled,Potato 1kg,Vegetables,25.0,0.0
+ORD1849,P023,4.0,2025-02-14,Kolkata,Cash On Delivery,Delivered,Potato 1kg,Vegetables,25.0,100.0
+ORD1192,P003,10.0,2024-12-16,Hyderabad,Credit Card,Returned,Fortune Sunflower Oil 1L,Staples,135.0,1350.0
+ORD1570,P035,4.0,2025-01-21,Delhi,Net Banking,Cancelled,Himalaya Face Wash 100ml,Personal Care,105.0,420.0
+ORD2467,P024,9.0,2025-02-23,Delhi,Credit Card,Delivered,Spinach 250g,Vegetables,20.0,180.0
+ORD1383,P100,0.0,2024-12-16,Bangalore,Credit Card,Delivered,,,,
+ORD1074,P019,8.0,2025-01-04,Bangalore,Debit Card,Returned,Tata Tea Premium 500g,Beverages,220.0,1760.0
+ORD2991,P009,7.0,2024-12-20,Kolkata,UPI,Cancelled,Amul Cheese Slices 200g,Dairy,135.0,945.0
+ORD1684,P006,5.0,2024-12-15,Hyderabad,UPI,Returned,Amul Full Cream Milk 1L,Dairy,68.0,340.0
+ORD1079,P036,4.0,2025-02-21,Pune,UPI,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,56.0
+MISSING_ORDER_ID,P030,2.0,2025-01-31,Kolkata,Cash On Delivery,Returned,Lizol Disinfectant 1L,Household,175.0,350.0
+ORD2198,P018,10.0,2025-01-03,Kolkata,Net Banking,Delivered,Red Bull 250ml,Beverages,125.0,1250.0
+ORD1955,P037,6.0,2025-01-31,Delhi,Net Banking,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,330.0
+ORD2050,P039,7.0,2025-02-19,Ahmedabad,Net Banking,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,98.0
+ORD2144,P028,7.0,2025-01-22,Chennai,Credit Card,Delivered,Harpic Power Plus 500ml,Household,115.0,805.0
+ORD2749,P036,7.0,2025-01-01,Bangalore,Debit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,98.0
+ORD1450,P013,6.0,2025-04-01,Kolkata,Debit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,180.0
+MISSING_ORDER_ID,P011,9.0,2024-12-19,Hyderabad,Credit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,180.0
+ORD1603,P003,9.0,2025-02-24,Bangalore,Credit Card,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,1215.0
+ORD2303,P005,8.0,2025-01-04,Bangalore,Credit Card,Delivered,Toor Dal 500g,Staples,68.0,544.0
+ORD1453,P008,6.0,2025-02-05,Pune,Cash On Delivery,Delivered,Mother Dairy Curd 400g,Dairy,48.0,288.0
+ORD1254,P020,3.0,2025-01-30,Pune,Net Banking,Delivered,Nescafe Classic 50g,Beverages,185.0,555.0
+ORD1194,P029,3.0,2025-01-22,Mumbai,Debit Card,Returned,Colin Glass Cleaner 500ml,Household,95.0,285.0
+ORD1494,P031,2.0,2024-12-08,Delhi,Debit Card,Cancelled,Dove Soap 100g,Personal Care,55.0,110.0
+ORD1791,P023,0.0,2024-07-12,Hyderabad,UPI,Cancelled,Potato 1kg,Vegetables,25.0,0.0
+ORD2845,P002,10.0,2025-02-08,Bangalore,Net Banking,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,2750.0
+MISSING_ORDER_ID,P019,10.0,2025-01-06,Kolkata,UPI,Delivered,Tata Tea Premium 500g,Beverages,220.0,2200.0
+ORD2992,P012,2.0,2024-12-27,Kolkata,Debit Card,Cancelled,Bingo Mad Angles 90g,Snacks,35.0,70.0
+ORD1245,P010,8.0,2025-02-01,Delhi,Credit Card,Delivered,Nandini Paneer 200g,Dairy,90.0,720.0
+ORD2725,P002,4.0,2025-02-21,Kolkata,Credit Card,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1100.0
+ORD2424,P037,6.0,2025-02-02,Ahmedabad,Net Banking,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,330.0
+ORD2006,P021,7.0,2025-01-17,Bangalore,Debit Card,Returned,Tomato 1kg,Vegetables,35.0,245.0
+ORD2949,P030,10.0,2024-12-05,Chennai,Cash On Delivery,Delivered,Lizol Disinfectant 1L,Household,175.0,1750.0
+ORD1220,P008,0.0,2024-12-26,Kolkata,Debit Card,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,0.0
+ORD2472,P029,10.0,2024-12-16,Delhi,Net Banking,Delivered,Colin Glass Cleaner 500ml,Household,95.0,950.0
+ORD2178,P025,4.0,2024-12-11,Bangalore,UPI,Delivered,Capsicum 500g,Vegetables,45.0,180.0
+ORD2302,P005,2.0,2025-01-07,Kolkata,Net Banking,Delivered,Toor Dal 500g,Staples,68.0,136.0
+ORD2903,P030,8.0,2025-01-21,Mumbai,Cash On Delivery,Delivered,Lizol Disinfectant 1L,Household,175.0,1400.0
+ORD1718,P036,6.0,2024-12-05,Mumbai,UPI,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,84.0
+ORD2461,P017,2.0,2025-02-04,Mumbai,UPI,Delivered,Tropicana Orange 1L,Beverages,120.0,240.0
+ORD2122,P099,9.0,2024-12-31,Pune,Cash On Delivery,Delivered,,,,
+ORD2278,P003,5.0,2024-12-15,Bangalore,UPI,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,675.0
+ORD1424,P012,7.0,2024-12-21,Delhi,Debit Card,Cancelled,Bingo Mad Angles 90g,Snacks,35.0,245.0
+ORD2695,P008,9.0,2025-01-02,Mumbai,Debit Card,Delivered,Mother Dairy Curd 400g,Dairy,48.0,432.0
+ORD2555,P027,2.0,2025-01-14,Chennai,Credit Card,Delivered,Vim Dishwash Bar 200g,Household,35.0,70.0
+ORD1536,P025,9.0,2024-12-04,Ahmedabad,Credit Card,Cancelled,Capsicum 500g,Vegetables,45.0,405.0
+ORD2395,P013,8.0,2024-12-18,Delhi,Credit Card,Cancelled,Britannia Good Day 120g,Snacks,30.0,240.0
+ORD1258,P030,2.0,2025-02-12,Bangalore,Cash On Delivery,Cancelled,Lizol Disinfectant 1L,Household,175.0,350.0
+ORD1539,P011,3.0,2024-12-05,Pune,Cash On Delivery,Cancelled,Lay's Classic Salted 26g,Snacks,20.0,60.0
+ORD1691,P006,2.0,2024-12-04,Kolkata,Debit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,136.0
+ORD2044,P023,6.0,2025-01-17,Chennai,Cash On Delivery,Delivered,Potato 1kg,Vegetables,25.0,150.0
+ORD2457,P013,5.0,2024-12-19,Chennai,Cash On Delivery,Returned,Britannia Good Day 120g,Snacks,30.0,150.0
+ORD2668,P025,3.0,2024-12-27,Kolkata,Debit Card,Delivered,Capsicum 500g,Vegetables,45.0,135.0
+ORD1666,P015,10.0,2025-01-05,Hyderabad,Credit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,650.0
+MISSING_ORDER_ID,P008,7.0,2024-12-14,Pune,Debit Card,Delivered,Mother Dairy Curd 400g,Dairy,48.0,336.0
+ORD1527,P101,9.0,2025-02-17,Ahmedabad,Credit Card,Cancelled,,,,
+ORD1462,P040,5.0,2024-12-09,Kolkata,UPI,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,425.0
+ORD2510,P009,2.0,2024-12-16,Delhi,Credit Card,Returned,Amul Cheese Slices 200g,Dairy,135.0,270.0
+ORD1521,P024,7.0,2024-12-23,Bangalore,Cash On Delivery,Delivered,Spinach 250g,Vegetables,20.0,140.0
+ORD2438,P006,4.0,2025-01-15,Delhi,Credit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,272.0
+ORD2383,P023,3.0,2024-12-24,Hyderabad,UPI,Delivered,Potato 1kg,Vegetables,25.0,75.0
+ORD2130,P040,10.0,2025-01-27,Bangalore,Net Banking,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,850.0
+ORD2212,P021,8.0,2025-01-14,Mumbai,Net Banking,Delivered,Tomato 1kg,Vegetables,35.0,280.0
+ORD2813,P023,5.0,2024-12-20,Mumbai,Net Banking,Cancelled,Potato 1kg,Vegetables,25.0,125.0
+ORD2905,P021,8.0,2025-02-07,Delhi,UPI,Delivered,Tomato 1kg,Vegetables,35.0,280.0
+ORD2420,P002,10.0,2025-01-18,Delhi,Debit Card,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,2750.0
+ORD2192,P005,0.0,2025-05-02,Hyderabad,Cash On Delivery,Returned,Toor Dal 500g,Staples,68.0,0.0
+ORD2835,P016,10.0,2024-12-26,Bangalore,Credit Card,Returned,Coca-Cola 750ml,Beverages,40.0,400.0
+ORD1679,P038,3.0,2024-12-24,Chennai,UPI,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,120.0
+ORD2537,P036,0.0,2024-12-24,Chennai,Net Banking,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,0.0
+ORD1415,P022,10.0,2025-02-12,Mumbai,Debit Card,Returned,Onion 1kg,Vegetables,28.0,280.0
+ORD2744,P006,3.0,2025-02-13,Kolkata,Cash On Delivery,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,204.0
+ORD2724,P022,4.0,2024-12-17,Kolkata,Debit Card,Cancelled,Onion 1kg,Vegetables,28.0,112.0
+ORD1449,P021,2.0,2024-12-27,Bangalore,Debit Card,Delivered,Tomato 1kg,Vegetables,35.0,70.0
+ORD1761,P036,1.0,2025-02-20,Bangalore,Debit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,14.0
+ORD1757,P031,6.0,2025-01-25,Delhi,Credit Card,Delivered,Dove Soap 100g,Personal Care,55.0,330.0
+ORD1289,P023,6.0,2025-02-18,Hyderabad,UPI,Cancelled,Potato 1kg,Vegetables,25.0,150.0
+ORD2353,P003,5.0,2025-01-16,Ahmedabad,Cash On Delivery,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,675.0
+ORD1247,P034,6.0,2024-12-08,Hyderabad,UPI,Delivered,Dettol Handwash 250ml,Personal Care,89.0,534.0
+ORD1199,P027,10.0,2024-12-01,Hyderabad,Cash On Delivery,Delivered,Vim Dishwash Bar 200g,Household,35.0,350.0
+ORD2664,P022,2.0,2025-10-01,Ahmedabad,UPI,Delivered,Onion 1kg,Vegetables,28.0,56.0
+ORD2329,P001,3.0,2025-02-02,Hyderabad,Cash On Delivery,Delivered,Tata Salt 1kg,Staples,22.0,66.0
+ORD1906,P003,3.0,2025-01-10,Hyderabad,Credit Card,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,405.0
+ORD2576,P002,4.0,2024-12-22,Delhi,UPI,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1100.0
+ORD2429,P101,2.0,2025-01-13,Hyderabad,Net Banking,Delivered,,,,
+ORD1281,P021,7.0,2025-02-13,Kolkata,Net Banking,Delivered,Tomato 1kg,Vegetables,35.0,245.0
+ORD1876,P008,10.0,2024-12-23,Ahmedabad,Net Banking,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,480.0
+ORD1146,P013,3.0,2024-12-31,Mumbai,UPI,Delivered,Britannia Good Day 120g,Snacks,30.0,90.0
+ORD2831,P036,5.0,2024-12-19,Delhi,UPI,Returned,Maggi Noodles 70g,Ready to Cook,14.0,70.0
+ORD1819,P030,7.0,2025-01-01,Mumbai,Debit Card,Cancelled,Lizol Disinfectant 1L,Household,175.0,1225.0
+ORD2020,P039,5.0,2025-01-05,Chennai,Cash On Delivery,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,70.0
+MISSING_ORDER_ID,P039,10.0,2025-01-25,Ahmedabad,Net Banking,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,140.0
+ORD2131,P028,9.0,2024-12-03,Hyderabad,Cash On Delivery,Delivered,Harpic Power Plus 500ml,Household,115.0,1035.0
+ORD2870,P005,8.0,2025-01-29,Chennai,Credit Card,Returned,Toor Dal 500g,Staples,68.0,544.0
+ORD2782,P037,10.0,2025-02-21,Mumbai,Credit Card,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,550.0
+ORD1300,P022,2.0,2025-01-05,Bangalore,Net Banking,Delivered,Onion 1kg,Vegetables,28.0,56.0
+ORD2984,P022,8.0,2024-12-21,Ahmedabad,Debit Card,Delivered,Onion 1kg,Vegetables,28.0,224.0
+ORD1390,P012,5.0,2025-02-10,Hyderabad,UPI,Cancelled,Bingo Mad Angles 90g,Snacks,35.0,175.0
+ORD2173,P002,10.0,2025-02-21,Chennai,UPI,Delivered,Aashirvaad Atta 5kg,Staples,275.0,2750.0
+ORD1660,P101,8.0,2024-12-11,Bangalore,Cash On Delivery,Delivered,,,,
+ORD1928,P016,6.0,2024-12-16,Ahmedabad,Credit Card,Delivered,Coca-Cola 750ml,Beverages,40.0,240.0
+ORD1940,P003,3.0,2024-12-29,Ahmedabad,UPI,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,405.0
+ORD2594,P015,10.0,2025-01-12,Hyderabad,Net Banking,Returned,Parle-G Biscuits 800g,Snacks,65.0,650.0
+ORD2030,P012,7.0,2024-04-12,Chennai,Cash On Delivery,Returned,Bingo Mad Angles 90g,Snacks,35.0,245.0
+ORD2918,P024,4.0,2025-01-04,Delhi,Net Banking,Delivered,Spinach 250g,Vegetables,20.0,80.0
+ORD1601,P008,9.0,2024-12-05,Hyderabad,Cash On Delivery,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,432.0
+ORD2833,P013,7.0,2025-02-17,Kolkata,Debit Card,Cancelled,Britannia Good Day 120g,Snacks,30.0,210.0
+ORD1400,P006,6.0,2025-02-15,Ahmedabad,Net Banking,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,408.0
+ORD2897,P024,0.0,2025-06-01,Kolkata,UPI,Delivered,Spinach 250g,Vegetables,20.0,0.0
+ORD1436,P011,5.0,2025-02-27,Ahmedabad,Credit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,100.0
+ORD1682,P006,9.0,2025-01-12,Ahmedabad,Credit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,612.0
+ORD1115,P037,2.0,2025-02-05,Chennai,UPI,Cancelled,MTR Upma Mix 200g,Ready to Cook,55.0,110.0
+ORD1775,P021,1.0,2024-12-15,Ahmedabad,Debit Card,Cancelled,Tomato 1kg,Vegetables,35.0,35.0
+ORD1631,P035,2.0,2024-12-30,Hyderabad,Debit Card,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,210.0
+ORD1758,P002,5.0,2025-01-23,Delhi,Credit Card,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,1375.0
+ORD1145,P100,4.0,2024-12-13,Bangalore,Credit Card,Delivered,,,,
+ORD1741,P007,10.0,2025-01-05,Kolkata,Credit Card,Cancelled,Amul Butter 500g,Dairy,285.0,2850.0
+ORD1466,P013,9.0,2025-02-20,Pune,UPI,Delivered,Britannia Good Day 120g,Snacks,30.0,270.0
+ORD1108,P037,5.0,2025-02-22,Pune,Credit Card,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,275.0
+ORD2528,P022,0.0,2025-01-23,Mumbai,Cash On Delivery,Delivered,Onion 1kg,Vegetables,28.0,0.0
+ORD2532,P033,2.0,2025-02-22,Kolkata,UPI,Cancelled,Colgate Strong Teeth 300g,Personal Care,129.0,258.0
+ORD2292,P036,9.0,2025-04-02,Ahmedabad,Cash On Delivery,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,126.0
+ORD1731,P017,5.0,2025-01-11,Hyderabad,Net Banking,Delivered,Tropicana Orange 1L,Beverages,120.0,600.0
+ORD1230,P033,1.0,2025-01-18,Chennai,Debit Card,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,129.0
+ORD1149,P035,8.0,2025-01-26,Delhi,Credit Card,Cancelled,Himalaya Face Wash 100ml,Personal Care,105.0,840.0
+ORD1659,P038,10.0,2025-02-18,Ahmedabad,UPI,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,400.0
+ORD1345,P012,5.0,2025-02-19,Mumbai,Net Banking,Delivered,Bingo Mad Angles 90g,Snacks,35.0,175.0
+ORD2647,P019,1.0,2025-02-16,Ahmedabad,UPI,Delivered,Tata Tea Premium 500g,Beverages,220.0,220.0
+ORD1648,P009,5.0,2025-01-24,Bangalore,Net Banking,Delivered,Amul Cheese Slices 200g,Dairy,135.0,675.0
+ORD2082,P039,3.0,2025-01-16,Pune,Net Banking,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,42.0
+ORD2001,P033,2.0,2025-01-02,Ahmedabad,UPI,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,258.0
+ORD1540,P002,5.0,2025-08-02,Chennai,Credit Card,Returned,Aashirvaad Atta 5kg,Staples,275.0,1375.0
+ORD1914,P008,8.0,2025-01-23,Delhi,UPI,Returned,Mother Dairy Curd 400g,Dairy,48.0,384.0
+ORD2280,P013,7.0,2025-01-04,Mumbai,UPI,Cancelled,Britannia Good Day 120g,Snacks,30.0,210.0
+ORD1250,P022,5.0,2024-12-02,Hyderabad,Debit Card,Cancelled,Onion 1kg,Vegetables,28.0,140.0
+ORD2290,P006,3.0,2024-12-15,Ahmedabad,UPI,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,204.0
+ORD2944,P030,5.0,2025-01-17,Chennai,Debit Card,Cancelled,Lizol Disinfectant 1L,Household,175.0,875.0
+ORD2267,P022,7.0,2025-02-28,Ahmedabad,Debit Card,Returned,Onion 1kg,Vegetables,28.0,196.0
+ORD1007,P023,9.0,2024-12-19,Chennai,Credit Card,Delivered,Potato 1kg,Vegetables,25.0,225.0
+ORD1630,P032,10.0,2025-12-01,Hyderabad,Net Banking,Cancelled,Head & Shoulders 340ml,Personal Care,299.0,2990.0
+ORD2186,P031,7.0,2025-02-08,Ahmedabad,UPI,Cancelled,Dove Soap 100g,Personal Care,55.0,385.0
+ORD1144,P016,5.0,2025-01-02,Bangalore,UPI,Cancelled,Coca-Cola 750ml,Beverages,40.0,200.0
+ORD1246,P028,3.0,2025-02-05,Pune,UPI,Delivered,Harpic Power Plus 500ml,Household,115.0,345.0
+ORD2965,P030,7.0,2025-01-10,Ahmedabad,Cash On Delivery,Cancelled,Lizol Disinfectant 1L,Household,175.0,1225.0
+ORD1083,P023,7.0,2024-12-04,Mumbai,Cash On Delivery,Returned,Potato 1kg,Vegetables,25.0,175.0
+ORD2152,P033,0.0,2024-04-12,Delhi,Debit Card,Cancelled,Colgate Strong Teeth 300g,Personal Care,129.0,0.0
+ORD1888,P020,2.0,2024-12-07,Pune,UPI,Delivered,Nescafe Classic 50g,Beverages,185.0,370.0
+ORD2491,P004,0.0,2025-02-18,Mumbai,UPI,Delivered,India Gate Basmati 1kg,Staples,110.0,0.0
+ORD2830,P037,6.0,2024-12-15,Delhi,Net Banking,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,330.0
+ORD2418,P005,3.0,2025-02-22,Pune,Net Banking,Cancelled,Toor Dal 500g,Staples,68.0,204.0
+ORD2201,P017,8.0,2025-06-02,Delhi,Credit Card,Cancelled,Tropicana Orange 1L,Beverages,120.0,960.0
+ORD1628,P011,2.0,2025-02-25,Ahmedabad,Credit Card,Returned,Lay's Classic Salted 26g,Snacks,20.0,40.0
+ORD1303,P021,8.0,2024-12-19,Ahmedabad,Debit Card,Delivered,Tomato 1kg,Vegetables,35.0,280.0
+ORD1339,P001,1.0,2025-01-25,Chennai,Net Banking,Delivered,Tata Salt 1kg,Staples,22.0,22.0
+ORD1019,P020,2.0,2024-12-08,Delhi,Credit Card,Delivered,Nescafe Classic 50g,Beverages,185.0,370.0
+ORD1859,P020,10.0,2025-01-19,Delhi,Credit Card,Delivered,Nescafe Classic 50g,Beverages,185.0,1850.0
+ORD1180,P022,6.0,2025-02-07,Kolkata,Net Banking,Delivered,Onion 1kg,Vegetables,28.0,168.0
+ORD2275,P017,6.0,2025-02-23,Ahmedabad,Debit Card,Delivered,Tropicana Orange 1L,Beverages,120.0,720.0
+ORD1306,P016,4.0,2024-12-30,Delhi,Net Banking,Cancelled,Coca-Cola 750ml,Beverages,40.0,160.0
+ORD2314,P033,7.0,2025-01-13,Bangalore,Cash On Delivery,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,903.0
+ORD2379,P001,2.0,2025-02-18,Ahmedabad,UPI,Delivered,Tata Salt 1kg,Staples,22.0,44.0
+ORD1877,P025,7.0,2025-02-05,Ahmedabad,Cash On Delivery,Delivered,Capsicum 500g,Vegetables,45.0,315.0
+ORD1419,P014,1.0,2025-01-03,Bangalore,Net Banking,Returned,Haldiram Bhujia 200g,Snacks,80.0,80.0
+ORD2154,P011,10.0,2024-12-10,Delhi,Net Banking,Cancelled,Lay's Classic Salted 26g,Snacks,20.0,200.0
+ORD1514,P013,8.0,2024-12-14,Pune,Credit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,240.0
+ORD2087,P025,0.0,2025-02-14,Chennai,Credit Card,Returned,Capsicum 500g,Vegetables,45.0,0.0
+ORD2556,P015,3.0,2024-12-17,Ahmedabad,Credit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,195.0
+ORD2502,P040,1.0,2024-12-02,Chennai,Debit Card,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,85.0
+ORD1824,P020,0.0,2025-11-02,Hyderabad,UPI,Cancelled,Nescafe Classic 50g,Beverages,185.0,0.0
+ORD1243,P039,5.0,2024-12-13,Delhi,Net Banking,Cancelled,Sunfeast Yippee Noodles,Ready to Cook,14.0,70.0
+ORD1571,P012,10.0,2025-02-25,Mumbai,Cash On Delivery,Delivered,Bingo Mad Angles 90g,Snacks,35.0,350.0
+ORD2974,P027,5.0,2025-02-03,Pune,Cash On Delivery,Delivered,Vim Dishwash Bar 200g,Household,35.0,175.0
+ORD1484,P022,1.0,2025-01-18,Pune,Debit Card,Delivered,Onion 1kg,Vegetables,28.0,28.0
+ORD2716,P013,8.0,2025-02-04,Chennai,Debit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,240.0
+ORD1555,P036,3.0,2025-01-04,Delhi,Credit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,42.0
+ORD1562,P023,1.0,2024-12-29,Hyderabad,Cash On Delivery,Returned,Potato 1kg,Vegetables,25.0,25.0
+ORD1155,P035,4.0,2024-12-08,Bangalore,Net Banking,Returned,Himalaya Face Wash 100ml,Personal Care,105.0,420.0
+ORD1198,P011,6.0,2025-01-05,Delhi,Debit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,120.0
+ORD1059,P011,5.0,2025-01-21,Mumbai,Cash On Delivery,Delivered,Lay's Classic Salted 26g,Snacks,20.0,100.0
+ORD2097,P006,5.0,2025-01-24,Hyderabad,Credit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,340.0
+ORD2060,P027,1.0,2024-12-21,Delhi,Net Banking,Cancelled,Vim Dishwash Bar 200g,Household,35.0,35.0
+ORD1459,P020,8.0,2025-01-05,Hyderabad,UPI,Delivered,Nescafe Classic 50g,Beverages,185.0,1480.0
+ORD1481,P003,8.0,2025-02-05,Ahmedabad,Cash On Delivery,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,1080.0
+ORD1671,P005,6.0,2025-01-23,Chennai,Net Banking,Returned,Toor Dal 500g,Staples,68.0,408.0
+ORD2217,P007,8.0,2025-02-10,Chennai,Debit Card,Delivered,Amul Butter 500g,Dairy,285.0,2280.0
+ORD1883,P023,9.0,2024-12-22,Pune,Credit Card,Delivered,Potato 1kg,Vegetables,25.0,225.0
+ORD1970,P023,4.0,2025-01-06,Kolkata,Cash On Delivery,Returned,Potato 1kg,Vegetables,25.0,100.0
+ORD2286,P009,9.0,2025-01-24,Mumbai,Net Banking,Delivered,Amul Cheese Slices 200g,Dairy,135.0,1215.0
+ORD1286,P034,3.0,2024-12-01,Pune,Cash On Delivery,Cancelled,Dettol Handwash 250ml,Personal Care,89.0,267.0
+ORD1257,P015,3.0,2025-02-11,Ahmedabad,Credit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,195.0
+ORD1269,P004,3.0,2025-02-14,Ahmedabad,Net Banking,Cancelled,India Gate Basmati 1kg,Staples,110.0,330.0
+ORD2850,P017,0.0,2024-12-17,Hyderabad,Cash On Delivery,Returned,Tropicana Orange 1L,Beverages,120.0,0.0
+ORD2150,P039,3.0,2024-12-31,Delhi,Credit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,42.0
+ORD2153,P026,7.0,2025-01-03,Chennai,Net Banking,Delivered,Surf Excel 1kg,Household,195.0,1365.0
+ORD1846,P006,5.0,2025-02-11,Hyderabad,Cash On Delivery,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,340.0
+ORD2513,P005,9.0,2025-02-21,Mumbai,Credit Card,Cancelled,Toor Dal 500g,Staples,68.0,612.0
+ORD1111,P019,0.0,2025-02-03,Mumbai,Cash On Delivery,Returned,Tata Tea Premium 500g,Beverages,220.0,0.0
+ORD2124,P036,2.0,2024-12-12,Pune,Credit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,28.0
+ORD1026,P008,6.0,2024-12-21,Bangalore,Cash On Delivery,Delivered,Mother Dairy Curd 400g,Dairy,48.0,288.0
+ORD1435,P037,0.0,2024-12-06,Bangalore,UPI,Cancelled,MTR Upma Mix 200g,Ready to Cook,55.0,0.0
+ORD2747,P037,6.0,2025-01-23,Chennai,UPI,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,330.0
+ORD1376,P007,7.0,2024-12-05,Kolkata,UPI,Returned,Amul Butter 500g,Dairy,285.0,1995.0
+ORD1644,P022,6.0,2024-12-24,Mumbai,Net Banking,Delivered,Onion 1kg,Vegetables,28.0,168.0
+ORD2481,P025,4.0,2025-01-28,Delhi,Net Banking,Cancelled,Capsicum 500g,Vegetables,45.0,180.0
+ORD2737,P030,1.0,2024-07-12,Kolkata,Net Banking,Cancelled,Lizol Disinfectant 1L,Household,175.0,175.0
+ORD2986,P030,0.0,2025-02-21,Kolkata,Debit Card,Returned,Lizol Disinfectant 1L,Household,175.0,0.0
+ORD1591,P020,8.0,2024-12-25,Ahmedabad,UPI,Delivered,Nescafe Classic 50g,Beverages,185.0,1480.0
+ORD1621,P021,3.0,2024-12-28,Bangalore,Credit Card,Delivered,Tomato 1kg,Vegetables,35.0,105.0
+ORD2910,P017,6.0,2024-12-21,Pune,Debit Card,Delivered,Tropicana Orange 1L,Beverages,120.0,720.0
+ORD2935,P036,7.0,2025-01-05,Pune,UPI,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,98.0
+ORD2869,P013,1.0,2025-01-15,Mumbai,Credit Card,Cancelled,Britannia Good Day 120g,Snacks,30.0,30.0
+ORD1961,P023,5.0,2025-01-03,Kolkata,Net Banking,Cancelled,Potato 1kg,Vegetables,25.0,125.0
+ORD2802,P003,9.0,2024-12-18,Kolkata,Net Banking,Cancelled,Fortune Sunflower Oil 1L,Staples,135.0,1215.0
+ORD1433,P033,4.0,2024-12-15,Ahmedabad,Net Banking,Cancelled,Colgate Strong Teeth 300g,Personal Care,129.0,516.0
+ORD2313,P030,2.0,2025-02-23,Kolkata,Credit Card,Cancelled,Lizol Disinfectant 1L,Household,175.0,350.0
+ORD1195,P022,2.0,2025-01-04,Kolkata,Cash On Delivery,Delivered,Onion 1kg,Vegetables,28.0,56.0
+ORD2465,P019,10.0,2025-02-05,Chennai,Net Banking,Cancelled,Tata Tea Premium 500g,Beverages,220.0,2200.0
+ORD2506,P101,1.0,2024-12-01,Hyderabad,Credit Card,Delivered,,,,
+ORD1781,P040,2.0,2024-12-17,Kolkata,Cash On Delivery,Cancelled,Haldiram Dal Makhani 300g,Ready to Cook,85.0,170.0
+ORD2246,P033,4.0,2025-01-20,Ahmedabad,Credit Card,Cancelled,Colgate Strong Teeth 300g,Personal Care,129.0,516.0
+ORD2291,P007,1.0,2024-12-19,Delhi,UPI,Returned,Amul Butter 500g,Dairy,285.0,285.0
+ORD1368,P002,1.0,2025-02-23,Chennai,Debit Card,Returned,Aashirvaad Atta 5kg,Staples,275.0,275.0
+MISSING_ORDER_ID,P023,1.0,2025-01-24,Pune,UPI,Delivered,Potato 1kg,Vegetables,25.0,25.0
+ORD2873,P032,2.0,2025-02-19,Delhi,Net Banking,Delivered,Head & Shoulders 340ml,Personal Care,299.0,598.0
+ORD2788,P036,1.0,2024-12-23,Hyderabad,Debit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,14.0
+ORD1625,P034,9.0,2024-12-18,Mumbai,Net Banking,Delivered,Dettol Handwash 250ml,Personal Care,89.0,801.0
+ORD1806,P037,9.0,2025-02-24,Chennai,Credit Card,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,495.0
+ORD1297,P021,5.0,2025-02-21,Delhi,Debit Card,Cancelled,Tomato 1kg,Vegetables,35.0,175.0
+ORD1043,P039,1.0,2024-12-15,Bangalore,Debit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,14.0
+ORD1321,P004,10.0,2025-02-04,Chennai,Net Banking,Returned,India Gate Basmati 1kg,Staples,110.0,1100.0
+ORD1870,P035,2.0,2024-12-13,Kolkata,Credit Card,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,210.0
+ORD1447,P023,6.0,2025-03-01,Mumbai,UPI,Delivered,Potato 1kg,Vegetables,25.0,150.0
+ORD2717,P011,3.0,2024-12-03,Delhi,Cash On Delivery,Delivered,Lay's Classic Salted 26g,Snacks,20.0,60.0
+ORD2366,P030,10.0,2024-12-23,Mumbai,Net Banking,Cancelled,Lizol Disinfectant 1L,Household,175.0,1750.0
+ORD1829,P100,0.0,2024-12-18,Bangalore,Net Banking,Cancelled,,,,
+ORD1556,P031,1.0,2025-02-07,Kolkata,Net Banking,Delivered,Dove Soap 100g,Personal Care,55.0,55.0
+ORD1324,P037,4.0,2024-12-25,Ahmedabad,Credit Card,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,220.0
+ORD2806,P015,4.0,2025-01-07,Bangalore,Cash On Delivery,Delivered,Parle-G Biscuits 800g,Snacks,65.0,260.0
+ORD1560,P015,2.0,2025-02-28,Ahmedabad,Cash On Delivery,Delivered,Parle-G Biscuits 800g,Snacks,65.0,130.0
+ORD2823,P013,2.0,2025-01-19,Kolkata,Net Banking,Returned,Britannia Good Day 120g,Snacks,30.0,60.0
+ORD1077,P005,4.0,2024-12-05,Chennai,Cash On Delivery,Delivered,Toor Dal 500g,Staples,68.0,272.0
+ORD2617,P020,0.0,2025-01-24,Delhi,Net Banking,Returned,Nescafe Classic 50g,Beverages,185.0,0.0
+ORD2252,P033,3.0,2024-10-12,Kolkata,Debit Card,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,387.0
+ORD1124,P036,9.0,2024-12-11,Chennai,Credit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,126.0
+ORD1441,P017,10.0,2025-02-01,Mumbai,Cash On Delivery,Delivered,Tropicana Orange 1L,Beverages,120.0,1200.0
+ORD2847,P016,6.0,2025-02-28,Chennai,Cash On Delivery,Returned,Coca-Cola 750ml,Beverages,40.0,240.0
+ORD2933,P038,6.0,2025-01-27,Delhi,Debit Card,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,240.0
+ORD1420,P013,2.0,2025-01-25,Chennai,Debit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,60.0
+ORD1285,P027,2.0,2024-12-25,Chennai,Cash On Delivery,Delivered,Vim Dishwash Bar 200g,Household,35.0,70.0
+ORD2147,P019,9.0,2024-12-03,Hyderabad,UPI,Delivered,Tata Tea Premium 500g,Beverages,220.0,1980.0
+ORD1528,P024,4.0,2025-01-27,Kolkata,UPI,Delivered,Spinach 250g,Vegetables,20.0,80.0
+ORD2433,P015,4.0,2025-01-09,Delhi,UPI,Returned,Parle-G Biscuits 800g,Snacks,65.0,260.0
+ORD2578,P005,6.0,2024-12-12,Hyderabad,Debit Card,Cancelled,Toor Dal 500g,Staples,68.0,408.0
+MISSING_ORDER_ID,P028,5.0,2025-02-25,Bangalore,Credit Card,Delivered,Harpic Power Plus 500ml,Household,115.0,575.0
+ORD2816,P001,8.0,2025-04-02,Bangalore,Net Banking,Cancelled,Tata Salt 1kg,Staples,22.0,176.0
+ORD2373,P006,0.0,2025-01-15,Kolkata,UPI,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,0.0
+ORD2003,P012,10.0,2025-01-10,Hyderabad,Credit Card,Returned,Bingo Mad Angles 90g,Snacks,35.0,350.0
+ORD2775,P001,2.0,2025-01-22,Bangalore,Credit Card,Delivered,Tata Salt 1kg,Staples,22.0,44.0
+ORD1322,P016,2.0,2025-02-14,Mumbai,Cash On Delivery,Delivered,Coca-Cola 750ml,Beverages,40.0,80.0
+ORD2498,P001,8.0,2025-04-01,Chennai,Cash On Delivery,Cancelled,Tata Salt 1kg,Staples,22.0,176.0
+ORD2541,P039,4.0,2025-02-22,Chennai,Credit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,56.0
+ORD1866,P010,1.0,2025-01-29,Pune,UPI,Delivered,Nandini Paneer 200g,Dairy,90.0,90.0
+ORD2321,P037,3.0,2024-12-11,Pune,UPI,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,165.0
+ORD2521,P008,7.0,2025-02-10,Kolkata,UPI,Delivered,Mother Dairy Curd 400g,Dairy,48.0,336.0
+MISSING_ORDER_ID,P039,3.0,2025-01-21,Mumbai,Credit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,42.0
+ORD1639,P015,8.0,2024-12-22,Mumbai,UPI,Delivered,Parle-G Biscuits 800g,Snacks,65.0,520.0
+ORD1762,P004,2.0,2024-12-04,Ahmedabad,Cash On Delivery,Delivered,India Gate Basmati 1kg,Staples,110.0,220.0
+ORD1358,P030,10.0,2025-02-27,Chennai,Net Banking,Delivered,Lizol Disinfectant 1L,Household,175.0,1750.0
+ORD2035,P024,4.0,2024-12-23,Kolkata,UPI,Delivered,Spinach 250g,Vegetables,20.0,80.0
+ORD2229,P006,1.0,2025-01-06,Bangalore,UPI,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,68.0
+ORD1743,P002,7.0,2025-01-18,Kolkata,Credit Card,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1925.0
+ORD2854,P007,1.0,2025-02-10,Pune,Net Banking,Delivered,Amul Butter 500g,Dairy,285.0,285.0
+ORD2941,P023,7.0,2025-01-03,Kolkata,Net Banking,Cancelled,Potato 1kg,Vegetables,25.0,175.0
+ORD2561,P015,7.0,2025-01-28,Bangalore,Debit Card,Returned,Parle-G Biscuits 800g,Snacks,65.0,455.0
+ORD2640,P026,0.0,2025-02-23,Bangalore,Net Banking,Delivered,Surf Excel 1kg,Household,195.0,0.0
+ORD2061,P008,2.0,2025-09-01,Bangalore,Net Banking,Delivered,Mother Dairy Curd 400g,Dairy,48.0,96.0
+ORD1523,P017,5.0,2025-02-27,Kolkata,Net Banking,Cancelled,Tropicana Orange 1L,Beverages,120.0,600.0
+ORD1649,P033,10.0,2025-01-10,Kolkata,Cash On Delivery,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,1290.0
+ORD1329,P025,0.0,2024-12-13,Chennai,Credit Card,Delivered,Capsicum 500g,Vegetables,45.0,0.0
+ORD2623,P010,10.0,2025-02-04,Bangalore,UPI,Delivered,Nandini Paneer 200g,Dairy,90.0,900.0
+ORD1090,P016,10.0,2024-12-21,Pune,Debit Card,Cancelled,Coca-Cola 750ml,Beverages,40.0,400.0
+ORD1382,P014,3.0,2024-12-22,Pune,Net Banking,Returned,Haldiram Bhujia 200g,Snacks,80.0,240.0
+ORD2376,P024,6.0,2024-12-30,Ahmedabad,Debit Card,Delivered,Spinach 250g,Vegetables,20.0,120.0
+ORD2276,P100,9.0,2025-01-02,Kolkata,UPI,Delivered,,,,
+ORD2916,P023,4.0,2024-12-23,Delhi,Cash On Delivery,Delivered,Potato 1kg,Vegetables,25.0,100.0
+ORD2911,P029,4.0,2024-12-16,Bangalore,Cash On Delivery,Returned,Colin Glass Cleaner 500ml,Household,95.0,380.0
+ORD1313,P101,9.0,2024-12-01,Mumbai,Net Banking,Delivered,,,,
+ORD1403,P033,5.0,2024-12-14,Pune,Net Banking,Cancelled,Colgate Strong Teeth 300g,Personal Care,129.0,645.0
+ORD2053,P032,3.0,2025-01-19,Hyderabad,Net Banking,Cancelled,Head & Shoulders 340ml,Personal Care,299.0,897.0
+ORD2497,P005,1.0,2025-01-16,Bangalore,UPI,Cancelled,Toor Dal 500g,Staples,68.0,68.0
+ORD1598,P012,1.0,2025-01-27,Bangalore,Debit Card,Delivered,Bingo Mad Angles 90g,Snacks,35.0,35.0
+ORD1156,P040,1.0,2025-02-05,Hyderabad,Cash On Delivery,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,85.0
+ORD1756,P006,4.0,2025-01-25,Pune,Net Banking,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,272.0
+ORD1790,P022,2.0,2024-12-11,Chennai,Net Banking,Delivered,Onion 1kg,Vegetables,28.0,56.0
+ORD1274,P001,8.0,2024-12-12,Chennai,Net Banking,Delivered,Tata Salt 1kg,Staples,22.0,176.0
+ORD1672,P010,1.0,2024-12-17,Chennai,UPI,Returned,Nandini Paneer 200g,Dairy,90.0,90.0
+ORD1056,P006,5.0,2025-01-09,Chennai,Cash On Delivery,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,340.0
+MISSING_ORDER_ID,P021,3.0,2025-02-08,Pune,Cash On Delivery,Delivered,Tomato 1kg,Vegetables,35.0,105.0
+ORD1548,P034,8.0,2024-12-17,Bangalore,Net Banking,Cancelled,Dettol Handwash 250ml,Personal Care,89.0,712.0
+ORD2679,P018,5.0,2025-02-12,Chennai,Net Banking,Cancelled,Red Bull 250ml,Beverages,125.0,625.0
+ORD1366,P006,2.0,2025-01-06,Mumbai,Debit Card,Cancelled,Amul Full Cream Milk 1L,Dairy,68.0,136.0
+ORD2274,P022,7.0,2025-01-14,Hyderabad,UPI,Delivered,Onion 1kg,Vegetables,28.0,196.0
+ORD2357,P037,6.0,2024-12-02,Ahmedabad,Debit Card,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,330.0
+MISSING_ORDER_ID,P004,0.0,2025-01-20,Mumbai,Cash On Delivery,Returned,India Gate Basmati 1kg,Staples,110.0,0.0
+ORD1030,P028,6.0,2025-02-24,Hyderabad,Debit Card,Delivered,Harpic Power Plus 500ml,Household,115.0,690.0
+ORD1099,P022,0.0,2025-03-02,Bangalore,UPI,Delivered,Onion 1kg,Vegetables,28.0,0.0
+ORD1335,P002,9.0,2025-01-30,Mumbai,UPI,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,2475.0
+ORD2912,P034,2.0,2025-02-28,Bangalore,Debit Card,Delivered,Dettol Handwash 250ml,Personal Care,89.0,178.0
+ORD1646,P026,0.0,2025-02-05,Pune,Net Banking,Delivered,Surf Excel 1kg,Household,195.0,0.0
+ORD2938,P024,1.0,2025-02-12,Hyderabad,Cash On Delivery,Returned,Spinach 250g,Vegetables,20.0,20.0
+ORD1050,P017,5.0,2025-02-14,Chennai,UPI,Returned,Tropicana Orange 1L,Beverages,120.0,600.0
+ORD2754,P007,4.0,2024-12-17,Delhi,Debit Card,Delivered,Amul Butter 500g,Dairy,285.0,1140.0
+ORD1075,P101,7.0,2025-02-25,Kolkata,Net Banking,Delivered,,,,
+ORD2568,P007,4.0,2024-12-27,Bangalore,UPI,Returned,Amul Butter 500g,Dairy,285.0,1140.0
+ORD2008,P039,2.0,2025-01-13,Delhi,Cash On Delivery,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,28.0
+ORD2569,P023,1.0,2024-12-29,Pune,Debit Card,Delivered,Potato 1kg,Vegetables,25.0,25.0
+ORD2895,P028,4.0,2024-12-15,Kolkata,Credit Card,Returned,Harpic Power Plus 500ml,Household,115.0,460.0
+ORD1786,P022,1.0,2025-01-13,Chennai,Net Banking,Delivered,Onion 1kg,Vegetables,28.0,28.0
+ORD1714,P034,8.0,2025-01-24,Pune,UPI,Returned,Dettol Handwash 250ml,Personal Care,89.0,712.0
+ORD2479,P003,4.0,2024-12-14,Ahmedabad,Debit Card,Cancelled,Fortune Sunflower Oil 1L,Staples,135.0,540.0
+ORD2805,P015,9.0,2025-02-11,Delhi,Debit Card,Returned,Parle-G Biscuits 800g,Snacks,65.0,585.0
+ORD1882,P011,4.0,2025-01-19,Chennai,Credit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,80.0
+ORD2228,P028,7.0,2024-12-05,Chennai,Net Banking,Delivered,Harpic Power Plus 500ml,Household,115.0,805.0
+ORD1750,P006,7.0,2025-02-02,Mumbai,Credit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,476.0
+ORD1584,P008,7.0,2024-12-06,Ahmedabad,Net Banking,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,336.0
+MISSING_ORDER_ID,P001,7.0,2025-02-05,Delhi,UPI,Delivered,Tata Salt 1kg,Staples,22.0,154.0
+ORD1260,P002,9.0,2024-12-06,Chennai,Debit Card,Delivered,Aashirvaad Atta 5kg,Staples,275.0,2475.0
+ORD1867,P012,6.0,2025-01-19,Ahmedabad,Net Banking,Delivered,Bingo Mad Angles 90g,Snacks,35.0,210.0
+ORD2264,P012,10.0,2024-05-12,Hyderabad,Debit Card,Delivered,Bingo Mad Angles 90g,Snacks,35.0,350.0
+ORD2470,P022,10.0,2024-12-03,Bangalore,UPI,Delivered,Onion 1kg,Vegetables,28.0,280.0
+ORD1184,P024,9.0,2025-02-25,Bangalore,Credit Card,Delivered,Spinach 250g,Vegetables,20.0,180.0
+ORD1104,P006,6.0,2025-02-27,Bangalore,Cash On Delivery,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,408.0
+ORD2525,P028,6.0,2025-01-18,Bangalore,UPI,Delivered,Harpic Power Plus 500ml,Household,115.0,690.0
+ORD1434,P022,10.0,2024-12-18,Pune,Credit Card,Cancelled,Onion 1kg,Vegetables,28.0,280.0
+ORD2105,P040,9.0,2025-01-05,Pune,Cash On Delivery,Returned,Haldiram Dal Makhani 300g,Ready to Cook,85.0,765.0
+ORD2190,P006,4.0,2025-02-08,Kolkata,Cash On Delivery,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,272.0
+ORD2169,P022,2.0,2025-01-15,Bangalore,Cash On Delivery,Cancelled,Onion 1kg,Vegetables,28.0,56.0
+ORD1214,P034,7.0,2024-12-02,Pune,UPI,Cancelled,Dettol Handwash 250ml,Personal Care,89.0,623.0
+ORD2330,P021,0.0,2024-12-20,Hyderabad,Credit Card,Delivered,Tomato 1kg,Vegetables,35.0,0.0
+ORD1656,P015,9.0,2025-02-17,Hyderabad,UPI,Cancelled,Parle-G Biscuits 800g,Snacks,65.0,585.0
+ORD1962,P034,7.0,2024-12-25,Ahmedabad,Debit Card,Cancelled,Dettol Handwash 250ml,Personal Care,89.0,623.0
+ORD1670,P005,2.0,2025-02-14,Hyderabad,Credit Card,Cancelled,Toor Dal 500g,Staples,68.0,136.0
+ORD2170,P033,6.0,2024-12-13,Bangalore,Credit Card,Returned,Colgate Strong Teeth 300g,Personal Care,129.0,774.0
+ORD2007,P012,3.0,2025-11-02,Mumbai,Net Banking,Delivered,Bingo Mad Angles 90g,Snacks,35.0,105.0
+ORD1734,P023,7.0,2024-12-09,Ahmedabad,UPI,Returned,Potato 1kg,Vegetables,25.0,175.0
+ORD2234,P035,5.0,2024-12-03,Kolkata,Credit Card,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,525.0
+ORD2394,P001,5.0,2025-01-08,Chennai,Net Banking,Delivered,Tata Salt 1kg,Staples,22.0,110.0
+ORD2033,P003,7.0,2024-12-24,Ahmedabad,Debit Card,Cancelled,Fortune Sunflower Oil 1L,Staples,135.0,945.0
+ORD1524,P005,4.0,2024-12-25,Delhi,UPI,Cancelled,Toor Dal 500g,Staples,68.0,272.0
+ORD2783,P036,9.0,2025-01-21,Mumbai,Debit Card,Returned,Maggi Noodles 70g,Ready to Cook,14.0,126.0
+ORD2662,P023,6.0,2024-12-12,Kolkata,Cash On Delivery,Returned,Potato 1kg,Vegetables,25.0,150.0
+ORD2787,P023,8.0,2025-01-20,Chennai,Debit Card,Delivered,Potato 1kg,Vegetables,25.0,200.0
+ORD2605,P034,2.0,2025-02-24,Chennai,Net Banking,Delivered,Dettol Handwash 250ml,Personal Care,89.0,178.0
+ORD2885,P016,10.0,2024-12-01,Ahmedabad,Debit Card,Delivered,Coca-Cola 750ml,Beverages,40.0,400.0
+ORD1572,P019,8.0,2025-01-15,Kolkata,Cash On Delivery,Cancelled,Tata Tea Premium 500g,Beverages,220.0,1760.0
+ORD2795,P018,1.0,2025-02-16,Mumbai,UPI,Delivered,Red Bull 250ml,Beverages,125.0,125.0
+ORD2562,P037,7.0,2024-12-01,Hyderabad,Net Banking,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,385.0
+ORD1179,P016,3.0,2025-01-07,Delhi,Cash On Delivery,Cancelled,Coca-Cola 750ml,Beverages,40.0,120.0
+ORD2111,P025,10.0,2024-12-25,Chennai,Debit Card,Delivered,Capsicum 500g,Vegetables,45.0,450.0
+ORD2956,P004,8.0,2025-02-25,Bangalore,Credit Card,Cancelled,India Gate Basmati 1kg,Staples,110.0,880.0
+ORD1605,P002,8.0,2024-12-28,Kolkata,Debit Card,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,2200.0
+ORD1218,P035,10.0,2024-12-12,Bangalore,Debit Card,Returned,Himalaya Face Wash 100ml,Personal Care,105.0,1050.0
+ORD1328,P017,7.0,2025-02-17,Pune,Debit Card,Delivered,Tropicana Orange 1L,Beverages,120.0,840.0
+ORD2765,P001,1.0,2024-12-18,Chennai,Cash On Delivery,Cancelled,Tata Salt 1kg,Staples,22.0,22.0
+ORD1844,P025,5.0,2024-12-25,Bangalore,Debit Card,Delivered,Capsicum 500g,Vegetables,45.0,225.0
+ORD1602,P014,4.0,2024-12-26,Hyderabad,Debit Card,Returned,Haldiram Bhujia 200g,Snacks,80.0,320.0
+ORD1410,P018,7.0,2025-01-25,Bangalore,UPI,Delivered,Red Bull 250ml,Beverages,125.0,875.0
+ORD2164,P039,9.0,2025-01-28,Delhi,Net Banking,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,126.0
+ORD2752,P019,8.0,2024-12-13,Kolkata,Net Banking,Cancelled,Tata Tea Premium 500g,Beverages,220.0,1760.0
+ORD2550,P020,5.0,2024-12-19,Ahmedabad,Credit Card,Delivered,Nescafe Classic 50g,Beverages,185.0,925.0
+ORD1202,P005,3.0,2025-01-19,Pune,Cash On Delivery,Delivered,Toor Dal 500g,Staples,68.0,204.0
+ORD2723,P034,1.0,2025-02-24,Ahmedabad,Cash On Delivery,Cancelled,Dettol Handwash 250ml,Personal Care,89.0,89.0
+ORD1231,P033,8.0,2025-02-17,Hyderabad,Net Banking,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,1032.0
+ORD1585,P023,9.0,2025-01-15,Delhi,Debit Card,Returned,Potato 1kg,Vegetables,25.0,225.0
+ORD2391,P022,9.0,2025-04-01,Kolkata,Debit Card,Delivered,Onion 1kg,Vegetables,28.0,252.0
+ORD2270,P012,1.0,2025-02-15,Mumbai,Cash On Delivery,Delivered,Bingo Mad Angles 90g,Snacks,35.0,35.0
+ORD1454,P006,5.0,2025-01-03,Hyderabad,Cash On Delivery,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,340.0
+ORD2665,P015,2.0,2024-12-28,Kolkata,Debit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,130.0
+ORD1063,P031,1.0,2025-01-23,Pune,Net Banking,Delivered,Dove Soap 100g,Personal Care,55.0,55.0
+ORD1148,P030,6.0,2025-02-26,Delhi,Net Banking,Delivered,Lizol Disinfectant 1L,Household,175.0,1050.0
+ORD2509,P028,5.0,2025-01-08,Delhi,Net Banking,Delivered,Harpic Power Plus 500ml,Household,115.0,575.0
+ORD1505,P027,4.0,2025-01-25,Ahmedabad,Cash On Delivery,Delivered,Vim Dishwash Bar 200g,Household,35.0,140.0
+ORD2107,P034,9.0,2025-02-09,Delhi,Net Banking,Returned,Dettol Handwash 250ml,Personal Care,89.0,801.0
+ORD1411,P016,1.0,2025-01-15,Hyderabad,Credit Card,Delivered,Coca-Cola 750ml,Beverages,40.0,40.0
+ORD1948,P022,8.0,2024-12-23,Bangalore,UPI,Cancelled,Onion 1kg,Vegetables,28.0,224.0
+ORD2952,P100,10.0,2025-02-22,Kolkata,Net Banking,Returned,,,,
+ORD1843,P006,1.0,2024-12-12,Bangalore,Debit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,68.0
+ORD2967,P101,2.0,2025-02-27,Kolkata,Cash On Delivery,Cancelled,,,,
+ORD1310,P014,9.0,2024-12-14,Mumbai,Credit Card,Delivered,Haldiram Bhujia 200g,Snacks,80.0,720.0
+MISSING_ORDER_ID,P001,3.0,2024-12-22,Delhi,UPI,Delivered,Tata Salt 1kg,Staples,22.0,66.0
+ORD1675,P038,0.0,2025-01-05,Bangalore,Debit Card,Returned,Knorr Soup Tomato 44g,Ready to Cook,40.0,0.0
+ORD2390,P031,10.0,2025-01-09,Delhi,Cash On Delivery,Delivered,Dove Soap 100g,Personal Care,55.0,550.0
+ORD2733,P010,5.0,2025-02-28,Delhi,Debit Card,Cancelled,Nandini Paneer 200g,Dairy,90.0,450.0
+ORD1725,P017,0.0,2025-02-17,Mumbai,Credit Card,Delivered,Tropicana Orange 1L,Beverages,120.0,0.0
+ORD2768,P011,1.0,2025-01-01,Bangalore,UPI,Delivered,Lay's Classic Salted 26g,Snacks,20.0,20.0
+ORD2435,P017,6.0,2025-01-19,Delhi,UPI,Delivered,Tropicana Orange 1L,Beverages,120.0,720.0
+ORD2512,P002,5.0,2025-11-01,Kolkata,Net Banking,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,1375.0
+ORD1228,P012,3.0,2024-03-12,Bangalore,Net Banking,Cancelled,Bingo Mad Angles 90g,Snacks,35.0,105.0
+ORD1150,P025,1.0,2025-01-09,Mumbai,Cash On Delivery,Delivered,Capsicum 500g,Vegetables,45.0,45.0
+ORD1973,P027,10.0,2024-12-27,Hyderabad,Credit Card,Cancelled,Vim Dishwash Bar 200g,Household,35.0,350.0
+ORD2888,P016,0.0,2025-01-14,Chennai,UPI,Delivered,Coca-Cola 750ml,Beverages,40.0,0.0
+ORD2917,P023,3.0,2024-12-25,Kolkata,Cash On Delivery,Delivered,Potato 1kg,Vegetables,25.0,75.0
+ORD2261,P016,2.0,2025-12-02,Delhi,Cash On Delivery,Delivered,Coca-Cola 750ml,Beverages,40.0,80.0
+ORD2285,P004,5.0,2024-12-09,Kolkata,Cash On Delivery,Delivered,India Gate Basmati 1kg,Staples,110.0,550.0
+ORD2365,P032,2.0,2024-12-28,Kolkata,Net Banking,Returned,Head & Shoulders 340ml,Personal Care,299.0,598.0
+MISSING_ORDER_ID,P032,10.0,2024-12-07,Mumbai,Net Banking,Delivered,Head & Shoulders 340ml,Personal Care,299.0,2990.0
+ORD2004,P015,5.0,2024-12-02,Chennai,Debit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,325.0
+ORD2580,P023,9.0,2024-12-08,Bangalore,Debit Card,Delivered,Potato 1kg,Vegetables,25.0,225.0
+ORD1652,P101,5.0,2025-02-07,Kolkata,Cash On Delivery,Delivered,,,,
+ORD1039,P036,7.0,2025-01-23,Hyderabad,Cash On Delivery,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,98.0
+ORD2336,P036,2.0,2024-12-01,Pune,Net Banking,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,28.0
+ORD1017,P034,8.0,2024-12-12,Hyderabad,Credit Card,Delivered,Dettol Handwash 250ml,Personal Care,89.0,712.0
+MISSING_ORDER_ID,P004,6.0,2025-07-01,Ahmedabad,Credit Card,Cancelled,India Gate Basmati 1kg,Staples,110.0,660.0
+ORD2155,P040,10.0,2024-12-25,Bangalore,Credit Card,Returned,Haldiram Dal Makhani 300g,Ready to Cook,85.0,850.0
+ORD1147,P013,8.0,2024-12-29,Hyderabad,Credit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,240.0
+ORD1208,P027,6.0,2025-02-28,Mumbai,Credit Card,Delivered,Vim Dishwash Bar 200g,Household,35.0,210.0
+ORD2896,P001,4.0,2025-01-16,Ahmedabad,Credit Card,Delivered,Tata Salt 1kg,Staples,22.0,88.0
+ORD1011,P013,10.0,2025-01-09,Hyderabad,UPI,Delivered,Britannia Good Day 120g,Snacks,30.0,300.0
+MISSING_ORDER_ID,P014,10.0,2024-12-05,Mumbai,Cash On Delivery,Returned,Haldiram Bhujia 200g,Snacks,80.0,800.0
+ORD1413,P023,9.0,2025-01-01,Ahmedabad,UPI,Cancelled,Potato 1kg,Vegetables,25.0,225.0
+ORD1894,P038,6.0,2025-01-08,Pune,Credit Card,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,240.0
+ORD1477,P034,8.0,2025-01-30,Pune,Credit Card,Delivered,Dettol Handwash 250ml,Personal Care,89.0,712.0
+ORD2437,P020,1.0,2025-01-08,Pune,Cash On Delivery,Delivered,Nescafe Classic 50g,Beverages,185.0,185.0
+ORD2430,P013,10.0,2025-02-27,Bangalore,Cash On Delivery,Returned,Britannia Good Day 120g,Snacks,30.0,300.0
+ORD2666,P039,4.0,2025-01-17,Ahmedabad,UPI,Cancelled,Sunfeast Yippee Noodles,Ready to Cook,14.0,56.0
+ORD2455,P006,6.0,2025-02-24,Chennai,Credit Card,Cancelled,Amul Full Cream Milk 1L,Dairy,68.0,408.0
+ORD2168,P039,2.0,2024-12-01,Pune,Cash On Delivery,Returned,Sunfeast Yippee Noodles,Ready to Cook,14.0,28.0
+ORD2143,P030,3.0,2025-02-06,Delhi,Cash On Delivery,Delivered,Lizol Disinfectant 1L,Household,175.0,525.0
+ORD1256,P002,9.0,2025-02-20,Delhi,Cash On Delivery,Returned,Aashirvaad Atta 5kg,Staples,275.0,2475.0
+ORD2405,P009,5.0,2025-02-01,Bangalore,Credit Card,Delivered,Amul Cheese Slices 200g,Dairy,135.0,675.0
+ORD2092,P022,1.0,2025-01-07,Ahmedabad,UPI,Delivered,Onion 1kg,Vegetables,28.0,28.0
+ORD1964,P004,4.0,2024-12-26,Delhi,Net Banking,Returned,India Gate Basmati 1kg,Staples,110.0,440.0
+ORD1493,P021,5.0,2025-01-25,Kolkata,UPI,Delivered,Tomato 1kg,Vegetables,35.0,175.0
+ORD1812,P022,3.0,2025-02-20,Pune,Cash On Delivery,Delivered,Onion 1kg,Vegetables,28.0,84.0
+ORD1820,P028,3.0,2024-12-03,Mumbai,Net Banking,Cancelled,Harpic Power Plus 500ml,Household,115.0,345.0
+MISSING_ORDER_ID,P007,8.0,2025-02-17,Delhi,Credit Card,Delivered,Amul Butter 500g,Dairy,285.0,2280.0
+ORD2127,P028,0.0,2024-12-26,Hyderabad,Credit Card,Delivered,Harpic Power Plus 500ml,Household,115.0,0.0
+ORD1632,P039,9.0,2025-02-12,Mumbai,Debit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,126.0
+ORD1950,P023,1.0,2025-01-13,Ahmedabad,UPI,Delivered,Potato 1kg,Vegetables,25.0,25.0
+ORD1845,P026,6.0,2025-01-03,Delhi,Cash On Delivery,Delivered,Surf Excel 1kg,Household,195.0,1170.0
+ORD1249,P021,5.0,2024-12-28,Hyderabad,Credit Card,Cancelled,Tomato 1kg,Vegetables,35.0,175.0
+ORD2713,P020,5.0,2025-02-18,Hyderabad,Net Banking,Delivered,Nescafe Classic 50g,Beverages,185.0,925.0
+ORD2694,P011,0.0,2024-12-06,Ahmedabad,Credit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,0.0
+ORD2360,P005,9.0,2025-01-17,Ahmedabad,UPI,Returned,Toor Dal 500g,Staples,68.0,612.0
+ORD1162,P021,10.0,2024-12-29,Bangalore,UPI,Delivered,Tomato 1kg,Vegetables,35.0,350.0
+ORD1168,P026,6.0,2024-12-11,Ahmedabad,Cash On Delivery,Cancelled,Surf Excel 1kg,Household,195.0,1170.0
+MISSING_ORDER_ID,P024,4.0,2025-01-17,Chennai,UPI,Cancelled,Spinach 250g,Vegetables,20.0,80.0
+ORD2369,P019,0.0,2025-01-19,Ahmedabad,UPI,Cancelled,Tata Tea Premium 500g,Beverages,220.0,0.0
+ORD2352,P039,1.0,2025-01-06,Ahmedabad,Credit Card,Returned,Sunfeast Yippee Noodles,Ready to Cook,14.0,14.0
+ORD1755,P003,4.0,2024-12-29,Mumbai,Cash On Delivery,Returned,Fortune Sunflower Oil 1L,Staples,135.0,540.0
+ORD2736,P020,9.0,2024-12-22,Delhi,UPI,Delivered,Nescafe Classic 50g,Beverages,185.0,1665.0
+ORD2042,P029,6.0,2024-12-06,Pune,Cash On Delivery,Delivered,Colin Glass Cleaner 500ml,Household,95.0,570.0
+ORD2824,P007,6.0,2025-01-22,Delhi,Cash On Delivery,Returned,Amul Butter 500g,Dairy,285.0,1710.0
+ORD2609,P026,0.0,2025-02-07,Hyderabad,UPI,Cancelled,Surf Excel 1kg,Household,195.0,0.0
+ORD2230,P005,10.0,2025-02-15,Chennai,Cash On Delivery,Delivered,Toor Dal 500g,Staples,68.0,680.0
+ORD2191,P002,8.0,2025-02-19,Ahmedabad,Cash On Delivery,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,2200.0
+ORD1810,P011,10.0,2025-02-10,Mumbai,UPI,Delivered,Lay's Classic Salted 26g,Snacks,20.0,200.0
+ORD2849,P015,6.0,2024-12-30,Ahmedabad,Cash On Delivery,Cancelled,Parle-G Biscuits 800g,Snacks,65.0,390.0
+ORD2645,P006,2.0,2025-01-11,Bangalore,Net Banking,Cancelled,Amul Full Cream Milk 1L,Dairy,68.0,136.0
+ORD1776,P029,0.0,2024-12-08,Hyderabad,Cash On Delivery,Delivered,Colin Glass Cleaner 500ml,Household,95.0,0.0
+ORD2013,P022,1.0,2025-02-22,Kolkata,Credit Card,Delivered,Onion 1kg,Vegetables,28.0,28.0
+ORD1012,P038,7.0,2024-12-22,Chennai,Net Banking,Returned,Knorr Soup Tomato 44g,Ready to Cook,40.0,280.0
+ORD2098,P039,8.0,2024-12-09,Chennai,Credit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,112.0
+ORD2333,P030,0.0,2025-09-01,Bangalore,Cash On Delivery,Delivered,Lizol Disinfectant 1L,Household,175.0,0.0
+ORD1432,P101,3.0,2025-01-30,Mumbai,Credit Card,Cancelled,,,,
+ORD1337,P016,10.0,2025-02-28,Bangalore,Net Banking,Delivered,Coca-Cola 750ml,Beverages,40.0,400.0
+ORD1504,P023,3.0,2024-12-12,Ahmedabad,Credit Card,Delivered,Potato 1kg,Vegetables,25.0,75.0
+ORD1884,P014,4.0,2025-02-24,Delhi,Debit Card,Delivered,Haldiram Bhujia 200g,Snacks,80.0,320.0
+ORD2815,P025,5.0,2025-01-07,Chennai,Credit Card,Delivered,Capsicum 500g,Vegetables,45.0,225.0
+ORD2868,P018,6.0,2024-12-19,Pune,Debit Card,Cancelled,Red Bull 250ml,Beverages,125.0,750.0
+ORD1187,P006,3.0,2025-02-25,Chennai,Net Banking,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,204.0
+ORD1189,P018,8.0,2024-12-25,Kolkata,Net Banking,Delivered,Red Bull 250ml,Beverages,125.0,1000.0
+ORD2012,P011,4.0,2025-10-02,Pune,Net Banking,Delivered,Lay's Classic Salted 26g,Snacks,20.0,80.0
+ORD2392,P040,2.0,2025-02-24,Chennai,UPI,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,170.0
+ORD2701,P024,9.0,2025-02-21,Delhi,Debit Card,Delivered,Spinach 250g,Vegetables,20.0,180.0
+ORD1728,P011,7.0,2024-12-27,Ahmedabad,Cash On Delivery,Returned,Lay's Classic Salted 26g,Snacks,20.0,140.0
+ORD1112,P024,9.0,2024-12-14,Pune,Credit Card,Delivered,Spinach 250g,Vegetables,20.0,180.0
+ORD1248,P018,6.0,2025-01-27,Bangalore,Cash On Delivery,Delivered,Red Bull 250ml,Beverages,125.0,750.0
+ORD1958,P002,9.0,2025-01-08,Kolkata,Credit Card,Delivered,Aashirvaad Atta 5kg,Staples,275.0,2475.0
+ORD1152,P014,9.0,2024-12-11,Bangalore,Debit Card,Delivered,Haldiram Bhujia 200g,Snacks,80.0,720.0
+ORD2294,P036,4.0,2025-02-14,Pune,UPI,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,56.0
+ORD1696,P031,9.0,2025-01-12,Mumbai,Credit Card,Delivered,Dove Soap 100g,Personal Care,55.0,495.0
+ORD2015,P007,10.0,2025-01-19,Pune,Cash On Delivery,Returned,Amul Butter 500g,Dairy,285.0,2850.0
+ORD1061,P023,9.0,2024-12-31,Bangalore,Debit Card,Delivered,Potato 1kg,Vegetables,25.0,225.0
+ORD2866,P040,1.0,2025-02-27,Pune,Net Banking,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,85.0
+ORD1234,P011,3.0,2025-01-10,Chennai,UPI,Delivered,Lay's Classic Salted 26g,Snacks,20.0,60.0
+ORD1736,P006,1.0,2024-12-25,Pune,Net Banking,Returned,Amul Full Cream Milk 1L,Dairy,68.0,68.0
+ORD2140,P013,10.0,2024-12-07,Pune,Debit Card,Returned,Britannia Good Day 120g,Snacks,30.0,300.0
+ORD2279,P020,5.0,2025-01-29,Pune,Credit Card,Delivered,Nescafe Classic 50g,Beverages,185.0,925.0
+ORD2077,P038,10.0,2025-01-08,Ahmedabad,Cash On Delivery,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,400.0
+ORD2413,P009,6.0,2025-10-02,Ahmedabad,Credit Card,Delivered,Amul Cheese Slices 200g,Dairy,135.0,810.0
+ORD2577,P011,8.0,2025-02-24,Mumbai,Net Banking,Returned,Lay's Classic Salted 26g,Snacks,20.0,160.0
+ORD1801,P013,0.0,2025-01-21,Hyderabad,Debit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,0.0
+ORD2673,P040,7.0,2024-12-28,Bangalore,Credit Card,Cancelled,Haldiram Dal Makhani 300g,Ready to Cook,85.0,595.0
+ORD1227,P002,9.0,2024-12-08,Hyderabad,Net Banking,Delivered,Aashirvaad Atta 5kg,Staples,275.0,2475.0
+ORD1034,P027,1.0,2025-01-19,Ahmedabad,Cash On Delivery,Delivered,Vim Dishwash Bar 200g,Household,35.0,35.0
+ORD1158,P032,3.0,2024-12-08,Kolkata,Cash On Delivery,Delivered,Head & Shoulders 340ml,Personal Care,299.0,897.0
+ORD1609,P039,6.0,2025-02-21,Chennai,UPI,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,84.0
+ORD2875,P034,5.0,2025-01-17,Kolkata,Credit Card,Cancelled,Dettol Handwash 250ml,Personal Care,89.0,445.0
+ORD2657,P015,8.0,2024-12-18,Ahmedabad,Debit Card,Returned,Parle-G Biscuits 800g,Snacks,65.0,520.0
+ORD2156,P026,1.0,2025-01-07,Bangalore,Net Banking,Delivered,Surf Excel 1kg,Household,195.0,195.0
+ORD2520,P100,4.0,2024-12-04,Delhi,Net Banking,Delivered,,,,
+ORD1711,P038,3.0,2025-10-01,Mumbai,Credit Card,Returned,Knorr Soup Tomato 44g,Ready to Cook,40.0,120.0
+ORD2629,P099,0.0,2024-12-25,Delhi,Credit Card,Returned,,,,
+ORD1712,P034,4.0,2024-12-17,Ahmedabad,Net Banking,Delivered,Dettol Handwash 250ml,Personal Care,89.0,356.0
+ORD2930,P001,9.0,2025-02-14,Pune,Debit Card,Delivered,Tata Salt 1kg,Staples,22.0,198.0
+ORD2614,P038,10.0,2024-12-06,Delhi,Cash On Delivery,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,400.0
+ORD1172,P031,7.0,2025-01-27,Ahmedabad,Credit Card,Delivered,Dove Soap 100g,Personal Care,55.0,385.0
+ORD1295,P039,10.0,2025-09-02,Bangalore,UPI,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,140.0
+ORD1131,P016,2.0,2025-02-09,Chennai,Net Banking,Cancelled,Coca-Cola 750ml,Beverages,40.0,80.0
+ORD1426,P031,1.0,2024-12-03,Ahmedabad,Credit Card,Cancelled,Dove Soap 100g,Personal Care,55.0,55.0
+ORD2386,P015,1.0,2025-01-15,Pune,Credit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,65.0
+ORD2354,P015,4.0,2025-04-01,Pune,Credit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,260.0
+ORD2950,P003,2.0,2025-02-15,Kolkata,Debit Card,Returned,Fortune Sunflower Oil 1L,Staples,135.0,270.0
+ORD1430,P040,9.0,2024-12-31,Ahmedabad,Cash On Delivery,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,765.0
+ORD2183,P036,6.0,2025-02-04,Bangalore,Net Banking,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,84.0
+ORD1909,P013,7.0,2025-01-02,Delhi,Cash On Delivery,Delivered,Britannia Good Day 120g,Snacks,30.0,210.0
+MISSING_ORDER_ID,P021,4.0,2024-12-26,Mumbai,Cash On Delivery,Delivered,Tomato 1kg,Vegetables,35.0,140.0
+ORD2162,P013,3.0,2025-02-11,Delhi,Debit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,90.0
+ORD1582,P017,8.0,2025-01-11,Pune,Net Banking,Cancelled,Tropicana Orange 1L,Beverages,120.0,960.0
+ORD2269,P025,9.0,2024-12-08,Hyderabad,Net Banking,Delivered,Capsicum 500g,Vegetables,45.0,405.0
+ORD1982,P013,7.0,2025-02-02,Mumbai,Net Banking,Returned,Britannia Good Day 120g,Snacks,30.0,210.0
+ORD2534,P039,2.0,2025-01-13,Hyderabad,Debit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,28.0
+ORD1642,P010,7.0,2024-12-13,Bangalore,Cash On Delivery,Delivered,Nandini Paneer 200g,Dairy,90.0,630.0
+ORD2484,P040,1.0,2024-12-14,Kolkata,Debit Card,Cancelled,Haldiram Dal Makhani 300g,Ready to Cook,85.0,85.0
+ORD1429,P002,2.0,2025-01-19,Hyderabad,Debit Card,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,550.0
+ORD2953,P003,0.0,2024-12-22,Hyderabad,Credit Card,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,0.0
+ORD1483,P011,8.0,2025-01-19,Ahmedabad,UPI,Delivered,Lay's Classic Salted 26g,Snacks,20.0,160.0
+ORD2721,P028,2.0,2025-02-12,Pune,Net Banking,Delivered,Harpic Power Plus 500ml,Household,115.0,230.0
+ORD2803,P002,4.0,2025-01-01,Ahmedabad,Debit Card,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,1100.0
+ORD1304,P016,9.0,2024-12-06,Mumbai,Debit Card,Delivered,Coca-Cola 750ml,Beverages,40.0,360.0
+ORD2388,P020,4.0,2025-01-29,Kolkata,Credit Card,Delivered,Nescafe Classic 50g,Beverages,185.0,740.0
+ORD2258,P002,7.0,2025-02-16,Kolkata,Debit Card,Returned,Aashirvaad Atta 5kg,Staples,275.0,1925.0
+ORD2359,P015,1.0,2025-02-23,Ahmedabad,Credit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,65.0
+ORD2638,P100,10.0,2025-01-09,Chennai,Cash On Delivery,Delivered,,,,
+ORD1277,P037,10.0,2025-02-25,Delhi,Cash On Delivery,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,550.0
+ORD2631,P022,1.0,2025-01-11,Bangalore,Net Banking,Delivered,Onion 1kg,Vegetables,28.0,28.0
+ORD1826,P003,1.0,2024-12-14,Kolkata,UPI,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,135.0
+ORD1782,P038,5.0,2025-02-09,Chennai,Credit Card,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,200.0
+ORD1049,P029,5.0,2025-12-01,Pune,Cash On Delivery,Delivered,Colin Glass Cleaner 500ml,Household,95.0,475.0
+ORD2325,P039,3.0,2025-02-22,Pune,Net Banking,Cancelled,Sunfeast Yippee Noodles,Ready to Cook,14.0,42.0
+ORD2981,P020,9.0,2024-12-24,Bangalore,Net Banking,Returned,Nescafe Classic 50g,Beverages,185.0,1665.0
+ORD2844,P002,5.0,2025-01-26,Delhi,UPI,Returned,Aashirvaad Atta 5kg,Staples,275.0,1375.0
+ORD1855,P013,7.0,2025-02-03,Mumbai,Net Banking,Delivered,Britannia Good Day 120g,Snacks,30.0,210.0
+ORD1045,P018,7.0,2025-01-25,Pune,Cash On Delivery,Cancelled,Red Bull 250ml,Beverages,125.0,875.0
+ORD2848,P025,4.0,2025-01-01,Mumbai,Net Banking,Delivered,Capsicum 500g,Vegetables,45.0,180.0
+ORD2452,P013,4.0,2024-12-29,Kolkata,Debit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,120.0
+ORD2382,P023,0.0,2025-02-12,Chennai,Credit Card,Delivered,Potato 1kg,Vegetables,25.0,0.0
+ORD1229,P011,8.0,2024-12-18,Bangalore,Cash On Delivery,Cancelled,Lay's Classic Salted 26g,Snacks,20.0,160.0
+ORD2059,P037,10.0,2025-01-03,Ahmedabad,Credit Card,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,550.0
+MISSING_ORDER_ID,P036,3.0,2025-01-20,Hyderabad,Credit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,42.0
+ORD2998,P022,5.0,2024-12-05,Ahmedabad,UPI,Delivered,Onion 1kg,Vegetables,28.0,140.0
+ORD2137,P037,2.0,2025-02-21,Chennai,Debit Card,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,110.0
+ORD2238,P004,7.0,2025-01-21,Chennai,UPI,Delivered,India Gate Basmati 1kg,Staples,110.0,770.0
+ORD2099,P003,4.0,2024-12-12,Pune,Credit Card,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,540.0
+ORD2703,P016,4.0,2025-02-03,Mumbai,Credit Card,Returned,Coca-Cola 750ml,Beverages,40.0,160.0
+ORD1386,P022,6.0,2025-02-10,Bangalore,Cash On Delivery,Cancelled,Onion 1kg,Vegetables,28.0,168.0
+ORD1942,P022,6.0,2025-02-19,Kolkata,Debit Card,Cancelled,Onion 1kg,Vegetables,28.0,168.0
+ORD1936,P028,6.0,2025-01-14,Bangalore,Cash On Delivery,Returned,Harpic Power Plus 500ml,Household,115.0,690.0
+ORD2250,P002,9.0,2025-02-23,Chennai,UPI,Returned,Aashirvaad Atta 5kg,Staples,275.0,2475.0
+ORD2031,P002,2.0,2025-01-02,Delhi,Cash On Delivery,Delivered,Aashirvaad Atta 5kg,Staples,275.0,550.0
+ORD1474,P006,9.0,2025-02-07,Mumbai,UPI,Returned,Amul Full Cream Milk 1L,Dairy,68.0,612.0
+ORD2453,P006,7.0,2025-02-15,Mumbai,UPI,Cancelled,Amul Full Cream Milk 1L,Dairy,68.0,476.0
+ORD1312,P020,10.0,2024-12-30,Ahmedabad,Cash On Delivery,Delivered,Nescafe Classic 50g,Beverages,185.0,1850.0
+ORD2119,P039,4.0,2024-12-14,Hyderabad,Debit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,56.0
+ORD1645,P005,1.0,2025-01-08,Pune,Net Banking,Delivered,Toor Dal 500g,Staples,68.0,68.0
+ORD1966,P002,5.0,2024-12-02,Bangalore,Debit Card,Returned,Aashirvaad Atta 5kg,Staples,275.0,1375.0
+ORD1314,P035,7.0,2025-01-24,Pune,Net Banking,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,735.0
+ORD1651,P022,10.0,2025-02-01,Delhi,Net Banking,Delivered,Onion 1kg,Vegetables,28.0,280.0
+ORD1196,P030,9.0,2024-12-12,Ahmedabad,Debit Card,Returned,Lizol Disinfectant 1L,Household,175.0,1575.0
+ORD1305,P024,4.0,2024-12-10,Chennai,Cash On Delivery,Returned,Spinach 250g,Vegetables,20.0,80.0
+ORD1265,P038,2.0,2025-01-12,Hyderabad,UPI,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,80.0
+ORD1770,P013,8.0,2025-02-19,Mumbai,Credit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,240.0
+ORD1176,P038,8.0,2025-02-19,Ahmedabad,Net Banking,Cancelled,Knorr Soup Tomato 44g,Ready to Cook,40.0,320.0
+ORD3000,P038,6.0,2025-02-27,Hyderabad,Debit Card,Returned,Knorr Soup Tomato 44g,Ready to Cook,40.0,240.0
+ORD2469,P023,2.0,2024-12-27,Pune,Cash On Delivery,Returned,Potato 1kg,Vegetables,25.0,50.0
+ORD2810,P016,2.0,2024-12-28,Chennai,Debit Card,Returned,Coca-Cola 750ml,Beverages,40.0,80.0
+ORD1726,P013,2.0,2024-12-28,Mumbai,Debit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,60.0
+ORD2335,P021,3.0,2024-12-24,Hyderabad,Cash On Delivery,Cancelled,Tomato 1kg,Vegetables,35.0,105.0
+ORD1941,P033,1.0,2024-12-19,Mumbai,Debit Card,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,129.0
+ORD1778,P001,7.0,2024-08-12,Mumbai,Credit Card,Delivered,Tata Salt 1kg,Staples,22.0,154.0
+ORD2503,P011,1.0,2025-02-11,Bangalore,UPI,Delivered,Lay's Classic Salted 26g,Snacks,20.0,20.0
+ORD1974,P013,2.0,2025-01-09,Hyderabad,Cash On Delivery,Delivered,Britannia Good Day 120g,Snacks,30.0,60.0
+ORD2785,P002,4.0,2024-12-07,Kolkata,Debit Card,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1100.0
+MISSING_ORDER_ID,P037,8.0,2025-01-19,Ahmedabad,Debit Card,Returned,MTR Upma Mix 200g,Ready to Cook,55.0,440.0
+ORD1924,P039,7.0,2025-01-24,Hyderabad,Debit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,98.0
+ORD2449,P022,6.0,2024-12-06,Kolkata,Cash On Delivery,Delivered,Onion 1kg,Vegetables,28.0,168.0
+ORD2456,P002,1.0,2025-01-13,Mumbai,Net Banking,Returned,Aashirvaad Atta 5kg,Staples,275.0,275.0
+ORD2161,P036,6.0,2024-12-18,Kolkata,UPI,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,84.0
+ORD1183,P031,0.0,2025-05-02,Ahmedabad,Debit Card,Delivered,Dove Soap 100g,Personal Care,55.0,0.0
+ORD1072,P036,10.0,2024-12-30,Pune,Credit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,140.0
+ORD1710,P039,1.0,2025-01-25,Pune,Net Banking,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,14.0
+ORD1916,P005,7.0,2024-12-19,Hyderabad,UPI,Cancelled,Toor Dal 500g,Staples,68.0,476.0
+ORD2708,P032,9.0,2024-12-13,Bangalore,Net Banking,Cancelled,Head & Shoulders 340ml,Personal Care,299.0,2691.0
+ORD2204,P030,10.0,2025-01-23,Mumbai,Debit Card,Returned,Lizol Disinfectant 1L,Household,175.0,1750.0
+ORD1082,P020,9.0,2024-12-09,Ahmedabad,Cash On Delivery,Cancelled,Nescafe Classic 50g,Beverages,185.0,1665.0
+ORD1951,P001,10.0,2025-01-19,Chennai,UPI,Returned,Tata Salt 1kg,Staples,22.0,220.0
+ORD1355,P004,7.0,2025-02-20,Pune,Cash On Delivery,Cancelled,India Gate Basmati 1kg,Staples,110.0,770.0
+ORD2598,P009,7.0,2024-12-28,Ahmedabad,UPI,Delivered,Amul Cheese Slices 200g,Dairy,135.0,945.0
+ORD2219,P021,4.0,2025-01-26,Delhi,Credit Card,Delivered,Tomato 1kg,Vegetables,35.0,140.0
+ORD2146,P025,1.0,2025-01-13,Bangalore,Debit Card,Delivered,Capsicum 500g,Vegetables,45.0,45.0
+ORD1422,P002,4.0,2025-02-18,Delhi,UPI,Returned,Aashirvaad Atta 5kg,Staples,275.0,1100.0
+ORD2876,P014,2.0,2024-12-02,Mumbai,Cash On Delivery,Delivered,Haldiram Bhujia 200g,Snacks,80.0,160.0
+ORD1979,P015,4.0,2025-02-10,Ahmedabad,Debit Card,Cancelled,Parle-G Biscuits 800g,Snacks,65.0,260.0
+ORD2316,P020,8.0,2025-01-12,Pune,UPI,Delivered,Nescafe Classic 50g,Beverages,185.0,1480.0
+ORD1479,P022,10.0,2025-01-04,Kolkata,Debit Card,Delivered,Onion 1kg,Vegetables,28.0,280.0
+ORD1949,P026,6.0,2024-12-18,Pune,Credit Card,Delivered,Surf Excel 1kg,Household,195.0,1170.0
+ORD1575,P012,0.0,2025-02-13,Pune,Net Banking,Delivered,Bingo Mad Angles 90g,Snacks,35.0,0.0
+ORD2299,P024,10.0,2025-02-01,Delhi,Debit Card,Delivered,Spinach 250g,Vegetables,20.0,200.0
+ORD1188,P014,3.0,2024-12-24,Ahmedabad,Net Banking,Cancelled,Haldiram Bhujia 200g,Snacks,80.0,240.0
+ORD1318,P037,10.0,2025-05-02,Chennai,Credit Card,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,550.0
+ORD1811,P099,4.0,2025-02-20,Delhi,Net Banking,Returned,,,,
+ORD2968,P006,8.0,2025-02-03,Bangalore,Credit Card,Cancelled,Amul Full Cream Milk 1L,Dairy,68.0,544.0
+ORD2560,P036,4.0,2024-12-03,Hyderabad,UPI,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,56.0
+ORD2922,P011,3.0,2025-01-11,Delhi,Net Banking,Delivered,Lay's Classic Salted 26g,Snacks,20.0,60.0
+ORD2661,P036,2.0,2025-01-21,Mumbai,Credit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,28.0
+ORD2065,P100,3.0,2025-02-16,Mumbai,UPI,Returned,,,,
+ORD1343,P026,3.0,2024-12-05,Pune,UPI,Returned,Surf Excel 1kg,Household,195.0,585.0
+ORD1807,P018,10.0,2024-04-12,Pune,Credit Card,Delivered,Red Bull 250ml,Beverages,125.0,1250.0
+ORD2407,P024,8.0,2025-02-08,Ahmedabad,UPI,Returned,Spinach 250g,Vegetables,20.0,160.0
+ORD2962,P022,1.0,2025-01-17,Ahmedabad,Credit Card,Returned,Onion 1kg,Vegetables,28.0,28.0
+ORD2090,P030,6.0,2025-02-19,Pune,Debit Card,Returned,Lizol Disinfectant 1L,Household,175.0,1050.0
+ORD2125,P006,4.0,2025-02-28,Mumbai,Cash On Delivery,Returned,Amul Full Cream Milk 1L,Dairy,68.0,272.0
+ORD2475,P003,7.0,2025-02-27,Pune,Net Banking,Cancelled,Fortune Sunflower Oil 1L,Staples,135.0,945.0
+ORD2784,P010,7.0,2025-02-12,Mumbai,Cash On Delivery,Cancelled,Nandini Paneer 200g,Dairy,90.0,630.0
+ORD1455,P039,1.0,2025-01-03,Bangalore,Credit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,14.0
+ORD1197,P099,8.0,2025-01-02,Pune,UPI,Delivered,,,,
+ORD2343,P015,1.0,2025-01-20,Hyderabad,UPI,Cancelled,Parle-G Biscuits 800g,Snacks,65.0,65.0
+ORD2677,P037,7.0,2024-12-21,Mumbai,UPI,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,385.0
+ORD1217,P008,2.0,2024-12-26,Bangalore,Net Banking,Delivered,Mother Dairy Curd 400g,Dairy,48.0,96.0
+ORD2597,P031,1.0,2025-01-31,Delhi,Debit Card,Cancelled,Dove Soap 100g,Personal Care,55.0,55.0
+ORD2704,P032,9.0,2025-08-02,Ahmedabad,UPI,Cancelled,Head & Shoulders 340ml,Personal Care,299.0,2691.0
+ORD1080,P031,9.0,2025-01-01,Bangalore,Net Banking,Delivered,Dove Soap 100g,Personal Care,55.0,495.0
+ORD1128,P014,3.0,2025-02-17,Kolkata,Credit Card,Returned,Haldiram Bhujia 200g,Snacks,80.0,240.0
+ORD2057,P015,4.0,2024-12-28,Pune,Debit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,260.0
+ORD1331,P016,9.0,2025-01-12,Chennai,Debit Card,Delivered,Coca-Cola 750ml,Beverages,40.0,360.0
+ORD2745,P036,6.0,2025-01-01,Chennai,Net Banking,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,84.0
+ORD1381,P003,8.0,2025-01-11,Bangalore,UPI,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,1080.0
+ORD2851,P031,3.0,2024-12-21,Ahmedabad,Cash On Delivery,Delivered,Dove Soap 100g,Personal Care,55.0,165.0
+ORD1647,P039,3.0,2025-02-16,Hyderabad,Net Banking,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,42.0
+ORD2997,P004,4.0,2025-01-05,Bangalore,Net Banking,Cancelled,India Gate Basmati 1kg,Staples,110.0,440.0
+ORD2492,P006,4.0,2024-12-20,Mumbai,UPI,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,272.0
+ORD2906,P007,6.0,2024-12-13,Bangalore,Net Banking,Delivered,Amul Butter 500g,Dairy,285.0,1710.0
+ORD2323,P023,7.0,2024-12-30,Delhi,UPI,Delivered,Potato 1kg,Vegetables,25.0,175.0
+ORD1608,P014,10.0,2025-02-21,Mumbai,Credit Card,Returned,Haldiram Bhujia 200g,Snacks,80.0,800.0
+ORD1166,P015,4.0,2024-12-23,Delhi,UPI,Delivered,Parle-G Biscuits 800g,Snacks,65.0,260.0
+ORD2055,P034,7.0,2025-01-22,Ahmedabad,Cash On Delivery,Delivered,Dettol Handwash 250ml,Personal Care,89.0,623.0
+ORD1349,P013,9.0,2025-01-29,Chennai,Net Banking,Returned,Britannia Good Day 120g,Snacks,30.0,270.0
+ORD1600,P006,0.0,2024-12-03,Delhi,Credit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,0.0
+ORD2538,P007,3.0,2024-12-18,Hyderabad,Cash On Delivery,Returned,Amul Butter 500g,Dairy,285.0,855.0
+ORD2482,P026,9.0,2025-02-23,Mumbai,Net Banking,Delivered,Surf Excel 1kg,Household,195.0,1755.0
+ORD1203,P034,9.0,2025-02-23,Chennai,Credit Card,Delivered,Dettol Handwash 250ml,Personal Care,89.0,801.0
+MISSING_ORDER_ID,P018,3.0,2025-01-29,Chennai,Cash On Delivery,Delivered,Red Bull 250ml,Beverages,125.0,375.0
+ORD2758,P006,4.0,2025-02-12,Mumbai,UPI,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,272.0
+ORD1590,P021,6.0,2024-12-05,Bangalore,Credit Card,Returned,Tomato 1kg,Vegetables,35.0,210.0
+ORD2026,P028,7.0,2025-01-17,Kolkata,Net Banking,Cancelled,Harpic Power Plus 500ml,Household,115.0,805.0
+ORD1852,P007,4.0,2024-12-23,Chennai,Debit Card,Delivered,Amul Butter 500g,Dairy,285.0,1140.0
+ORD2626,P003,6.0,2025-01-28,Kolkata,Credit Card,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,810.0
+ORD1862,P015,4.0,2025-01-05,Pune,Cash On Delivery,Cancelled,Parle-G Biscuits 800g,Snacks,65.0,260.0
+ORD2814,P008,0.0,2024-12-18,Kolkata,Credit Card,Delivered,Mother Dairy Curd 400g,Dairy,48.0,0.0
+ORD1579,P033,10.0,2025-02-23,Bangalore,Net Banking,Returned,Colgate Strong Teeth 300g,Personal Care,129.0,1290.0
+ORD2646,P015,8.0,2024-12-26,Mumbai,Credit Card,Cancelled,Parle-G Biscuits 800g,Snacks,65.0,520.0
+ORD1722,P009,3.0,2025-01-18,Chennai,UPI,Delivered,Amul Cheese Slices 200g,Dairy,135.0,405.0
+ORD1233,P036,2.0,2025-02-02,Kolkata,Debit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,28.0
+ORD1244,P010,6.0,2024-12-19,Kolkata,UPI,Delivered,Nandini Paneer 200g,Dairy,90.0,540.0
+ORD1130,P001,6.0,2024-12-14,Kolkata,Credit Card,Returned,Tata Salt 1kg,Staples,22.0,132.0
+ORD1362,P039,7.0,2025-02-15,Delhi,Credit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,98.0
+ORD1739,P024,1.0,2024-12-27,Delhi,UPI,Returned,Spinach 250g,Vegetables,20.0,20.0
+ORD2899,P015,7.0,2025-01-31,Mumbai,Debit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,455.0
+ORD1563,P010,10.0,2025-02-03,Ahmedabad,Credit Card,Delivered,Nandini Paneer 200g,Dairy,90.0,900.0
+ORD1159,P007,2.0,2025-01-04,Kolkata,Net Banking,Cancelled,Amul Butter 500g,Dairy,285.0,570.0
+ORD2565,P023,10.0,2025-01-15,Hyderabad,Net Banking,Delivered,Potato 1kg,Vegetables,25.0,250.0
+ORD2148,P002,1.0,2025-02-27,Pune,UPI,Delivered,Aashirvaad Atta 5kg,Staples,275.0,275.0
+ORD2637,P024,10.0,2024-12-06,Bangalore,Debit Card,Returned,Spinach 250g,Vegetables,20.0,200.0
+ORD1048,P008,2.0,2025-01-30,Ahmedabad,Cash On Delivery,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,96.0
+ORD1134,P022,10.0,2025-02-27,Mumbai,Net Banking,Delivered,Onion 1kg,Vegetables,28.0,280.0
+ORD1586,P007,5.0,2025-01-12,Chennai,Debit Card,Cancelled,Amul Butter 500g,Dairy,285.0,1425.0
+ORD2552,P019,1.0,2025-01-30,Mumbai,Cash On Delivery,Returned,Tata Tea Premium 500g,Beverages,220.0,220.0
+ORD2504,P023,0.0,2024-12-26,Pune,Credit Card,Delivered,Potato 1kg,Vegetables,25.0,0.0
+ORD1133,P023,0.0,2025-01-08,Pune,Net Banking,Returned,Potato 1kg,Vegetables,25.0,0.0
+ORD1633,P022,8.0,2024-12-14,Kolkata,UPI,Delivered,Onion 1kg,Vegetables,28.0,224.0
+ORD1029,P013,0.0,2025-01-10,Kolkata,Net Banking,Returned,Britannia Good Day 120g,Snacks,30.0,0.0
+ORD1136,P036,6.0,2024-12-08,Bangalore,Net Banking,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,84.0
+ORD1686,P027,3.0,2024-12-10,Mumbai,Credit Card,Cancelled,Vim Dishwash Bar 200g,Household,35.0,105.0
+ORD1495,P004,10.0,2025-02-03,Delhi,Net Banking,Cancelled,India Gate Basmati 1kg,Staples,110.0,1100.0
+MISSING_ORDER_ID,P038,10.0,2024-12-18,Kolkata,Cash On Delivery,Cancelled,Knorr Soup Tomato 44g,Ready to Cook,40.0,400.0
+ORD2486,P038,7.0,2025-01-14,Hyderabad,Net Banking,Returned,Knorr Soup Tomato 44g,Ready to Cook,40.0,280.0
+ORD2440,P011,1.0,2025-01-26,Kolkata,Cash On Delivery,Delivered,Lay's Classic Salted 26g,Snacks,20.0,20.0
+ORD1509,P019,9.0,2025-01-13,Ahmedabad,Credit Card,Delivered,Tata Tea Premium 500g,Beverages,220.0,1980.0
+ORD2037,P026,6.0,2024-12-09,Delhi,UPI,Delivered,Surf Excel 1kg,Household,195.0,1170.0
+ORD1580,P026,10.0,2025-10-01,Kolkata,Credit Card,Returned,Surf Excel 1kg,Household,195.0,1950.0
+ORD1110,P020,1.0,2025-02-19,Hyderabad,Credit Card,Delivered,Nescafe Classic 50g,Beverages,185.0,185.0
+ORD2078,P017,7.0,2024-12-20,Delhi,Net Banking,Delivered,Tropicana Orange 1L,Beverages,120.0,840.0
+ORD2799,P039,6.0,2025-01-24,Kolkata,Cash On Delivery,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,84.0
+ORD1374,P039,4.0,2025-01-08,Ahmedabad,Debit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,56.0
+ORD1098,P002,9.0,2025-01-06,Delhi,UPI,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,2475.0
+ORD2081,P003,2.0,2024-12-02,Bangalore,Net Banking,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,270.0
+ORD1472,P011,0.0,2024-12-02,Delhi,UPI,Returned,Lay's Classic Salted 26g,Snacks,20.0,0.0
+ORD2699,P010,4.0,2025-02-12,Kolkata,Credit Card,Delivered,Nandini Paneer 200g,Dairy,90.0,360.0
+ORD2794,P031,7.0,2025-01-15,Mumbai,Credit Card,Delivered,Dove Soap 100g,Personal Care,55.0,385.0
+ORD1103,P005,9.0,2024-12-10,Chennai,UPI,Delivered,Toor Dal 500g,Staples,68.0,612.0
+ORD1721,P002,3.0,2025-03-01,Delhi,Net Banking,Delivered,Aashirvaad Atta 5kg,Staples,275.0,825.0
+ORD2548,P009,4.0,2025-02-22,Ahmedabad,Net Banking,Returned,Amul Cheese Slices 200g,Dairy,135.0,540.0
+ORD2582,P013,0.0,2024-12-28,Pune,Debit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,0.0
+ORD1545,P035,3.0,2024-12-16,Hyderabad,Cash On Delivery,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,315.0
+ORD1680,P004,7.0,2025-02-06,Bangalore,UPI,Cancelled,India Gate Basmati 1kg,Staples,110.0,770.0
+ORD1760,P021,10.0,2025-02-27,Pune,UPI,Delivered,Tomato 1kg,Vegetables,35.0,350.0
+ORD1275,P100,4.0,2025-01-16,Ahmedabad,UPI,Delivered,,,,
+ORD1078,P006,5.0,2025-01-23,Delhi,Cash On Delivery,Cancelled,Amul Full Cream Milk 1L,Dairy,68.0,340.0
+ORD1995,P031,7.0,2025-01-18,Bangalore,Cash On Delivery,Delivered,Dove Soap 100g,Personal Care,55.0,385.0
+ORD2129,P007,3.0,2024-12-20,Kolkata,UPI,Delivered,Amul Butter 500g,Dairy,285.0,855.0
+ORD2732,P009,9.0,2025-02-09,Kolkata,Cash On Delivery,Delivered,Amul Cheese Slices 200g,Dairy,135.0,1215.0
+ORD2533,P029,5.0,2024-12-07,Chennai,UPI,Delivered,Colin Glass Cleaner 500ml,Household,95.0,475.0
+ORD2777,P021,0.0,2025-01-27,Delhi,Credit Card,Delivered,Tomato 1kg,Vegetables,35.0,0.0
+ORD1913,P031,3.0,2025-01-12,Mumbai,Cash On Delivery,Delivered,Dove Soap 100g,Personal Care,55.0,165.0
+ORD1688,P032,8.0,2025-02-22,Hyderabad,Cash On Delivery,Delivered,Head & Shoulders 340ml,Personal Care,299.0,2392.0
+ORD1532,P021,8.0,2024-12-20,Delhi,UPI,Returned,Tomato 1kg,Vegetables,35.0,280.0
+ORD1181,P024,7.0,2024-06-12,Kolkata,Debit Card,Returned,Spinach 250g,Vegetables,20.0,140.0
+ORD1101,P014,3.0,2025-02-01,Bangalore,Debit Card,Delivered,Haldiram Bhujia 200g,Snacks,80.0,240.0
+ORD1873,P024,10.0,2025-01-23,Kolkata,Credit Card,Cancelled,Spinach 250g,Vegetables,20.0,200.0
+ORD2283,P013,7.0,2024-12-02,Mumbai,UPI,Cancelled,Britannia Good Day 120g,Snacks,30.0,210.0
+ORD2891,P034,7.0,2024-12-31,Delhi,Cash On Delivery,Returned,Dettol Handwash 250ml,Personal Care,89.0,623.0
+ORD1443,P036,9.0,2025-12-02,Hyderabad,UPI,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,126.0
+ORD1488,P008,7.0,2025-01-03,Mumbai,Debit Card,Returned,Mother Dairy Curd 400g,Dairy,48.0,336.0
+ORD1291,P025,7.0,2024-12-28,Kolkata,UPI,Delivered,Capsicum 500g,Vegetables,45.0,315.0
+ORD2011,P008,10.0,2025-02-01,Mumbai,Debit Card,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,480.0
+ORD2281,P004,9.0,2024-12-25,Bangalore,Cash On Delivery,Delivered,India Gate Basmati 1kg,Staples,110.0,990.0
+MISSING_ORDER_ID,P039,9.0,2025-01-05,Pune,Net Banking,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,126.0
+ORD2222,P025,7.0,2025-01-15,Bangalore,Credit Card,Cancelled,Capsicum 500g,Vegetables,45.0,315.0
+ORD1387,P002,5.0,2025-01-30,Bangalore,UPI,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,1375.0
+ORD1599,P002,8.0,2025-01-02,Delhi,Credit Card,Delivered,Aashirvaad Atta 5kg,Staples,275.0,2200.0
+ORD2363,P033,9.0,2025-02-19,Pune,Credit Card,Returned,Colgate Strong Teeth 300g,Personal Care,129.0,1161.0
+ORD1986,P012,2.0,2025-02-04,Delhi,UPI,Returned,Bingo Mad Angles 90g,Snacks,35.0,70.0
+ORD2068,P099,3.0,2025-02-14,Bangalore,Debit Card,Delivered,,,,
+ORD2691,P001,10.0,2025-01-01,Kolkata,Credit Card,Delivered,Tata Salt 1kg,Staples,22.0,220.0
+ORD2213,P029,3.0,2025-01-16,Chennai,Cash On Delivery,Delivered,Colin Glass Cleaner 500ml,Household,95.0,285.0
+ORD2994,P009,6.0,2024-12-03,Ahmedabad,Cash On Delivery,Delivered,Amul Cheese Slices 200g,Dairy,135.0,810.0
+ORD1350,P014,10.0,2024-12-24,Mumbai,Net Banking,Returned,Haldiram Bhujia 200g,Snacks,80.0,800.0
+ORD2753,P034,0.0,2024-12-01,Delhi,Debit Card,Delivered,Dettol Handwash 250ml,Personal Care,89.0,0.0
+ORD1518,P013,9.0,2024-12-24,Kolkata,Cash On Delivery,Delivered,Britannia Good Day 120g,Snacks,30.0,270.0
+ORD1917,P025,0.0,2025-02-05,Chennai,Credit Card,Delivered,Capsicum 500g,Vegetables,45.0,0.0
+ORD1831,P036,7.0,2025-02-13,Chennai,Debit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,98.0
+ORD1351,P006,2.0,2025-01-06,Pune,Cash On Delivery,Cancelled,Amul Full Cream Milk 1L,Dairy,68.0,136.0
+ORD1729,P023,9.0,2024-12-09,Ahmedabad,Credit Card,Returned,Potato 1kg,Vegetables,25.0,225.0
+ORD2892,P001,2.0,2024-12-17,Delhi,Debit Card,Cancelled,Tata Salt 1kg,Staples,22.0,44.0
+ORD2948,P032,3.0,2025-02-22,Kolkata,Debit Card,Delivered,Head & Shoulders 340ml,Personal Care,299.0,897.0
+MISSING_ORDER_ID,P016,7.0,2024-12-26,Chennai,Cash On Delivery,Delivered,Coca-Cola 750ml,Beverages,40.0,280.0
+ORD2878,P008,4.0,2024-12-13,Bangalore,Credit Card,Delivered,Mother Dairy Curd 400g,Dairy,48.0,192.0
+ORD2767,P007,2.0,2024-12-10,Hyderabad,Net Banking,Cancelled,Amul Butter 500g,Dairy,285.0,570.0
+ORD1832,P009,7.0,2024-12-14,Bangalore,Net Banking,Delivered,Amul Cheese Slices 200g,Dairy,135.0,945.0
+ORD1552,P011,9.0,2025-01-02,Delhi,UPI,Returned,Lay's Classic Salted 26g,Snacks,20.0,180.0
+ORD1114,P007,6.0,2025-01-15,Mumbai,Debit Card,Delivered,Amul Butter 500g,Dairy,285.0,1710.0
+ORD2757,P011,1.0,2025-01-28,Delhi,Net Banking,Delivered,Lay's Classic Salted 26g,Snacks,20.0,20.0
+ORD1282,P039,5.0,2025-02-26,Chennai,Credit Card,Returned,Sunfeast Yippee Noodles,Ready to Cook,14.0,70.0
+ORD2021,P021,1.0,2025-01-25,Ahmedabad,Credit Card,Cancelled,Tomato 1kg,Vegetables,35.0,35.0
+ORD1565,P025,7.0,2025-02-22,Mumbai,Debit Card,Delivered,Capsicum 500g,Vegetables,45.0,315.0
+ORD2496,P033,5.0,2024-12-09,Ahmedabad,UPI,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,645.0
+ORD1137,P030,4.0,2025-02-26,Chennai,Net Banking,Delivered,Lizol Disinfectant 1L,Household,175.0,700.0
+ORD1557,P022,4.0,2025-02-26,Kolkata,Debit Card,Returned,Onion 1kg,Vegetables,28.0,112.0
+ORD1751,P036,6.0,2025-01-27,Bangalore,Debit Card,Returned,Maggi Noodles 70g,Ready to Cook,14.0,84.0
+ORD2687,P012,5.0,2025-01-10,Ahmedabad,Net Banking,Delivered,Bingo Mad Angles 90g,Snacks,35.0,175.0
+ORD1740,P020,9.0,2025-01-10,Chennai,Cash On Delivery,Cancelled,Nescafe Classic 50g,Beverages,185.0,1665.0
+ORD2727,P003,7.0,2024-12-27,Ahmedabad,Cash On Delivery,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,945.0
+ORD1169,P021,5.0,2025-01-04,Mumbai,UPI,Cancelled,Tomato 1kg,Vegetables,35.0,175.0
+ORD2809,P037,3.0,2024-12-15,Bangalore,UPI,Returned,MTR Upma Mix 200g,Ready to Cook,55.0,165.0
+ORD2121,P032,10.0,2025-02-14,Hyderabad,Cash On Delivery,Cancelled,Head & Shoulders 340ml,Personal Care,299.0,2990.0
+MISSING_ORDER_ID,P003,1.0,2025-02-14,Hyderabad,Cash On Delivery,Returned,Fortune Sunflower Oil 1L,Staples,135.0,135.0
+ORD1044,P023,10.0,2024-12-14,Chennai,Net Banking,Returned,Potato 1kg,Vegetables,25.0,250.0
+ORD1308,P006,1.0,2024-12-24,Kolkata,Net Banking,Returned,Amul Full Cream Milk 1L,Dairy,68.0,68.0
+ORD1163,P038,8.0,2025-01-13,Chennai,Cash On Delivery,Returned,Knorr Soup Tomato 44g,Ready to Cook,40.0,320.0
+ORD1694,P019,5.0,2025-03-01,Hyderabad,Cash On Delivery,Returned,Tata Tea Premium 500g,Beverages,220.0,1100.0
+ORD1640,P002,10.0,2024-12-31,Kolkata,Cash On Delivery,Delivered,Aashirvaad Atta 5kg,Staples,275.0,2750.0
+ORD1999,P021,7.0,2025-01-30,Delhi,UPI,Delivered,Tomato 1kg,Vegetables,35.0,245.0
+ORD2857,P021,0.0,2025-02-01,Pune,Cash On Delivery,Returned,Tomato 1kg,Vegetables,35.0,0.0
+ORD1367,P017,9.0,2024-12-19,Mumbai,Cash On Delivery,Delivered,Tropicana Orange 1L,Beverages,120.0,1080.0
+ORD1085,P027,7.0,2024-12-28,Kolkata,Cash On Delivery,Returned,Vim Dishwash Bar 200g,Household,35.0,245.0
+ORD1161,P020,8.0,2025-01-15,Chennai,Debit Card,Delivered,Nescafe Classic 50g,Beverages,185.0,1480.0
+ORD2159,P033,8.0,2025-02-04,Bangalore,Cash On Delivery,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,1032.0
+ORD2925,P032,3.0,2025-01-09,Bangalore,Debit Card,Cancelled,Head & Shoulders 340ml,Personal Care,299.0,897.0
+ORD2524,P002,5.0,2024-12-14,Chennai,Net Banking,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1375.0
+ORD2764,P014,2.0,2024-11-12,Pune,Cash On Delivery,Delivered,Haldiram Bhujia 200g,Snacks,80.0,160.0
+ORD2205,P019,10.0,2025-02-24,Chennai,Net Banking,Cancelled,Tata Tea Premium 500g,Beverages,220.0,2200.0
+ORD2755,P040,5.0,2025-02-20,Bangalore,Cash On Delivery,Returned,Haldiram Dal Makhani 300g,Ready to Cook,85.0,425.0
+ORD1375,P008,8.0,2024-12-04,Pune,UPI,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,384.0
+ORD1399,P011,6.0,2025-01-01,Bangalore,UPI,Delivered,Lay's Classic Salted 26g,Snacks,20.0,120.0
+ORD1018,P011,4.0,2025-02-28,Ahmedabad,Credit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,80.0
+ORD1875,P027,4.0,2024-12-31,Bangalore,Cash On Delivery,Returned,Vim Dishwash Bar 200g,Household,35.0,140.0
+ORD1236,P024,0.0,2025-01-08,Hyderabad,UPI,Delivered,Spinach 250g,Vegetables,20.0,0.0
+ORD2977,P029,4.0,2025-02-17,Mumbai,Credit Card,Delivered,Colin Glass Cleaner 500ml,Household,95.0,380.0
+ORD2608,P036,1.0,2024-12-27,Hyderabad,Cash On Delivery,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,14.0
+ORD2308,P002,6.0,2025-01-14,Mumbai,UPI,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1650.0
+MISSING_ORDER_ID,P008,3.0,2025-06-01,Bangalore,Cash On Delivery,Returned,Mother Dairy Curd 400g,Dairy,48.0,144.0
+ORD2487,P003,0.0,2024-12-22,Hyderabad,UPI,Cancelled,Fortune Sunflower Oil 1L,Staples,135.0,0.0
+ORD1356,P038,7.0,2025-01-10,Pune,Debit Card,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,280.0
+ORD2165,P019,2.0,2025-01-09,Hyderabad,Credit Card,Returned,Tata Tea Premium 500g,Beverages,220.0,440.0
+ORD2821,P013,1.0,2024-12-07,Hyderabad,UPI,Cancelled,Britannia Good Day 120g,Snacks,30.0,30.0
+ORD1323,P001,6.0,2025-01-03,Hyderabad,Debit Card,Delivered,Tata Salt 1kg,Staples,22.0,132.0
+ORD2973,P031,0.0,2025-01-08,Ahmedabad,Debit Card,Delivered,Dove Soap 100g,Personal Care,55.0,0.0
+ORD2696,P035,10.0,2024-12-30,Delhi,Debit Card,Returned,Himalaya Face Wash 100ml,Personal Care,105.0,1050.0
+ORD1416,P035,10.0,2024-12-02,Delhi,Net Banking,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,1050.0
+ORD2245,P026,2.0,2025-02-12,Mumbai,Debit Card,Delivered,Surf Excel 1kg,Household,195.0,390.0
+ORD2266,P004,7.0,2024-12-29,Pune,Net Banking,Delivered,India Gate Basmati 1kg,Staples,110.0,770.0
+ORD1327,P006,1.0,2024-12-16,Ahmedabad,Debit Card,Cancelled,Amul Full Cream Milk 1L,Dairy,68.0,68.0
+ORD2311,P021,4.0,2025-01-29,Kolkata,Net Banking,Delivered,Tomato 1kg,Vegetables,35.0,140.0
+ORD2075,P008,8.0,2024-12-22,Ahmedabad,UPI,Delivered,Mother Dairy Curd 400g,Dairy,48.0,384.0
+ORD1967,P008,8.0,2025-02-19,Hyderabad,Debit Card,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,384.0
+MISSING_ORDER_ID,P037,5.0,2024-12-15,Kolkata,Cash On Delivery,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,275.0
+ORD2871,P013,3.0,2024-12-04,Chennai,Credit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,90.0
+ORD1850,P019,7.0,2025-01-23,Kolkata,Debit Card,Returned,Tata Tea Premium 500g,Beverages,220.0,1540.0
+ORD2214,P014,9.0,2025-02-23,Hyderabad,UPI,Delivered,Haldiram Bhujia 200g,Snacks,80.0,720.0
+ORD1668,P012,2.0,2025-06-01,Ahmedabad,Debit Card,Returned,Bingo Mad Angles 90g,Snacks,35.0,70.0
+ORD2545,P012,8.0,2024-12-15,Bangalore,Net Banking,Cancelled,Bingo Mad Angles 90g,Snacks,35.0,280.0
+ORD1071,P022,7.0,2025-02-28,Chennai,UPI,Returned,Onion 1kg,Vegetables,28.0,196.0
+ORD1985,P035,6.0,2025-01-24,Kolkata,Debit Card,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,630.0
+ORD1154,P036,1.0,2024-12-31,Hyderabad,UPI,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,14.0
+ORD1511,P007,5.0,2024-12-07,Hyderabad,Credit Card,Delivered,Amul Butter 500g,Dairy,285.0,1425.0
+ORD2444,P101,4.0,2025-01-02,Pune,Net Banking,Delivered,,,,
+ORD1346,P001,1.0,2025-01-05,Delhi,Cash On Delivery,Cancelled,Tata Salt 1kg,Staples,22.0,22.0
+ORD2233,P002,4.0,2024-12-16,Pune,Net Banking,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1100.0
+ORD1469,P029,2.0,2024-12-15,Kolkata,Cash On Delivery,Returned,Colin Glass Cleaner 500ml,Household,95.0,190.0
+ORD1087,P015,10.0,2025-02-24,Kolkata,UPI,Returned,Parle-G Biscuits 800g,Snacks,65.0,650.0
+ORD1370,P013,9.0,2025-01-15,Pune,Debit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,270.0
+ORD2243,P002,5.0,2025-01-04,Kolkata,Cash On Delivery,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1375.0
+ORD1813,P017,5.0,2024-12-13,Hyderabad,UPI,Returned,Tropicana Orange 1L,Beverages,120.0,600.0
+ORD2115,P013,5.0,2025-02-24,Hyderabad,Cash On Delivery,Delivered,Britannia Good Day 120g,Snacks,30.0,150.0
+ORD1915,P036,6.0,2025-01-02,Bangalore,Debit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,84.0
+ORD2086,P004,5.0,2025-01-27,Bangalore,Credit Card,Cancelled,India Gate Basmati 1kg,Staples,110.0,550.0
+ORD2483,P004,0.0,2025-03-01,Hyderabad,Debit Card,Delivered,India Gate Basmati 1kg,Staples,110.0,0.0
+ORD2874,P026,2.0,2025-01-23,Bangalore,Cash On Delivery,Delivered,Surf Excel 1kg,Household,195.0,390.0
+ORD2789,P004,10.0,2025-02-07,Pune,Debit Card,Delivered,India Gate Basmati 1kg,Staples,110.0,1100.0
+ORD2812,P011,4.0,2025-02-22,Mumbai,Cash On Delivery,Delivered,Lay's Classic Salted 26g,Snacks,20.0,80.0
+ORD1062,P027,8.0,2025-02-04,Chennai,Cash On Delivery,Returned,Vim Dishwash Bar 200g,Household,35.0,280.0
+ORD2349,P007,2.0,2024-12-22,Kolkata,Credit Card,Delivered,Amul Butter 500g,Dairy,285.0,570.0
+ORD2780,P036,6.0,2025-12-01,Hyderabad,Debit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,84.0
+ORD2265,P026,1.0,2025-02-15,Mumbai,Net Banking,Delivered,Surf Excel 1kg,Household,195.0,195.0
+ORD1620,P001,5.0,2024-12-09,Kolkata,Net Banking,Delivered,Tata Salt 1kg,Staples,22.0,110.0
+ORD2990,P036,9.0,2025-01-26,Hyderabad,Debit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,126.0
+ORD2241,P016,1.0,2025-03-01,Kolkata,Net Banking,Delivered,Coca-Cola 750ml,Beverages,40.0,40.0
+ORD1508,P013,10.0,2025-02-16,Mumbai,UPI,Delivered,Britannia Good Day 120g,Snacks,30.0,300.0
+ORD1664,P028,2.0,2025-01-25,Ahmedabad,Debit Card,Delivered,Harpic Power Plus 500ml,Household,115.0,230.0
+ORD1014,P002,8.0,2025-01-12,Delhi,Net Banking,Delivered,Aashirvaad Atta 5kg,Staples,275.0,2200.0
+ORD2085,P024,5.0,2025-01-21,Kolkata,Credit Card,Cancelled,Spinach 250g,Vegetables,20.0,100.0
+ORD2216,P032,9.0,2025-02-23,Delhi,Debit Card,Delivered,Head & Shoulders 340ml,Personal Care,299.0,2691.0
+ORD1637,P007,10.0,2025-02-09,Kolkata,UPI,Delivered,Amul Butter 500g,Dairy,285.0,2850.0
+ORD1717,P017,4.0,2025-02-21,Kolkata,UPI,Returned,Tropicana Orange 1L,Beverages,120.0,480.0
+ORD2305,P001,7.0,2025-02-12,Mumbai,UPI,Delivered,Tata Salt 1kg,Staples,22.0,154.0
+ORD1342,P039,1.0,2025-01-06,Chennai,Credit Card,Cancelled,Sunfeast Yippee Noodles,Ready to Cook,14.0,14.0
+ORD1525,P003,2.0,2025-01-29,Bangalore,Cash On Delivery,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,270.0
+ORD1021,P023,9.0,2025-02-11,Delhi,UPI,Delivered,Potato 1kg,Vegetables,25.0,225.0
+ORD2800,P033,7.0,2025-02-21,Pune,Cash On Delivery,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,903.0
+ORD2345,P022,1.0,2024-12-21,Hyderabad,UPI,Returned,Onion 1kg,Vegetables,28.0,28.0
+ORD2837,P006,7.0,2024-12-02,Mumbai,Net Banking,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,476.0
+ORD2954,P023,1.0,2025-01-24,Bangalore,Credit Card,Delivered,Potato 1kg,Vegetables,25.0,25.0
+ORD1698,P019,2.0,2025-01-10,Kolkata,Debit Card,Returned,Tata Tea Premium 500g,Beverages,220.0,440.0
+ORD1981,P003,2.0,2024-12-18,Chennai,Cash On Delivery,Returned,Fortune Sunflower Oil 1L,Staples,135.0,270.0
+ORD2089,P001,6.0,2024-12-22,Chennai,Cash On Delivery,Delivered,Tata Salt 1kg,Staples,22.0,132.0
+MISSING_ORDER_ID,P024,10.0,2024-12-28,Pune,Credit Card,Cancelled,Spinach 250g,Vegetables,20.0,200.0
+ORD2951,P003,0.0,2025-09-01,Ahmedabad,Cash On Delivery,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,0.0
+ORD2999,P017,10.0,2025-02-02,Delhi,Debit Card,Returned,Tropicana Orange 1L,Beverages,120.0,1200.0
+ORD2401,P034,10.0,2024-12-07,Bangalore,Credit Card,Returned,Dettol Handwash 250ml,Personal Care,89.0,890.0
+ORD1543,P015,3.0,2025-01-22,Delhi,UPI,Delivered,Parle-G Biscuits 800g,Snacks,65.0,195.0
+ORD1784,P016,5.0,2024-12-15,Mumbai,Cash On Delivery,Returned,Coca-Cola 750ml,Beverages,40.0,200.0
+ORD2540,P026,0.0,2024-12-19,Delhi,Debit Card,Delivered,Surf Excel 1kg,Household,195.0,0.0
+ORD1100,P020,7.0,2024-12-21,Pune,Debit Card,Returned,Nescafe Classic 50g,Beverages,185.0,1295.0
+ORD2686,P039,2.0,2025-02-18,Ahmedabad,Credit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,28.0
+ORD1497,P004,5.0,2025-02-08,Kolkata,Cash On Delivery,Cancelled,India Gate Basmati 1kg,Staples,110.0,550.0
+ORD1704,P011,1.0,2024-12-11,Kolkata,Net Banking,Delivered,Lay's Classic Salted 26g,Snacks,20.0,20.0
+ORD2036,P006,7.0,2024-12-17,Mumbai,Cash On Delivery,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,476.0
+ORD1280,P008,3.0,2024-12-27,Chennai,Debit Card,Returned,Mother Dairy Curd 400g,Dairy,48.0,144.0
+ORD1186,P013,8.0,2024-12-26,Ahmedabad,UPI,Delivered,Britannia Good Day 120g,Snacks,30.0,240.0
+ORD1626,P024,1.0,2024-01-12,Pune,UPI,Cancelled,Spinach 250g,Vegetables,20.0,20.0
+ORD2489,P039,8.0,2024-12-19,Bangalore,Debit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,112.0
+ORD2551,P038,9.0,2025-03-01,Hyderabad,Debit Card,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,360.0
+ORD1803,P022,3.0,2025-01-17,Ahmedabad,Cash On Delivery,Delivered,Onion 1kg,Vegetables,28.0,84.0
+MISSING_ORDER_ID,P021,0.0,2025-01-28,Kolkata,Debit Card,Cancelled,Tomato 1kg,Vegetables,35.0,0.0
+ORD2601,P008,1.0,2025-01-22,Kolkata,UPI,Delivered,Mother Dairy Curd 400g,Dairy,48.0,48.0
+ORD2671,P018,8.0,2024-12-10,Bangalore,Net Banking,Delivered,Red Bull 250ml,Beverages,125.0,1000.0
+ORD1391,P027,0.0,2025-02-17,Mumbai,Credit Card,Delivered,Vim Dishwash Bar 200g,Household,35.0,0.0
+ORD2531,P039,1.0,2024-11-12,Delhi,Debit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,14.0
+ORD1817,P030,9.0,2024-12-09,Mumbai,Net Banking,Delivered,Lizol Disinfectant 1L,Household,175.0,1575.0
+ORD1005,P013,3.0,2024-12-27,Chennai,UPI,Cancelled,Britannia Good Day 120g,Snacks,30.0,90.0
+ORD2819,P023,9.0,2025-02-08,Mumbai,Credit Card,Returned,Potato 1kg,Vegetables,25.0,225.0
+ORD1530,P006,0.0,2024-12-21,Ahmedabad,UPI,Cancelled,Amul Full Cream Milk 1L,Dairy,68.0,0.0
+ORD2425,P029,3.0,2025-02-15,Kolkata,Credit Card,Delivered,Colin Glass Cleaner 500ml,Household,95.0,285.0
+ORD2707,P017,2.0,2024-12-11,Bangalore,Credit Card,Delivered,Tropicana Orange 1L,Beverages,120.0,240.0
+MISSING_ORDER_ID,P022,10.0,2024-12-04,Delhi,Credit Card,Returned,Onion 1kg,Vegetables,28.0,280.0
+ORD2715,P020,8.0,2024-12-10,Mumbai,Net Banking,Cancelled,Nescafe Classic 50g,Beverages,185.0,1480.0
+ORD1047,P006,10.0,2024-12-28,Pune,Debit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,680.0
+ORD2464,P036,2.0,2025-02-26,Pune,Credit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,28.0
+ORD2370,P023,3.0,2025-09-02,Hyderabad,Net Banking,Cancelled,Potato 1kg,Vegetables,25.0,75.0
+ORD1517,P032,6.0,2025-01-09,Bangalore,Debit Card,Cancelled,Head & Shoulders 340ml,Personal Care,299.0,1794.0
+ORD1471,P030,7.0,2024-12-15,Delhi,UPI,Cancelled,Lizol Disinfectant 1L,Household,175.0,1225.0
+ORD2208,P023,5.0,2025-01-24,Bangalore,UPI,Delivered,Potato 1kg,Vegetables,25.0,125.0
+ORD1442,P026,8.0,2024-12-08,Chennai,Credit Card,Delivered,Surf Excel 1kg,Household,195.0,1560.0
+ORD1294,P002,9.0,2024-12-21,Hyderabad,Credit Card,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,2475.0
+ORD1107,P006,6.0,2025-01-25,Delhi,Credit Card,Returned,Amul Full Cream Milk 1L,Dairy,68.0,408.0
+ORD1496,P034,2.0,2025-01-19,Hyderabad,Cash On Delivery,Delivered,Dettol Handwash 250ml,Personal Care,89.0,178.0
+ORD1395,P002,8.0,2024-12-26,Delhi,Cash On Delivery,Delivered,Aashirvaad Atta 5kg,Staples,275.0,2200.0
+ORD2893,P100,8.0,2025-02-22,Pune,UPI,Delivered,,,,
+ORD1336,P011,3.0,2025-02-19,Bangalore,Credit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,60.0
+MISSING_ORDER_ID,P022,5.0,2025-01-12,Kolkata,Debit Card,Returned,Onion 1kg,Vegetables,28.0,140.0
+ORD1589,P005,6.0,2024-12-17,Chennai,UPI,Delivered,Toor Dal 500g,Staples,68.0,408.0
+ORD2989,P015,9.0,2025-02-27,Mumbai,UPI,Returned,Parle-G Biscuits 800g,Snacks,65.0,585.0
+ORD2669,P023,8.0,2025-02-14,Bangalore,Debit Card,Delivered,Potato 1kg,Vegetables,25.0,200.0
+ORD1834,P015,2.0,2025-01-30,Pune,Debit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,130.0
+ORD2411,P026,2.0,2025-02-27,Kolkata,Net Banking,Delivered,Surf Excel 1kg,Household,195.0,390.0
+ORD1384,P017,1.0,2025-01-22,Ahmedabad,UPI,Cancelled,Tropicana Orange 1L,Beverages,120.0,120.0
+ORD1354,P038,9.0,2025-02-05,Delhi,UPI,Cancelled,Knorr Soup Tomato 44g,Ready to Cook,40.0,360.0
+ORD1860,P018,0.0,2025-01-16,Mumbai,Net Banking,Cancelled,Red Bull 250ml,Beverages,125.0,0.0
+ORD2223,P011,10.0,2025-01-19,Delhi,Net Banking,Returned,Lay's Classic Salted 26g,Snacks,20.0,200.0
+ORD2135,P034,1.0,2024-04-12,Mumbai,UPI,Cancelled,Dettol Handwash 250ml,Personal Care,89.0,89.0
+ORD1267,P028,3.0,2024-12-13,Mumbai,UPI,Returned,Harpic Power Plus 500ml,Household,115.0,345.0
+ORD2522,P014,7.0,2024-12-01,Kolkata,Cash On Delivery,Cancelled,Haldiram Bhujia 200g,Snacks,80.0,560.0
+ORD1733,P022,10.0,2024-12-31,Mumbai,Debit Card,Delivered,Onion 1kg,Vegetables,28.0,280.0
+ORD2988,P010,4.0,2024-12-17,Chennai,Net Banking,Cancelled,Nandini Paneer 200g,Dairy,90.0,360.0
+ORD1897,P038,10.0,2025-02-23,Kolkata,Cash On Delivery,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,400.0
+ORD1113,P002,4.0,2025-01-28,Mumbai,Debit Card,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1100.0
+ORD2684,P021,7.0,2025-01-07,Delhi,Cash On Delivery,Delivered,Tomato 1kg,Vegetables,35.0,245.0
+ORD1143,P021,9.0,2024-12-14,Pune,Debit Card,Delivered,Tomato 1kg,Vegetables,35.0,315.0
+ORD2979,P013,1.0,2024-12-12,Kolkata,Cash On Delivery,Delivered,Britannia Good Day 120g,Snacks,30.0,30.0
+ORD1377,P012,1.0,2025-01-28,Hyderabad,Cash On Delivery,Delivered,Bingo Mad Angles 90g,Snacks,35.0,35.0
+ORD2207,P022,0.0,2024-12-30,Delhi,Credit Card,Delivered,Onion 1kg,Vegetables,28.0,0.0
+ORD2834,P031,3.0,2024-03-12,Mumbai,Net Banking,Cancelled,Dove Soap 100g,Personal Care,55.0,165.0
+ORD2654,P015,3.0,2024-12-31,Kolkata,UPI,Delivered,Parle-G Biscuits 800g,Snacks,65.0,195.0
+ORD1457,P039,5.0,2025-08-02,Pune,Debit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,70.0
+ORD1771,P028,2.0,2025-01-25,Hyderabad,UPI,Delivered,Harpic Power Plus 500ml,Household,115.0,230.0
+ORD2603,P031,9.0,2025-02-17,Mumbai,Net Banking,Delivered,Dove Soap 100g,Personal Care,55.0,495.0
+ORD1833,P007,10.0,2024-12-01,Hyderabad,Credit Card,Delivered,Amul Butter 500g,Dairy,285.0,2850.0
+ORD2297,P030,6.0,2025-01-30,Mumbai,Net Banking,Cancelled,Lizol Disinfectant 1L,Household,175.0,1050.0
+ORD2167,P038,10.0,2024-12-30,Hyderabad,Debit Card,Cancelled,Knorr Soup Tomato 44g,Ready to Cook,40.0,400.0
+MISSING_ORDER_ID,P012,1.0,2025-02-27,Bangalore,Debit Card,Delivered,Bingo Mad Angles 90g,Snacks,35.0,35.0
+ORD1084,P023,9.0,2025-02-13,Pune,Cash On Delivery,Returned,Potato 1kg,Vegetables,25.0,225.0
+ORD2867,P015,5.0,2024-12-22,Mumbai,UPI,Delivered,Parle-G Biscuits 800g,Snacks,65.0,325.0
+ORD2702,P013,10.0,2025-01-13,Chennai,Cash On Delivery,Cancelled,Britannia Good Day 120g,Snacks,30.0,300.0
+ORD2526,P001,2.0,2025-01-21,Chennai,Debit Card,Cancelled,Tata Salt 1kg,Staples,22.0,44.0
+ORD1900,P006,0.0,2025-01-29,Hyderabad,Cash On Delivery,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,0.0
+ORD2790,P002,6.0,2024-12-28,Hyderabad,Credit Card,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,1650.0
+ORD1903,P030,3.0,2025-01-25,Chennai,Cash On Delivery,Delivered,Lizol Disinfectant 1L,Household,175.0,525.0
+ORD1907,P005,4.0,2025-01-18,Mumbai,Cash On Delivery,Returned,Toor Dal 500g,Staples,68.0,272.0
+ORD1070,P006,7.0,2025-01-26,Pune,Net Banking,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,476.0
+ORD1976,P015,4.0,2024-12-26,Bangalore,Cash On Delivery,Delivered,Parle-G Biscuits 800g,Snacks,65.0,260.0
+ORD2123,P028,4.0,2024-12-14,Ahmedabad,Credit Card,Delivered,Harpic Power Plus 500ml,Household,115.0,460.0
+ORD1840,P002,1.0,2024-12-13,Chennai,Credit Card,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,275.0
+ORD1271,P025,4.0,2025-01-13,Delhi,Cash On Delivery,Cancelled,Capsicum 500g,Vegetables,45.0,180.0
+ORD2064,P005,4.0,2024-12-07,Ahmedabad,Credit Card,Returned,Toor Dal 500g,Staples,68.0,272.0
+ORD1448,P003,6.0,2025-01-12,Mumbai,Net Banking,Returned,Fortune Sunflower Oil 1L,Staples,135.0,810.0
+ORD1139,P003,9.0,2025-01-26,Chennai,Cash On Delivery,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,1215.0
+ORD1836,P036,9.0,2025-01-29,Pune,Cash On Delivery,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,126.0
+ORD1373,P036,9.0,2024-12-19,Bangalore,Debit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,126.0
+ORD2898,P015,2.0,2024-12-13,Chennai,Credit Card,Cancelled,Parle-G Biscuits 800g,Snacks,65.0,130.0
+ORD2961,P030,5.0,2024-12-08,Hyderabad,Net Banking,Delivered,Lizol Disinfectant 1L,Household,175.0,875.0
+ORD1777,P023,1.0,2024-12-11,Ahmedabad,Credit Card,Delivered,Potato 1kg,Vegetables,25.0,25.0
+ORD1889,P035,10.0,2024-12-15,Ahmedabad,Credit Card,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,1050.0
+ORD2628,P031,9.0,2024-12-02,Chennai,UPI,Delivered,Dove Soap 100g,Personal Care,55.0,495.0
+ORD1854,P012,0.0,2025-01-06,Kolkata,Net Banking,Delivered,Bingo Mad Angles 90g,Snacks,35.0,0.0
+MISSING_ORDER_ID,P023,2.0,2025-02-28,Delhi,UPI,Returned,Potato 1kg,Vegetables,25.0,50.0
+ORD2083,P031,5.0,2025-01-20,Ahmedabad,UPI,Delivered,Dove Soap 100g,Personal Care,55.0,275.0
+ORD1779,P021,6.0,2024-12-15,Ahmedabad,UPI,Returned,Tomato 1kg,Vegetables,35.0,210.0
+ORD1529,P017,6.0,2025-07-01,Kolkata,Cash On Delivery,Returned,Tropicana Orange 1L,Beverages,120.0,720.0
+ORD2040,P035,4.0,2024-12-28,Hyderabad,Cash On Delivery,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,420.0
+ORD2929,P009,6.0,2025-01-24,Kolkata,Debit Card,Delivered,Amul Cheese Slices 200g,Dairy,135.0,810.0
+ORD2959,P012,2.0,2025-02-18,Mumbai,Net Banking,Delivered,Bingo Mad Angles 90g,Snacks,35.0,70.0
+ORD2319,P016,1.0,2025-01-19,Mumbai,Credit Card,Delivered,Coca-Cola 750ml,Beverages,40.0,40.0
+ORD1417,P035,3.0,2025-01-13,Delhi,Credit Card,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,315.0
+ORD1051,P005,8.0,2025-02-01,Delhi,UPI,Delivered,Toor Dal 500g,Staples,68.0,544.0
+MISSING_ORDER_ID,P003,8.0,2025-02-18,Mumbai,Net Banking,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,1080.0
+ORD1692,P001,3.0,2025-01-23,Bangalore,Credit Card,Delivered,Tata Salt 1kg,Staples,22.0,66.0
+ORD2039,P026,0.0,2024-12-02,Pune,UPI,Delivered,Surf Excel 1kg,Household,195.0,0.0
+ORD1607,P028,2.0,2025-02-03,Mumbai,Credit Card,Delivered,Harpic Power Plus 500ml,Household,115.0,230.0
+ORD1431,P031,9.0,2024-12-06,Kolkata,UPI,Delivered,Dove Soap 100g,Personal Care,55.0,495.0
+ORD2181,P028,3.0,2025-02-02,Bangalore,Credit Card,Delivered,Harpic Power Plus 500ml,Household,115.0,345.0
+MISSING_ORDER_ID,P011,3.0,2024-12-04,Bangalore,Debit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,60.0
+ORD2735,P026,9.0,2025-01-17,Mumbai,UPI,Delivered,Surf Excel 1kg,Household,195.0,1755.0
+MISSING_ORDER_ID,P019,10.0,2024-12-16,Delhi,Cash On Delivery,Cancelled,Tata Tea Premium 500g,Beverages,220.0,2200.0
+ORD1934,P036,6.0,2024-12-28,Bangalore,UPI,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,84.0
+ORD2158,P015,8.0,2025-02-16,Delhi,UPI,Delivered,Parle-G Biscuits 800g,Snacks,65.0,520.0
+ORD2049,P009,5.0,2025-01-18,Kolkata,UPI,Delivered,Amul Cheese Slices 200g,Dairy,135.0,675.0
+ORD1307,P017,7.0,2025-01-31,Ahmedabad,Credit Card,Delivered,Tropicana Orange 1L,Beverages,120.0,840.0
+ORD1945,P002,6.0,2025-01-14,Ahmedabad,Credit Card,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1650.0
+ORD1700,P006,0.0,2025-03-02,Pune,Cash On Delivery,Cancelled,Amul Full Cream Milk 1L,Dairy,68.0,0.0
+ORD1857,P013,3.0,2024-12-13,Kolkata,UPI,Delivered,Britannia Good Day 120g,Snacks,30.0,90.0
+ORD1720,P004,5.0,2024-12-17,Delhi,Net Banking,Cancelled,India Gate Basmati 1kg,Staples,110.0,550.0
+MISSING_ORDER_ID,P022,8.0,2025-01-09,Hyderabad,Net Banking,Cancelled,Onion 1kg,Vegetables,28.0,224.0
+ORD2811,P011,1.0,2025-02-02,Ahmedabad,Net Banking,Returned,Lay's Classic Salted 26g,Snacks,20.0,20.0
+ORD1921,P016,3.0,2024-12-15,Delhi,Net Banking,Cancelled,Coca-Cola 750ml,Beverages,40.0,120.0
+ORD1629,P027,4.0,2024-12-21,Pune,Cash On Delivery,Cancelled,Vim Dishwash Bar 200g,Household,35.0,140.0
+ORD2396,P034,10.0,2024-01-12,Kolkata,UPI,Returned,Dettol Handwash 250ml,Personal Care,89.0,890.0
+MISSING_ORDER_ID,P001,0.0,2024-12-08,Kolkata,Net Banking,Delivered,Tata Salt 1kg,Staples,22.0,0.0
+ORD2180,P011,1.0,2024-12-06,Delhi,Cash On Delivery,Delivered,Lay's Classic Salted 26g,Snacks,20.0,20.0
+ORD1992,P101,8.0,2024-08-12,Kolkata,UPI,Cancelled,,,,
+ORD1105,P039,10.0,2025-01-30,Hyderabad,Debit Card,Cancelled,Sunfeast Yippee Noodles,Ready to Cook,14.0,140.0
+ORD1221,P033,8.0,2024-12-12,Pune,UPI,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,1032.0
+ORD1216,P003,3.0,2025-11-02,Mumbai,Cash On Delivery,Cancelled,Fortune Sunflower Oil 1L,Staples,135.0,405.0
+ORD2993,P006,2.0,2025-03-02,Pune,UPI,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,136.0
+ORD1847,P008,3.0,2025-01-03,Mumbai,UPI,Delivered,Mother Dairy Curd 400g,Dairy,48.0,144.0
+ORD1978,P023,3.0,2025-01-10,Ahmedabad,Cash On Delivery,Delivered,Potato 1kg,Vegetables,25.0,75.0
+ORD1613,P015,9.0,2024-12-11,Chennai,Net Banking,Delivered,Parle-G Biscuits 800g,Snacks,65.0,585.0
+ORD2188,P035,10.0,2024-12-05,Hyderabad,Net Banking,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,1050.0
+ORD1738,P020,6.0,2024-12-31,Ahmedabad,Cash On Delivery,Returned,Nescafe Classic 50g,Beverages,185.0,1110.0
+ORD2196,P006,6.0,2024-12-11,Pune,Credit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,408.0
+MISSING_ORDER_ID,P004,6.0,2025-09-01,Kolkata,UPI,Delivered,India Gate Basmati 1kg,Staples,110.0,660.0
+ORD2688,P100,1.0,2024-12-23,Chennai,Cash On Delivery,Delivered,,,,
+ORD2791,P020,3.0,2024-12-29,Mumbai,Debit Card,Delivered,Nescafe Classic 50g,Beverages,185.0,555.0
+ORD1991,P019,6.0,2025-01-06,Hyderabad,Cash On Delivery,Delivered,Tata Tea Premium 500g,Beverages,220.0,1320.0
+ORD1333,P023,2.0,2025-01-13,Kolkata,Net Banking,Delivered,Potato 1kg,Vegetables,25.0,50.0
+ORD1593,P040,7.0,2024-12-17,Kolkata,Cash On Delivery,Cancelled,Haldiram Dal Makhani 300g,Ready to Cook,85.0,595.0
+ORD2964,P033,2.0,2025-01-07,Mumbai,Cash On Delivery,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,258.0
+ORD1041,P030,2.0,2025-01-18,Chennai,Cash On Delivery,Delivered,Lizol Disinfectant 1L,Household,175.0,350.0
+ORD2836,P008,10.0,2024-12-07,Delhi,Debit Card,Delivered,Mother Dairy Curd 400g,Dairy,48.0,480.0
+ORD1706,P037,2.0,2025-01-20,Kolkata,Credit Card,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,110.0
+ORD1190,P011,8.0,2025-01-05,Hyderabad,Net Banking,Delivered,Lay's Classic Salted 26g,Snacks,20.0,160.0
+ORD2109,P006,0.0,2025-02-10,Hyderabad,UPI,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,0.0
+ORD1240,P011,9.0,2025-01-20,Mumbai,Net Banking,Delivered,Lay's Classic Salted 26g,Snacks,20.0,180.0
+MISSING_ORDER_ID,P017,2.0,2025-02-28,Delhi,Cash On Delivery,Delivered,Tropicana Orange 1L,Beverages,120.0,240.0
+ORD1899,P020,2.0,2025-01-07,Mumbai,Credit Card,Cancelled,Nescafe Classic 50g,Beverages,185.0,370.0
+ORD2404,P023,1.0,2025-01-14,Pune,Credit Card,Returned,Potato 1kg,Vegetables,25.0,25.0
+ORD2202,P011,7.0,2024-12-12,Mumbai,Debit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,140.0
+ORD1089,P030,3.0,2025-01-13,Pune,UPI,Delivered,Lizol Disinfectant 1L,Household,175.0,525.0
+ORD2093,P008,0.0,2025-01-10,Hyderabad,Cash On Delivery,Delivered,Mother Dairy Curd 400g,Dairy,48.0,0.0
+ORD1576,P026,0.0,2025-01-29,Hyderabad,Credit Card,Delivered,Surf Excel 1kg,Household,195.0,0.0
+ORD2112,P018,5.0,2024-12-15,Kolkata,Net Banking,Delivered,Red Bull 250ml,Beverages,125.0,625.0
+ORD2980,P019,7.0,2025-02-05,Kolkata,Net Banking,Cancelled,Tata Tea Premium 500g,Beverages,220.0,1540.0
+ORD1001,P023,2.0,2024-12-04,Chennai,Credit Card,Delivered,Potato 1kg,Vegetables,25.0,50.0
+ORD1239,P025,1.0,2025-02-08,Kolkata,Net Banking,Delivered,Capsicum 500g,Vegetables,45.0,45.0
+ORD2946,P011,2.0,2025-01-26,Pune,Credit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,40.0
+ORD2711,P015,9.0,2025-01-11,Ahmedabad,Net Banking,Cancelled,Parle-G Biscuits 800g,Snacks,65.0,585.0
+ORD2024,P037,3.0,2025-02-19,Bangalore,Net Banking,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,165.0
+ORD2720,P020,8.0,2025-02-13,Kolkata,Cash On Delivery,Delivered,Nescafe Classic 50g,Beverages,185.0,1480.0
+ORD2712,P008,6.0,2024-12-13,Bangalore,Credit Card,Delivered,Mother Dairy Curd 400g,Dairy,48.0,288.0
+ORD1861,P001,6.0,2025-01-11,Chennai,UPI,Delivered,Tata Salt 1kg,Staples,22.0,132.0
+ORD2189,P019,8.0,2025-02-19,Delhi,UPI,Delivered,Tata Tea Premium 500g,Beverages,220.0,1760.0
+MISSING_ORDER_ID,P024,3.0,2024-12-11,Mumbai,UPI,Returned,Spinach 250g,Vegetables,20.0,60.0
+ORD1363,P030,8.0,2024-12-17,Bangalore,Cash On Delivery,Delivered,Lizol Disinfectant 1L,Household,175.0,1400.0
+ORD1463,P018,8.0,2025-08-01,Chennai,Cash On Delivery,Delivered,Red Bull 250ml,Beverages,125.0,1000.0
+ORD1467,P036,0.0,2025-02-26,Chennai,Debit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,0.0
+ORD2571,P028,5.0,2025-02-21,Hyderabad,UPI,Delivered,Harpic Power Plus 500ml,Household,115.0,575.0
+ORD2880,P005,0.0,2025-01-16,Pune,Cash On Delivery,Delivered,Toor Dal 500g,Staples,68.0,0.0
+ORD1968,P002,1.0,2025-02-26,Delhi,Cash On Delivery,Delivered,Aashirvaad Atta 5kg,Staples,275.0,275.0
+ORD2937,P035,3.0,2024-12-31,Pune,Cash On Delivery,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,315.0
+ORD1164,P023,1.0,2024-12-08,Mumbai,UPI,Returned,Potato 1kg,Vegetables,25.0,25.0
+ORD1478,P004,6.0,2024-12-22,Delhi,Debit Card,Returned,India Gate Basmati 1kg,Staples,110.0,660.0
+MISSING_ORDER_ID,P004,0.0,2025-02-09,Mumbai,UPI,Delivered,India Gate Basmati 1kg,Staples,110.0,0.0
+ORD1932,P022,10.0,2025-02-24,Kolkata,UPI,Cancelled,Onion 1kg,Vegetables,28.0,280.0
+ORD2203,P029,9.0,2024-12-01,Chennai,Debit Card,Delivered,Colin Glass Cleaner 500ml,Household,95.0,855.0
+ORD2344,P023,3.0,2024-12-29,Bangalore,UPI,Cancelled,Potato 1kg,Vegetables,25.0,75.0
+ORD1665,P026,2.0,2025-02-24,Kolkata,Credit Card,Delivered,Surf Excel 1kg,Household,195.0,390.0
+ORD1636,P014,6.0,2025-02-23,Bangalore,UPI,Delivered,Haldiram Bhujia 200g,Snacks,80.0,480.0
+ORD1460,P036,7.0,2025-01-16,Kolkata,Credit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,98.0
+ORD2698,P010,9.0,2025-02-26,Bangalore,Credit Card,Delivered,Nandini Paneer 200g,Dairy,90.0,810.0
+ORD1795,P027,3.0,2024-12-28,Kolkata,Net Banking,Delivered,Vim Dishwash Bar 200g,Household,35.0,105.0
+ORD1020,P024,6.0,2025-02-11,Pune,Debit Card,Delivered,Spinach 250g,Vegetables,20.0,120.0
+ORD1125,P024,1.0,2025-02-16,Pune,Net Banking,Delivered,Spinach 250g,Vegetables,20.0,20.0
+ORD1893,P030,6.0,2024-12-22,Bangalore,Net Banking,Cancelled,Lizol Disinfectant 1L,Household,175.0,1050.0
+ORD2367,P024,8.0,2024-12-28,Hyderabad,Credit Card,Delivered,Spinach 250g,Vegetables,20.0,160.0
+ORD2985,P037,2.0,2025-01-24,Ahmedabad,Debit Card,Cancelled,MTR Upma Mix 200g,Ready to Cook,55.0,110.0
+ORD1937,P023,4.0,2025-01-10,Ahmedabad,Credit Card,Cancelled,Potato 1kg,Vegetables,25.0,100.0
+MISSING_ORDER_ID,P023,9.0,2025-06-02,Ahmedabad,Credit Card,Cancelled,Potato 1kg,Vegetables,25.0,225.0
+ORD1929,P036,2.0,2025-02-27,Ahmedabad,Debit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,28.0
+ORD2142,P020,5.0,2025-02-10,Mumbai,Debit Card,Cancelled,Nescafe Classic 50g,Beverages,185.0,925.0
+ORD1237,P022,5.0,2024-12-26,Delhi,UPI,Delivered,Onion 1kg,Vegetables,28.0,140.0
+ORD1531,P033,2.0,2025-02-03,Mumbai,UPI,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,258.0
+ORD2602,P016,2.0,2024-12-28,Mumbai,Cash On Delivery,Delivered,Coca-Cola 750ml,Beverages,40.0,80.0
+ORD1789,P001,8.0,2025-01-09,Pune,Debit Card,Returned,Tata Salt 1kg,Staples,22.0,176.0
+ORD1918,P007,4.0,2024-12-24,Mumbai,Credit Card,Cancelled,Amul Butter 500g,Dairy,285.0,1140.0
+ORD1490,P019,9.0,2025-02-24,Bangalore,UPI,Cancelled,Tata Tea Premium 500g,Beverages,220.0,1980.0
+ORD1428,P012,2.0,2025-01-08,Kolkata,UPI,Cancelled,Bingo Mad Angles 90g,Snacks,35.0,70.0
+ORD1657,P016,3.0,2024-12-22,Hyderabad,Credit Card,Delivered,Coca-Cola 750ml,Beverages,40.0,120.0
+ORD2210,P006,2.0,2025-01-17,Chennai,Credit Card,Returned,Amul Full Cream Milk 1L,Dairy,68.0,136.0
+ORD2138,P006,0.0,2025-06-01,Mumbai,Debit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,0.0
+ORD2293,P037,1.0,2025-02-22,Hyderabad,UPI,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,55.0
+ORD2300,P001,6.0,2024-12-12,Bangalore,Cash On Delivery,Returned,Tata Salt 1kg,Staples,22.0,132.0
+ORD2473,P011,1.0,2024-12-16,Hyderabad,Cash On Delivery,Delivered,Lay's Classic Salted 26g,Snacks,20.0,20.0
+ORD2108,P003,2.0,2025-01-12,Chennai,UPI,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,270.0
+ORD1519,P003,8.0,2025-01-29,Kolkata,UPI,Returned,Fortune Sunflower Oil 1L,Staples,135.0,1080.0
+ORD1804,P020,6.0,2025-04-02,Kolkata,Debit Card,Delivered,Nescafe Classic 50g,Beverages,185.0,1110.0
+ORD1191,P013,7.0,2024-12-06,Ahmedabad,Net Banking,Delivered,Britannia Good Day 120g,Snacks,30.0,210.0
+ORD1676,P012,0.0,2025-03-01,Chennai,Credit Card,Delivered,Bingo Mad Angles 90g,Snacks,35.0,0.0
+ORD1010,P036,0.0,2025-01-08,Hyderabad,Credit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,0.0
+ORD2722,P001,2.0,2024-12-21,Bangalore,UPI,Delivered,Tata Salt 1kg,Staples,22.0,44.0
+MISSING_ORDER_ID,P022,5.0,2025-01-12,Hyderabad,Credit Card,Returned,Onion 1kg,Vegetables,28.0,140.0
+ORD1266,P036,5.0,2025-02-21,Hyderabad,Cash On Delivery,Returned,Maggi Noodles 70g,Ready to Cook,14.0,70.0
+ORD1151,P038,3.0,2024-12-05,Chennai,Cash On Delivery,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,120.0
+ORD1622,P003,0.0,2024-12-11,Kolkata,UPI,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,0.0
+ORD2616,P029,9.0,2024-04-12,Mumbai,Cash On Delivery,Delivered,Colin Glass Cleaner 500ml,Household,95.0,855.0
+ORD1117,P023,10.0,2025-01-16,Bangalore,UPI,Delivered,Potato 1kg,Vegetables,25.0,250.0
+ORD1926,P039,7.0,2025-01-01,Kolkata,Credit Card,Cancelled,Sunfeast Yippee Noodles,Ready to Cook,14.0,98.0
+ORD2025,P004,1.0,2025-02-03,Mumbai,Net Banking,Delivered,India Gate Basmati 1kg,Staples,110.0,110.0
+ORD1842,P026,9.0,2025-01-22,Bangalore,UPI,Delivered,Surf Excel 1kg,Household,195.0,1755.0
+ORD1067,P023,5.0,2025-02-01,Mumbai,Net Banking,Delivered,Potato 1kg,Vegetables,25.0,125.0
+ORD2466,P023,9.0,2025-02-12,Pune,Net Banking,Delivered,Potato 1kg,Vegetables,25.0,225.0
+ORD1055,P016,10.0,2025-02-26,Hyderabad,Debit Card,Cancelled,Coca-Cola 750ml,Beverages,40.0,400.0
+ORD2797,P011,2.0,2025-01-14,Hyderabad,Credit Card,Cancelled,Lay's Classic Salted 26g,Snacks,20.0,40.0
+ORD2417,P016,3.0,2025-02-02,Ahmedabad,Debit Card,Cancelled,Coca-Cola 750ml,Beverages,40.0,120.0
+ORD2963,P040,2.0,2025-01-07,Kolkata,UPI,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,170.0
+ORD2515,P039,4.0,2025-01-22,Chennai,Credit Card,Returned,Sunfeast Yippee Noodles,Ready to Cook,14.0,56.0
+ORD1930,P039,5.0,2025-01-23,Mumbai,UPI,Returned,Sunfeast Yippee Noodles,Ready to Cook,14.0,70.0
+ORD2235,P100,2.0,2024-12-29,Chennai,UPI,Delivered,,,,
+ORD1695,P033,7.0,2025-02-10,Delhi,Cash On Delivery,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,903.0
+ORD1452,P018,0.0,2024-12-27,Mumbai,Debit Card,Delivered,Red Bull 250ml,Beverages,125.0,0.0
+ORD1025,P005,4.0,2025-01-09,Pune,UPI,Returned,Toor Dal 500g,Staples,68.0,272.0
+ORD2883,P033,7.0,2025-01-27,Hyderabad,Credit Card,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,903.0
+ORD2160,P101,9.0,2024-12-06,Delhi,Credit Card,Delivered,,,,
+ORD1988,P003,4.0,2024-12-12,Delhi,UPI,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,540.0
+ORD2194,P010,5.0,2025-02-08,Bangalore,Debit Card,Returned,Nandini Paneer 200g,Dairy,90.0,450.0
+ORD2822,P009,2.0,2024-12-12,Mumbai,Credit Card,Returned,Amul Cheese Slices 200g,Dairy,135.0,270.0
+ORD2773,P002,1.0,2025-01-07,Chennai,UPI,Returned,Aashirvaad Atta 5kg,Staples,275.0,275.0
+ORD1753,P099,5.0,2024-12-21,Chennai,Cash On Delivery,Delivered,,,,
+ORD1677,P006,5.0,2024-12-03,Delhi,Cash On Delivery,Returned,Amul Full Cream Milk 1L,Dairy,68.0,340.0
+ORD2485,P016,5.0,2025-01-15,Hyderabad,Credit Card,Delivered,Coca-Cola 750ml,Beverages,40.0,200.0
+ORD1178,P008,10.0,2025-01-18,Chennai,Cash On Delivery,Delivered,Mother Dairy Curd 400g,Dairy,48.0,480.0
+ORD1388,P040,6.0,2025-01-31,Chennai,Cash On Delivery,Cancelled,Haldiram Dal Makhani 300g,Ready to Cook,85.0,510.0
+ORD1501,P028,0.0,2025-02-09,Pune,Cash On Delivery,Cancelled,Harpic Power Plus 500ml,Household,115.0,0.0
+ORD1309,P006,3.0,2025-01-22,Bangalore,Net Banking,Returned,Amul Full Cream Milk 1L,Dairy,68.0,204.0
+ORD2748,P037,6.0,2025-01-20,Kolkata,Debit Card,Cancelled,MTR Upma Mix 200g,Ready to Cook,55.0,330.0
+ORD2829,P033,1.0,2024-12-01,Ahmedabad,Credit Card,Returned,Colgate Strong Teeth 300g,Personal Care,129.0,129.0
+ORD1624,P013,7.0,2025-01-13,Pune,Credit Card,Returned,Britannia Good Day 120g,Snacks,30.0,210.0
+ORD1167,P008,2.0,2025-02-28,Hyderabad,Debit Card,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,96.0
+ORD1334,P016,1.0,2025-01-16,Ahmedabad,Cash On Delivery,Delivered,Coca-Cola 750ml,Beverages,40.0,40.0
+ORD1054,P003,0.0,2024-12-31,Bangalore,Net Banking,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,0.0
+ORD1251,P025,9.0,2025-02-18,Kolkata,Net Banking,Delivered,Capsicum 500g,Vegetables,45.0,405.0
+ORD1707,P039,10.0,2024-12-19,Hyderabad,Debit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,140.0
+ORD2446,P002,7.0,2024-12-28,Mumbai,Debit Card,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,1925.0
+ORD2778,P012,9.0,2025-01-26,Bangalore,Credit Card,Cancelled,Bingo Mad Angles 90g,Snacks,35.0,315.0
+MISSING_ORDER_ID,P001,10.0,2025-02-24,Chennai,Credit Card,Cancelled,Tata Salt 1kg,Staples,22.0,220.0
+ORD2516,P026,0.0,2024-12-14,Delhi,Cash On Delivery,Returned,Surf Excel 1kg,Household,195.0,0.0
+ORD2604,P021,10.0,2024-12-27,Chennai,Credit Card,Cancelled,Tomato 1kg,Vegetables,35.0,350.0
+ORD1520,P003,2.0,2024-12-06,Delhi,Net Banking,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,270.0
+ORD2676,P002,7.0,2025-02-02,Chennai,UPI,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,1925.0
+MISSING_ORDER_ID,P011,4.0,2024-12-19,Hyderabad,Credit Card,Returned,Lay's Classic Salted 26g,Snacks,20.0,80.0
+ORD1984,P039,7.0,2025-02-18,Mumbai,Net Banking,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,98.0
+ORD1173,P010,2.0,2025-01-18,Bangalore,Cash On Delivery,Delivered,Nandini Paneer 200g,Dairy,90.0,180.0
+ORD1669,P035,10.0,2025-01-12,Pune,Debit Card,Cancelled,Himalaya Face Wash 100ml,Personal Care,105.0,1050.0
+ORD1491,P033,8.0,2025-01-25,Mumbai,Net Banking,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,1032.0
+ORD1919,P015,8.0,2024-12-28,Ahmedabad,Net Banking,Delivered,Parle-G Biscuits 800g,Snacks,65.0,520.0
+ORD1837,P007,6.0,2025-02-14,Chennai,Debit Card,Delivered,Amul Butter 500g,Dairy,285.0,1710.0
+MISSING_ORDER_ID,P027,7.0,2025-02-26,Chennai,Debit Card,Delivered,Vim Dishwash Bar 200g,Household,35.0,245.0
+ORD2730,P036,3.0,2025-02-20,Pune,Debit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,42.0
+ORD2309,P015,0.0,2024-12-06,Pune,Credit Card,Returned,Parle-G Biscuits 800g,Snacks,65.0,0.0
+ORD2273,P015,7.0,2025-01-01,Pune,Debit Card,Cancelled,Parle-G Biscuits 800g,Snacks,65.0,455.0
+ORD2398,P099,2.0,2024-12-24,Chennai,Cash On Delivery,Delivered,,,,
+ORD1394,P029,2.0,2025-03-01,Pune,UPI,Delivered,Colin Glass Cleaner 500ml,Household,95.0,190.0
+ORD1611,P021,8.0,2024-12-27,Hyderabad,Net Banking,Delivered,Tomato 1kg,Vegetables,35.0,280.0
+ORD2032,P017,8.0,2025-01-11,Chennai,Net Banking,Cancelled,Tropicana Orange 1L,Beverages,120.0,960.0
+ORD2547,P013,1.0,2025-01-05,Kolkata,Cash On Delivery,Delivered,Britannia Good Day 120g,Snacks,30.0,30.0
+ORD2117,P016,0.0,2025-02-27,Chennai,Cash On Delivery,Returned,Coca-Cola 750ml,Beverages,40.0,0.0
+ORD2863,P037,5.0,2025-02-04,Hyderabad,Debit Card,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,275.0
+ORD1408,P021,4.0,2025-01-15,Delhi,Debit Card,Returned,Tomato 1kg,Vegetables,35.0,140.0
+ORD1475,P014,6.0,2024-12-28,Hyderabad,Cash On Delivery,Delivered,Haldiram Bhujia 200g,Snacks,80.0,480.0
+ORD2236,P031,6.0,2025-02-18,Delhi,Debit Card,Delivered,Dove Soap 100g,Personal Care,55.0,330.0
+ORD2826,P015,8.0,2024-12-19,Delhi,Cash On Delivery,Returned,Parle-G Biscuits 800g,Snacks,65.0,520.0
+ORD2615,P019,9.0,2024-12-09,Ahmedabad,Credit Card,Delivered,Tata Tea Premium 500g,Beverages,220.0,1980.0
+ORD2054,P008,5.0,2025-02-17,Bangalore,Credit Card,Returned,Mother Dairy Curd 400g,Dairy,48.0,240.0
+ORD1566,P015,6.0,2025-01-27,Pune,UPI,Delivered,Parle-G Biscuits 800g,Snacks,65.0,390.0
+ORD1752,P034,6.0,2024-12-16,Kolkata,Cash On Delivery,Delivered,Dettol Handwash 250ml,Personal Care,89.0,534.0
+ORD1933,P036,8.0,2025-01-23,Kolkata,UPI,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,112.0
+ORD2045,P034,8.0,2025-02-14,Bangalore,Cash On Delivery,Delivered,Dettol Handwash 250ml,Personal Care,89.0,712.0
+ORD2760,P027,0.0,2024-12-10,Kolkata,Cash On Delivery,Cancelled,Vim Dishwash Bar 200g,Household,35.0,0.0
+MISSING_ORDER_ID,P023,3.0,2025-01-08,Kolkata,Credit Card,Cancelled,Potato 1kg,Vegetables,25.0,75.0
+ORD2774,P016,7.0,2024-12-14,Mumbai,UPI,Returned,Coca-Cola 750ml,Beverages,40.0,280.0
+ORD2171,P022,3.0,2025-01-09,Chennai,UPI,Returned,Onion 1kg,Vegetables,28.0,84.0
+ORD1868,P009,6.0,2024-12-05,Delhi,Cash On Delivery,Delivered,Amul Cheese Slices 200g,Dairy,135.0,810.0
+ORD1232,P028,4.0,2025-01-12,Ahmedabad,UPI,Delivered,Harpic Power Plus 500ml,Household,115.0,460.0
+ORD2772,P035,7.0,2024-12-24,Ahmedabad,UPI,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,735.0
+ORD1288,P012,0.0,2025-01-16,Chennai,Credit Card,Returned,Bingo Mad Angles 90g,Snacks,35.0,0.0
+ORD1008,P002,7.0,2024-12-15,Bangalore,Credit Card,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,1925.0
+ORD2872,P026,4.0,2025-06-02,Pune,Cash On Delivery,Delivered,Surf Excel 1kg,Household,195.0,780.0
+ORD1352,P003,10.0,2025-02-12,Kolkata,Cash On Delivery,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,1350.0
+ORD1699,P022,8.0,2024-05-12,Chennai,Credit Card,Delivered,Onion 1kg,Vegetables,28.0,224.0
+ORD1284,P001,8.0,2025-01-02,Hyderabad,Net Banking,Returned,Tata Salt 1kg,Staples,22.0,176.0
+ORD2493,P001,1.0,2025-01-29,Ahmedabad,Net Banking,Delivered,Tata Salt 1kg,Staples,22.0,22.0
+MISSING_ORDER_ID,P020,3.0,2025-02-19,Delhi,Net Banking,Cancelled,Nescafe Classic 50g,Beverages,185.0,555.0
+ORD2306,P034,9.0,2025-01-30,Bangalore,Net Banking,Delivered,Dettol Handwash 250ml,Personal Care,89.0,801.0
+ORD1510,P015,3.0,2025-03-01,Chennai,Net Banking,Delivered,Parle-G Biscuits 800g,Snacks,65.0,195.0
+ORD2226,P006,8.0,2024-12-27,Bangalore,UPI,Returned,Amul Full Cream Milk 1L,Dairy,68.0,544.0
+ORD1138,P011,9.0,2025-01-14,Chennai,Debit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,180.0
+ORD1506,P008,3.0,2025-01-06,Hyderabad,Cash On Delivery,Delivered,Mother Dairy Curd 400g,Dairy,48.0,144.0
+ORD1681,P006,2.0,2025-02-19,Mumbai,UPI,Returned,Amul Full Cream Milk 1L,Dairy,68.0,136.0
+ORD1242,P014,1.0,2025-01-20,Pune,Debit Card,Delivered,Haldiram Bhujia 200g,Snacks,80.0,80.0
+ORD1359,P009,4.0,2025-08-01,Delhi,Net Banking,Delivered,Amul Cheese Slices 200g,Dairy,135.0,540.0
+ORD1568,P008,4.0,2025-01-13,Mumbai,Debit Card,Delivered,Mother Dairy Curd 400g,Dairy,48.0,192.0
+ORD1947,P025,6.0,2025-01-10,Mumbai,Net Banking,Delivered,Capsicum 500g,Vegetables,45.0,270.0
+ORD2793,P014,3.0,2024-12-27,Ahmedabad,UPI,Delivered,Haldiram Bhujia 200g,Snacks,80.0,240.0
+ORD1952,P003,3.0,2025-02-26,Bangalore,Net Banking,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,405.0
+ORD1802,P036,8.0,2025-02-19,Ahmedabad,Cash On Delivery,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,112.0
+ORD2187,P039,5.0,2025-02-15,Mumbai,Net Banking,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,70.0
+ORD1292,P006,5.0,2025-01-02,Delhi,Net Banking,Returned,Amul Full Cream Milk 1L,Dairy,68.0,340.0
+ORD2116,P011,5.0,2025-01-22,Delhi,Debit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,100.0
+ORD1814,P015,4.0,2024-12-17,Ahmedabad,Cash On Delivery,Cancelled,Parle-G Biscuits 800g,Snacks,65.0,260.0
+ORD2804,P015,3.0,2025-02-15,Kolkata,Cash On Delivery,Cancelled,Parle-G Biscuits 800g,Snacks,65.0,195.0
+ORD2958,P036,6.0,2025-01-23,Pune,Net Banking,Returned,Maggi Noodles 70g,Ready to Cook,14.0,84.0
+ORD2176,P037,9.0,2024-12-21,Delhi,Debit Card,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,495.0
+ORD2145,P003,7.0,2024-12-06,Kolkata,Debit Card,Returned,Fortune Sunflower Oil 1L,Staples,135.0,945.0
+ORD1766,P007,3.0,2025-03-01,Kolkata,Net Banking,Delivered,Amul Butter 500g,Dairy,285.0,855.0
+ORD2511,P019,4.0,2025-02-12,Chennai,Credit Card,Returned,Tata Tea Premium 500g,Beverages,220.0,880.0
+ORD1142,P002,1.0,2024-12-23,Kolkata,Credit Card,Returned,Aashirvaad Atta 5kg,Staples,275.0,275.0
+ORD2672,P037,0.0,2025-11-01,Kolkata,Net Banking,Cancelled,MTR Upma Mix 200g,Ready to Cook,55.0,0.0
+ORD1253,P025,7.0,2024-12-04,Ahmedabad,Debit Card,Delivered,Capsicum 500g,Vegetables,45.0,315.0
+ORD1109,P009,4.0,2024-12-20,Kolkata,UPI,Cancelled,Amul Cheese Slices 200g,Dairy,135.0,540.0
+ORD2399,P033,6.0,2024-12-04,Mumbai,Net Banking,Cancelled,Colgate Strong Teeth 300g,Personal Care,129.0,774.0
+ORD1923,P032,3.0,2025-01-16,Hyderabad,Net Banking,Delivered,Head & Shoulders 340ml,Personal Care,299.0,897.0
+ORD2221,P009,8.0,2025-09-02,Ahmedabad,Net Banking,Returned,Amul Cheese Slices 200g,Dairy,135.0,1080.0
+ORD2445,P021,0.0,2025-02-18,Ahmedabad,Debit Card,Returned,Tomato 1kg,Vegetables,35.0,0.0
+ORD1235,P017,7.0,2024-04-12,Kolkata,Credit Card,Cancelled,Tropicana Orange 1L,Beverages,120.0,840.0
+ORD2771,P008,6.0,2024-12-08,Mumbai,Debit Card,Delivered,Mother Dairy Curd 400g,Dairy,48.0,288.0
+MISSING_ORDER_ID,P026,4.0,2024-12-29,Delhi,Credit Card,Delivered,Surf Excel 1kg,Household,195.0,780.0
+ORD1268,P015,8.0,2025-01-28,Chennai,Cash On Delivery,Cancelled,Parle-G Biscuits 800g,Snacks,65.0,520.0
+MISSING_ORDER_ID,P021,7.0,2024-12-05,Pune,Credit Card,Returned,Tomato 1kg,Vegetables,35.0,245.0
+ORD1470,P020,2.0,2025-01-13,Bangalore,Debit Card,Delivered,Nescafe Classic 50g,Beverages,185.0,370.0
+ORD1032,P031,4.0,2025-02-16,Pune,Cash On Delivery,Delivered,Dove Soap 100g,Personal Care,55.0,220.0
+ORD2322,P002,8.0,2025-06-01,Mumbai,Cash On Delivery,Delivered,Aashirvaad Atta 5kg,Staples,275.0,2200.0
+ORD2865,P036,7.0,2025-01-07,Hyderabad,Credit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,98.0
+ORD2454,P023,5.0,2025-02-20,Ahmedabad,Cash On Delivery,Delivered,Potato 1kg,Vegetables,25.0,125.0
+ORD2474,P036,2.0,2025-01-08,Hyderabad,Cash On Delivery,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,28.0
+MISSING_ORDER_ID,P028,7.0,2025-02-05,Delhi,UPI,Cancelled,Harpic Power Plus 500ml,Household,115.0,805.0
+ORD1068,P011,5.0,2024-12-04,Mumbai,Debit Card,Cancelled,Lay's Classic Salted 26g,Snacks,20.0,100.0
+ORD2166,P038,7.0,2025-01-22,Mumbai,Net Banking,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,280.0
+ORD1513,P022,0.0,2024-01-12,Bangalore,Cash On Delivery,Returned,Onion 1kg,Vegetables,28.0,0.0
+ORD2567,P006,4.0,2024-12-10,Pune,Debit Card,Returned,Amul Full Cream Milk 1L,Dairy,68.0,272.0
+ORD1042,P029,4.0,2025-01-01,Hyderabad,UPI,Cancelled,Colin Glass Cleaner 500ml,Household,95.0,380.0
+ORD2397,P003,5.0,2024-12-29,Pune,UPI,Returned,Fortune Sunflower Oil 1L,Staples,135.0,675.0
+ORD2248,P039,2.0,2025-02-24,Chennai,Net Banking,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,28.0
+ORD2841,P005,3.0,2024-12-01,Mumbai,UPI,Cancelled,Toor Dal 500g,Staples,68.0,204.0
+ORD2542,P002,7.0,2024-12-04,Mumbai,Debit Card,Returned,Aashirvaad Atta 5kg,Staples,275.0,1925.0
+ORD2403,P009,0.0,2025-01-29,Ahmedabad,UPI,Cancelled,Amul Cheese Slices 200g,Dairy,135.0,0.0
+ORD2471,P003,1.0,2025-02-23,Pune,Net Banking,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,135.0
+ORD1662,P002,5.0,2025-02-24,Hyderabad,Cash On Delivery,Returned,Aashirvaad Atta 5kg,Staples,275.0,1375.0
+ORD2934,P003,3.0,2025-02-01,Chennai,Debit Card,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,405.0
+ORD1822,P019,0.0,2025-01-18,Mumbai,Cash On Delivery,Cancelled,Tata Tea Premium 500g,Beverages,220.0,0.0
+ORD1171,P027,4.0,2025-02-03,Pune,UPI,Delivered,Vim Dishwash Bar 200g,Household,35.0,140.0
+ORD2256,P002,0.0,2025-01-15,Hyderabad,UPI,Delivered,Aashirvaad Atta 5kg,Staples,275.0,0.0
+ORD2206,P039,0.0,2024-12-16,Delhi,Cash On Delivery,Returned,Sunfeast Yippee Noodles,Ready to Cook,14.0,0.0
+ORD1224,P012,4.0,2025-01-04,Bangalore,UPI,Delivered,Bingo Mad Angles 90g,Snacks,35.0,140.0
+ORD1612,P007,3.0,2025-01-31,Delhi,Debit Card,Delivered,Amul Butter 500g,Dairy,285.0,855.0
+ORD1957,P011,4.0,2025-02-26,Mumbai,Net Banking,Returned,Lay's Classic Salted 26g,Snacks,20.0,80.0
+ORD1880,P018,8.0,2025-01-01,Chennai,Debit Card,Delivered,Red Bull 250ml,Beverages,125.0,1000.0
+ORD2260,P039,9.0,2024-12-29,Chennai,Net Banking,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,126.0
+ORD1526,P011,7.0,2025-01-20,Mumbai,Debit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,140.0
+ORD2972,P036,9.0,2025-02-21,Mumbai,Credit Card,Returned,Maggi Noodles 70g,Ready to Cook,14.0,126.0
+ORD1673,P016,7.0,2025-02-04,Kolkata,Net Banking,Cancelled,Coca-Cola 750ml,Beverages,40.0,280.0
+ORD2341,P039,1.0,2025-01-16,Hyderabad,UPI,Cancelled,Sunfeast Yippee Noodles,Ready to Cook,14.0,14.0
+ORD1610,P022,1.0,2025-01-18,Pune,Credit Card,Delivered,Onion 1kg,Vegetables,28.0,28.0
+ORD1793,P034,5.0,2025-02-26,Kolkata,UPI,Cancelled,Dettol Handwash 250ml,Personal Care,89.0,445.0
+ORD1332,P024,9.0,2024-12-23,Chennai,Debit Card,Delivered,Spinach 250g,Vegetables,20.0,180.0
+ORD2375,P008,6.0,2025-10-02,Chennai,UPI,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,288.0
+ORD1464,P036,4.0,2025-01-23,Bangalore,Cash On Delivery,Returned,Maggi Noodles 70g,Ready to Cook,14.0,56.0
+ORD1092,P040,4.0,2024-12-08,Mumbai,Credit Card,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,340.0
+ORD1456,P013,9.0,2025-01-17,Ahmedabad,Net Banking,Returned,Britannia Good Day 120g,Snacks,30.0,270.0
+ORD2904,P023,3.0,2025-02-18,Mumbai,Debit Card,Delivered,Potato 1kg,Vegetables,25.0,75.0
+ORD2776,P011,3.0,2025-02-07,Chennai,Cash On Delivery,Delivered,Lay's Classic Salted 26g,Snacks,20.0,60.0
+ORD2027,P026,8.0,2024-12-25,Mumbai,Net Banking,Cancelled,Surf Excel 1kg,Household,195.0,1560.0
+ORD1211,P006,7.0,2024-05-12,Kolkata,Credit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,476.0
+ORD1614,P027,9.0,2024-12-26,Bangalore,Credit Card,Delivered,Vim Dishwash Bar 200g,Household,35.0,315.0
+ORD2346,P003,9.0,2024-12-26,Delhi,Cash On Delivery,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,1215.0
+MISSING_ORDER_ID,P014,7.0,2025-01-12,Bangalore,Net Banking,Delivered,Haldiram Bhujia 200g,Snacks,80.0,560.0
+ORD2779,P039,0.0,2025-02-10,Mumbai,Net Banking,Cancelled,Sunfeast Yippee Noodles,Ready to Cook,14.0,0.0
+ORD2622,P026,0.0,2025-01-24,Chennai,Net Banking,Cancelled,Surf Excel 1kg,Household,195.0,0.0
+ORD2058,P026,6.0,2025-01-27,Mumbai,Cash On Delivery,Delivered,Surf Excel 1kg,Household,195.0,1170.0
+ORD2073,P028,0.0,2025-02-20,Chennai,Credit Card,Delivered,Harpic Power Plus 500ml,Household,115.0,0.0
+ORD2118,P040,6.0,2025-09-02,Bangalore,UPI,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,510.0
+ORD1578,P009,2.0,2024-12-26,Mumbai,Credit Card,Returned,Amul Cheese Slices 200g,Dairy,135.0,270.0
+ORD2945,P033,7.0,2024-12-04,Hyderabad,Cash On Delivery,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,903.0
+ORD1302,P019,4.0,2024-12-12,Kolkata,Debit Card,Delivered,Tata Tea Premium 500g,Beverages,220.0,880.0
+ORD2022,P021,10.0,2024-12-19,Pune,Debit Card,Delivered,Tomato 1kg,Vegetables,35.0,350.0
+ORD1193,P002,6.0,2025-01-14,Chennai,Net Banking,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1650.0
+ORD1380,P003,9.0,2025-03-02,Delhi,Credit Card,Cancelled,Fortune Sunflower Oil 1L,Staples,135.0,1215.0
+ORD1853,P013,7.0,2025-01-30,Kolkata,Credit Card,Returned,Britannia Good Day 120g,Snacks,30.0,210.0
+ORD2304,P037,1.0,2024-12-14,Pune,Debit Card,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,55.0
+ORD1135,P033,2.0,2025-01-01,Mumbai,Net Banking,Returned,Colgate Strong Teeth 300g,Personal Care,129.0,258.0
+ORD2412,P013,6.0,2025-02-14,Chennai,Debit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,180.0
+ORD2619,P023,8.0,2024-12-24,Chennai,Debit Card,Returned,Potato 1kg,Vegetables,25.0,200.0
+ORD2340,P005,5.0,2024-12-20,Mumbai,Debit Card,Delivered,Toor Dal 500g,Staples,68.0,340.0
+ORD1863,P006,2.0,2025-02-20,Delhi,Cash On Delivery,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,136.0
+ORD2611,P039,5.0,2025-04-01,Hyderabad,Net Banking,Returned,Sunfeast Yippee Noodles,Ready to Cook,14.0,70.0
+ORD1006,P034,7.0,2024-08-12,Hyderabad,UPI,Returned,Dettol Handwash 250ml,Personal Care,89.0,623.0
+ORD1765,P001,6.0,2025-01-08,Mumbai,Net Banking,Delivered,Tata Salt 1kg,Staples,22.0,132.0
+ORD2828,P008,1.0,2025-01-10,Delhi,Debit Card,Returned,Mother Dairy Curd 400g,Dairy,48.0,48.0
+ORD2517,P036,1.0,2024-12-08,Ahmedabad,Net Banking,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,14.0
+ORD2675,P032,0.0,2025-01-12,Pune,Credit Card,Cancelled,Head & Shoulders 340ml,Personal Care,299.0,0.0
+ORD1773,P014,0.0,2024-12-10,Delhi,Credit Card,Cancelled,Haldiram Bhujia 200g,Snacks,80.0,0.0
+ORD2975,P018,10.0,2025-04-02,Ahmedabad,Cash On Delivery,Delivered,Red Bull 250ml,Beverages,125.0,1250.0
+ORD2589,P007,3.0,2025-01-24,Delhi,Cash On Delivery,Returned,Amul Butter 500g,Dairy,285.0,855.0
+ORD2766,P035,2.0,2025-01-08,Pune,Credit Card,Returned,Himalaya Face Wash 100ml,Personal Care,105.0,210.0
+ORD2114,P007,6.0,2024-12-19,Bangalore,UPI,Returned,Amul Butter 500g,Dairy,285.0,1710.0
+ORD1223,P014,9.0,2025-01-23,Hyderabad,Net Banking,Delivered,Haldiram Bhujia 200g,Snacks,80.0,720.0
+ORD1892,P031,6.0,2024-12-30,Hyderabad,Debit Card,Delivered,Dove Soap 100g,Personal Care,55.0,330.0
+ORD1990,P036,2.0,2025-02-12,Hyderabad,UPI,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,28.0
+ORD2879,P011,4.0,2024-12-20,Mumbai,Credit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,80.0
+ORD2355,P039,3.0,2024-12-09,Kolkata,Credit Card,Returned,Sunfeast Yippee Noodles,Ready to Cook,14.0,42.0
+ORD1864,P036,5.0,2025-01-25,Delhi,Credit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,70.0
+ORD1022,P011,2.0,2025-02-22,Mumbai,Net Banking,Delivered,Lay's Classic Salted 26g,Snacks,20.0,40.0
+ORD2908,P026,7.0,2024-12-15,Hyderabad,UPI,Delivered,Surf Excel 1kg,Household,195.0,1365.0
+ORD2500,P020,2.0,2024-12-15,Kolkata,UPI,Delivered,Nescafe Classic 50g,Beverages,185.0,370.0
+ORD1095,P014,3.0,2025-01-09,Pune,Credit Card,Delivered,Haldiram Bhujia 200g,Snacks,80.0,240.0
+ORD1989,P022,0.0,2024-12-24,Ahmedabad,Debit Card,Cancelled,Onion 1kg,Vegetables,28.0,0.0
+ORD1960,P036,6.0,2024-12-15,Chennai,UPI,Returned,Maggi Noodles 70g,Ready to Cook,14.0,84.0
+ORD1597,P010,4.0,2025-02-19,Chennai,UPI,Cancelled,Nandini Paneer 200g,Dairy,90.0,360.0
+ORD1809,P006,9.0,2025-01-12,Chennai,Cash On Delivery,Cancelled,Amul Full Cream Milk 1L,Dairy,68.0,612.0
+ORD2593,P021,3.0,2024-12-23,Chennai,Credit Card,Delivered,Tomato 1kg,Vegetables,35.0,105.0
+ORD1987,P001,8.0,2025-01-13,Delhi,Credit Card,Delivered,Tata Salt 1kg,Staples,22.0,176.0
+ORD2041,P006,2.0,2024-12-09,Ahmedabad,Net Banking,Returned,Amul Full Cream Milk 1L,Dairy,68.0,136.0
+ORD2978,P009,2.0,2024-12-22,Chennai,Debit Card,Delivered,Amul Cheese Slices 200g,Dairy,135.0,270.0
+ORD1401,P003,8.0,2025-02-28,Ahmedabad,UPI,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,1080.0
+ORD1024,P006,0.0,2025-01-26,Kolkata,Net Banking,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,0.0
+ORD1798,P024,4.0,2025-02-16,Hyderabad,Cash On Delivery,Cancelled,Spinach 250g,Vegetables,20.0,80.0
+ORD1425,P023,7.0,2024-12-23,Ahmedabad,UPI,Delivered,Potato 1kg,Vegetables,25.0,175.0
+ORD2110,P028,9.0,2025-02-26,Hyderabad,Cash On Delivery,Delivered,Harpic Power Plus 500ml,Household,115.0,1035.0
+ORD1347,P003,3.0,2025-02-18,Pune,UPI,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,405.0
+ORD1908,P019,2.0,2025-02-13,Delhi,Credit Card,Cancelled,Tata Tea Premium 500g,Beverages,220.0,440.0
+ORD1379,P002,5.0,2025-01-07,Ahmedabad,Cash On Delivery,Returned,Aashirvaad Atta 5kg,Staples,275.0,1375.0
+ORD2693,P022,3.0,2025-02-15,Ahmedabad,Net Banking,Returned,Onion 1kg,Vegetables,28.0,84.0
+ORD1123,P023,1.0,2024-12-24,Bangalore,Cash On Delivery,Delivered,Potato 1kg,Vegetables,25.0,25.0
+ORD1547,P033,2.0,2025-02-01,Mumbai,UPI,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,258.0
+ORD1663,P019,1.0,2025-01-19,Bangalore,UPI,Returned,Tata Tea Premium 500g,Beverages,220.0,220.0
+ORD1498,P002,7.0,2025-02-23,Mumbai,Credit Card,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1925.0
+ORD1407,P025,10.0,2025-01-25,Pune,UPI,Delivered,Capsicum 500g,Vegetables,45.0,450.0
+ORD1500,P002,6.0,2024-12-11,Ahmedabad,Cash On Delivery,Cancelled,Aashirvaad Atta 5kg,Staples,275.0,1650.0
+ORD2070,P033,0.0,2025-02-09,Ahmedabad,UPI,Returned,Colgate Strong Teeth 300g,Personal Care,129.0,0.0
+ORD2356,P023,7.0,2025-01-09,Delhi,Debit Card,Delivered,Potato 1kg,Vegetables,25.0,175.0
+ORD1535,P029,9.0,2025-01-16,Hyderabad,Credit Card,Cancelled,Colin Glass Cleaner 500ml,Household,95.0,855.0
+ORD2832,P034,10.0,2025-02-27,Ahmedabad,Cash On Delivery,Delivered,Dettol Handwash 250ml,Personal Care,89.0,890.0
+ORD1058,P024,8.0,2025-01-05,Bangalore,Net Banking,Delivered,Spinach 250g,Vegetables,20.0,160.0
+ORD1340,P014,9.0,2025-03-01,Delhi,Cash On Delivery,Cancelled,Haldiram Bhujia 200g,Snacks,80.0,720.0
+ORD1276,P018,4.0,2025-01-22,Delhi,Debit Card,Cancelled,Red Bull 250ml,Beverages,125.0,500.0
+ORD2374,P031,2.0,2025-01-31,Hyderabad,UPI,Returned,Dove Soap 100g,Personal Care,55.0,110.0
+ORD2682,P028,9.0,2024-12-21,Bangalore,Credit Card,Returned,Harpic Power Plus 500ml,Household,115.0,1035.0
+ORD1533,P033,4.0,2024-06-12,Delhi,Credit Card,Cancelled,Colgate Strong Teeth 300g,Personal Care,129.0,516.0
+MISSING_ORDER_ID,P002,9.0,2025-02-20,Ahmedabad,Cash On Delivery,Delivered,Aashirvaad Atta 5kg,Staples,275.0,2475.0
+ORD2018,P023,2.0,2025-02-26,Mumbai,Cash On Delivery,Delivered,Potato 1kg,Vegetables,25.0,50.0
+ORD1573,P011,10.0,2025-02-08,Bangalore,Credit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,200.0
+ORD2759,P008,4.0,2025-02-24,Kolkata,Cash On Delivery,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,192.0
+ORD2100,P006,9.0,2025-01-13,Bangalore,Net Banking,Returned,Amul Full Cream Milk 1L,Dairy,68.0,612.0
+ORD1205,P017,5.0,2024-10-12,Mumbai,Net Banking,Delivered,Tropicana Orange 1L,Beverages,120.0,600.0
+ORD2881,P003,0.0,2025-01-03,Hyderabad,Debit Card,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,0.0
+ORD1617,P006,10.0,2025-02-16,Ahmedabad,Credit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,680.0
+ORD2051,P004,0.0,2025-02-07,Chennai,Credit Card,Cancelled,India Gate Basmati 1kg,Staples,110.0,0.0
+ORD2751,P020,10.0,2025-01-07,Ahmedabad,Net Banking,Cancelled,Nescafe Classic 50g,Beverages,185.0,1850.0
+ORD2480,P099,4.0,2025-02-24,Mumbai,Credit Card,Delivered,,,,
+MISSING_ORDER_ID,P002,2.0,2024-12-25,Chennai,Cash On Delivery,Delivered,Aashirvaad Atta 5kg,Staples,275.0,550.0
+ORD2942,P025,4.0,2024-12-12,Ahmedabad,UPI,Delivered,Capsicum 500g,Vegetables,45.0,180.0
+ORD2970,P013,1.0,2024-12-17,Bangalore,Net Banking,Cancelled,Britannia Good Day 120g,Snacks,30.0,30.0
+ORD2414,P024,4.0,2024-12-25,Hyderabad,UPI,Cancelled,Spinach 250g,Vegetables,20.0,80.0
+ORD1206,P026,2.0,2024-11-12,Bangalore,Debit Card,Delivered,Surf Excel 1kg,Household,195.0,390.0
+ORD2106,P036,5.0,2025-02-06,Delhi,Debit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,70.0
+ORD2318,P036,0.0,2024-12-13,Delhi,UPI,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,0.0
+ORD2328,P011,7.0,2025-02-13,Pune,Credit Card,Delivered,Lay's Classic Salted 26g,Snacks,20.0,140.0
+ORD1119,P019,8.0,2025-02-10,Delhi,Debit Card,Cancelled,Tata Tea Premium 500g,Beverages,220.0,1760.0
+ORD1423,P024,8.0,2024-12-24,Delhi,Credit Card,Delivered,Spinach 250g,Vegetables,20.0,160.0
+ORD2890,P013,4.0,2024-12-31,Bangalore,UPI,Cancelled,Britannia Good Day 120g,Snacks,30.0,120.0
+ORD1296,P024,10.0,2025-02-04,Bangalore,Credit Card,Delivered,Spinach 250g,Vegetables,20.0,200.0
+ORD1693,P004,9.0,2024-08-12,Mumbai,Net Banking,Cancelled,India Gate Basmati 1kg,Staples,110.0,990.0
+ORD2408,P006,9.0,2025-01-03,Mumbai,Cash On Delivery,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,612.0
+MISSING_ORDER_ID,P034,4.0,2024-12-03,Delhi,UPI,Cancelled,Dettol Handwash 250ml,Personal Care,89.0,356.0
+ORD2047,P036,6.0,2024-12-18,Chennai,Credit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,84.0
+ORD1385,P013,5.0,2024-12-19,Mumbai,Net Banking,Returned,Britannia Good Day 120g,Snacks,30.0,150.0
+ORD1922,P033,4.0,2025-02-04,Hyderabad,Credit Card,Returned,Colgate Strong Teeth 300g,Personal Care,129.0,516.0
+ORD1783,P037,0.0,2025-02-05,Hyderabad,Debit Card,Cancelled,MTR Upma Mix 200g,Ready to Cook,55.0,0.0
+ORD2842,P001,8.0,2025-01-13,Chennai,Credit Card,Returned,Tata Salt 1kg,Staples,22.0,176.0
+ORD2843,P012,4.0,2025-01-23,Hyderabad,Cash On Delivery,Delivered,Bingo Mad Angles 90g,Snacks,35.0,140.0
+ORD2770,P011,10.0,2024-12-09,Ahmedabad,Net Banking,Delivered,Lay's Classic Salted 26g,Snacks,20.0,200.0
+ORD2426,P002,4.0,2025-01-06,Bangalore,Net Banking,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1100.0
+ORD2566,P015,1.0,2025-02-02,Pune,Cash On Delivery,Returned,Parle-G Biscuits 800g,Snacks,65.0,65.0
+ORD2364,P017,3.0,2025-02-26,Bangalore,Credit Card,Delivered,Tropicana Orange 1L,Beverages,120.0,360.0
+ORD2091,P028,9.0,2025-02-03,Chennai,Net Banking,Delivered,Harpic Power Plus 500ml,Household,115.0,1035.0
+ORD2409,P002,10.0,2024-12-20,Pune,Net Banking,Delivered,Aashirvaad Atta 5kg,Staples,275.0,2750.0
+ORD2583,P032,5.0,2025-02-20,Kolkata,Credit Card,Cancelled,Head & Shoulders 340ml,Personal Care,299.0,1495.0
+ORD2633,P038,7.0,2024-12-14,Chennai,Net Banking,Returned,Knorr Soup Tomato 44g,Ready to Cook,40.0,280.0
+ORD1200,P003,6.0,2025-01-19,Delhi,UPI,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,810.0
+ORD2067,P040,0.0,2025-01-08,Delhi,Net Banking,Returned,Haldiram Dal Makhani 300g,Ready to Cook,85.0,0.0
+ORD2887,P006,1.0,2025-01-10,Kolkata,Cash On Delivery,Cancelled,Amul Full Cream Milk 1L,Dairy,68.0,68.0
+ORD1157,P038,7.0,2025-02-24,Kolkata,Net Banking,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,280.0
+ORD1587,P011,1.0,2025-01-14,Kolkata,Cash On Delivery,Returned,Lay's Classic Salted 26g,Snacks,20.0,20.0
+ORD1574,P021,4.0,2024-07-12,Kolkata,Debit Card,Delivered,Tomato 1kg,Vegetables,35.0,140.0
+ORD1650,P012,2.0,2025-01-04,Bangalore,Credit Card,Delivered,Bingo Mad Angles 90g,Snacks,35.0,70.0
+ORD2678,P038,6.0,2024-12-10,Chennai,Net Banking,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,240.0
+ORD2406,P033,3.0,2024-03-12,Delhi,Cash On Delivery,Cancelled,Colgate Strong Teeth 300g,Personal Care,129.0,387.0
+ORD1768,P022,3.0,2025-02-13,Kolkata,UPI,Delivered,Onion 1kg,Vegetables,28.0,84.0
+ORD1371,P008,7.0,2025-01-13,Kolkata,Credit Card,Delivered,Mother Dairy Curd 400g,Dairy,48.0,336.0
+ORD2846,P014,2.0,2025-02-07,Mumbai,Net Banking,Cancelled,Haldiram Bhujia 200g,Snacks,80.0,160.0
+ORD2434,P019,10.0,2024-12-29,Pune,Credit Card,Delivered,Tata Tea Premium 500g,Beverages,220.0,2200.0
+ORD1763,P035,1.0,2025-02-17,Delhi,Cash On Delivery,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,105.0
+ORD2731,P008,6.0,2025-02-09,Pune,UPI,Returned,Mother Dairy Curd 400g,Dairy,48.0,288.0
+ORD1559,P024,10.0,2025-01-11,Pune,Credit Card,Delivered,Spinach 250g,Vegetables,20.0,200.0
+ORD2710,P021,9.0,2024-12-30,Hyderabad,Debit Card,Returned,Tomato 1kg,Vegetables,35.0,315.0
+ORD2289,P002,3.0,2024-12-12,Kolkata,Debit Card,Delivered,Aashirvaad Atta 5kg,Staples,275.0,825.0
+ORD2738,P006,3.0,2024-12-26,Mumbai,Cash On Delivery,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,204.0
+ORD1925,P003,10.0,2025-03-01,Chennai,Credit Card,Returned,Fortune Sunflower Oil 1L,Staples,135.0,1350.0
+ORD1653,P039,8.0,2025-03-01,Hyderabad,Net Banking,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,112.0
+ORD2554,P012,6.0,2025-01-27,Kolkata,Debit Card,Cancelled,Bingo Mad Angles 90g,Snacks,35.0,210.0
+ORD2915,P030,5.0,2025-02-18,Mumbai,Net Banking,Delivered,Lizol Disinfectant 1L,Household,175.0,875.0
+ORD1808,P016,3.0,2025-01-25,Ahmedabad,Debit Card,Delivered,Coca-Cola 750ml,Beverages,40.0,120.0
+ORD1627,P015,4.0,2025-01-30,Delhi,Cash On Delivery,Delivered,Parle-G Biscuits 800g,Snacks,65.0,260.0
+ORD2268,P005,8.0,2024-12-18,Bangalore,UPI,Returned,Toor Dal 500g,Staples,68.0,544.0
+ORD2763,P009,2.0,2024-12-20,Mumbai,Credit Card,Delivered,Amul Cheese Slices 200g,Dairy,135.0,270.0
+ORD1683,P015,7.0,2024-01-12,Hyderabad,UPI,Delivered,Parle-G Biscuits 800g,Snacks,65.0,455.0
+ORD1301,P036,9.0,2025-09-02,Chennai,Net Banking,Returned,Maggi Noodles 70g,Ready to Cook,14.0,126.0
+ORD2651,P005,2.0,2025-02-20,Hyderabad,UPI,Delivered,Toor Dal 500g,Staples,68.0,136.0
+ORD2808,P006,1.0,2025-02-12,Chennai,Debit Card,Returned,Amul Full Cream Milk 1L,Dairy,68.0,68.0
+ORD2120,P039,9.0,2024-01-12,Bangalore,UPI,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,126.0
+ORD2315,P040,3.0,2025-01-08,Hyderabad,Net Banking,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,255.0
+ORD2618,P008,3.0,2024-12-16,Ahmedabad,UPI,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,144.0
+ORD2853,P033,10.0,2025-02-11,Delhi,Credit Card,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,1290.0
+ORD2200,P013,8.0,2025-01-20,Chennai,UPI,Delivered,Britannia Good Day 120g,Snacks,30.0,240.0
+ORD1222,P008,3.0,2024-12-24,Chennai,Debit Card,Delivered,Mother Dairy Curd 400g,Dairy,48.0,144.0
+ORD1170,P027,4.0,2025-01-20,Delhi,Debit Card,Delivered,Vim Dishwash Bar 200g,Household,35.0,140.0
+ORD1774,P009,3.0,2025-03-01,Pune,UPI,Returned,Amul Cheese Slices 200g,Dairy,135.0,405.0
+ORD2649,P015,7.0,2024-12-24,Delhi,UPI,Delivered,Parle-G Biscuits 800g,Snacks,65.0,455.0
+ORD1326,P040,10.0,2025-02-04,Chennai,Cash On Delivery,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,850.0
+ORD1661,P101,0.0,2025-02-23,Ahmedabad,Credit Card,Delivered,,,,
+ORD2740,P022,7.0,2024-12-19,Mumbai,UPI,Returned,Onion 1kg,Vegetables,28.0,196.0
+ORD2347,P036,2.0,2025-01-19,Hyderabad,Cash On Delivery,Returned,Maggi Noodles 70g,Ready to Cook,14.0,28.0
+ORD2284,P008,0.0,2025-02-08,Bangalore,Debit Card,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,0.0
+ORD1541,P029,1.0,2024-12-16,Ahmedabad,Debit Card,Delivered,Colin Glass Cleaner 500ml,Household,95.0,95.0
+ORD1341,P007,0.0,2024-12-09,Bangalore,Credit Card,Delivered,Amul Butter 500g,Dairy,285.0,0.0
+ORD2644,P028,9.0,2024-06-12,Hyderabad,Net Banking,Delivered,Harpic Power Plus 500ml,Household,115.0,1035.0
+ORD2632,P026,3.0,2025-01-07,Mumbai,Debit Card,Cancelled,Surf Excel 1kg,Household,195.0,585.0
+ORD2798,P016,2.0,2025-01-06,Hyderabad,Cash On Delivery,Delivered,Coca-Cola 750ml,Beverages,40.0,80.0
+ORD1264,P011,5.0,2024-12-14,Ahmedabad,Credit Card,Cancelled,Lay's Classic Salted 26g,Snacks,20.0,100.0
+ORD2377,P002,10.0,2024-12-12,Kolkata,Debit Card,Delivered,Aashirvaad Atta 5kg,Staples,275.0,2750.0
+ORD1259,P013,1.0,2024-12-02,Pune,Net Banking,Delivered,Britannia Good Day 120g,Snacks,30.0,30.0
+ORD2882,P022,7.0,2025-01-31,Delhi,UPI,Delivered,Onion 1kg,Vegetables,28.0,196.0
+ORD1182,P014,8.0,2025-02-25,Bangalore,Debit Card,Returned,Haldiram Bhujia 200g,Snacks,80.0,640.0
+ORD1213,P023,4.0,2025-01-29,Pune,Net Banking,Returned,Potato 1kg,Vegetables,25.0,100.0
+ORD2195,P006,5.0,2025-01-01,Bangalore,Net Banking,Cancelled,Amul Full Cream Milk 1L,Dairy,68.0,340.0
+ORD1879,P029,6.0,2025-02-13,Delhi,Credit Card,Delivered,Colin Glass Cleaner 500ml,Household,95.0,570.0
+MISSING_ORDER_ID,P005,1.0,2025-01-03,Ahmedabad,UPI,Delivered,Toor Dal 500g,Staples,68.0,68.0
+ORD2072,P036,9.0,2025-02-01,Kolkata,Net Banking,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,126.0
+ORD2564,P013,1.0,2024-12-07,Chennai,Net Banking,Returned,Britannia Good Day 120g,Snacks,30.0,30.0
+ORD2038,P024,2.0,2025-01-27,Pune,Net Banking,Delivered,Spinach 250g,Vegetables,20.0,40.0
+ORD1290,P013,4.0,2025-02-04,Ahmedabad,Cash On Delivery,Delivered,Britannia Good Day 120g,Snacks,30.0,120.0
+ORD1140,P020,0.0,2025-02-20,Hyderabad,UPI,Delivered,Nescafe Classic 50g,Beverages,185.0,0.0
+ORD2639,P040,10.0,2024-12-01,Ahmedabad,Cash On Delivery,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,850.0
+ORD2595,P014,5.0,2024-12-18,Kolkata,Net Banking,Delivered,Haldiram Bhujia 200g,Snacks,80.0,400.0
+ORD2450,P031,10.0,2024-12-17,Delhi,Debit Card,Returned,Dove Soap 100g,Personal Care,55.0,550.0
+ORD1542,P008,7.0,2025-01-08,Chennai,Net Banking,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,336.0
+ORD2211,P005,10.0,2025-02-16,Bangalore,UPI,Cancelled,Toor Dal 500g,Staples,68.0,680.0
+ORD2659,P020,7.0,2025-01-06,Chennai,Debit Card,Delivered,Nescafe Classic 50g,Beverages,185.0,1295.0
+ORD1965,P026,8.0,2024-12-09,Hyderabad,Cash On Delivery,Cancelled,Surf Excel 1kg,Household,195.0,1560.0
+ORD2494,P016,0.0,2024-12-25,Mumbai,Cash On Delivery,Delivered,Coca-Cola 750ml,Beverages,40.0,0.0
+ORD1486,P020,7.0,2024-12-05,Ahmedabad,Cash On Delivery,Delivered,Nescafe Classic 50g,Beverages,185.0,1295.0
+ORD1851,P039,1.0,2024-12-18,Bangalore,Debit Card,Cancelled,Sunfeast Yippee Noodles,Ready to Cook,14.0,14.0
+ORD2371,P009,5.0,2025-01-21,Ahmedabad,Credit Card,Delivered,Amul Cheese Slices 200g,Dairy,135.0,675.0
+ORD1372,P036,3.0,2025-01-12,Ahmedabad,Net Banking,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,42.0
+ORD1702,P003,5.0,2025-01-10,Bangalore,Debit Card,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,675.0
+ORD2741,P040,1.0,2024-12-30,Bangalore,Credit Card,Cancelled,Haldiram Dal Makhani 300g,Ready to Cook,85.0,85.0
+ORD1357,P039,5.0,2025-01-27,Kolkata,UPI,Cancelled,Sunfeast Yippee Noodles,Ready to Cook,14.0,70.0
+ORD2052,P011,0.0,2024-12-31,Hyderabad,Credit Card,Cancelled,Lay's Classic Salted 26g,Snacks,20.0,0.0
+ORD1052,P003,10.0,2025-02-19,Mumbai,Credit Card,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,1350.0
+ORD2928,P034,9.0,2025-02-12,Pune,Credit Card,Returned,Dettol Handwash 250ml,Personal Care,89.0,801.0
+ORD1799,P022,7.0,2025-01-06,Pune,Debit Card,Delivered,Onion 1kg,Vegetables,28.0,196.0
+ORD1315,P022,2.0,2025-03-01,Kolkata,Credit Card,Returned,Onion 1kg,Vegetables,28.0,56.0
+ORD2667,P023,6.0,2025-02-11,Bangalore,Credit Card,Delivered,Potato 1kg,Vegetables,25.0,150.0
+ORD2149,P009,3.0,2025-01-10,Delhi,Cash On Delivery,Cancelled,Amul Cheese Slices 200g,Dairy,135.0,405.0
+ORD2884,P022,6.0,2025-01-01,Kolkata,Net Banking,Returned,Onion 1kg,Vegetables,28.0,168.0
+ORD2728,P010,10.0,2025-01-21,Delhi,Debit Card,Delivered,Nandini Paneer 200g,Dairy,90.0,900.0
+ORD1895,P039,1.0,2025-01-15,Bangalore,Cash On Delivery,Cancelled,Sunfeast Yippee Noodles,Ready to Cook,14.0,14.0
+ORD2288,P022,6.0,2025-02-14,Bangalore,Net Banking,Delivered,Onion 1kg,Vegetables,28.0,168.0
+ORD2586,P001,2.0,2024-12-30,Delhi,UPI,Cancelled,Tata Salt 1kg,Staples,22.0,44.0
+ORD1746,P028,2.0,2025-02-27,Hyderabad,Credit Card,Delivered,Harpic Power Plus 500ml,Household,115.0,230.0
+ORD2648,P039,3.0,2024-12-29,Delhi,UPI,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,42.0
+ORD1468,P015,4.0,2024-12-21,Delhi,Credit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,260.0
+ORD2477,P013,7.0,2024-12-15,Delhi,Cash On Delivery,Delivered,Britannia Good Day 120g,Snacks,30.0,210.0
+ORD2861,P036,10.0,2025-02-27,Delhi,Debit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,140.0
+ORD1935,P013,6.0,2025-01-01,Chennai,Cash On Delivery,Cancelled,Britannia Good Day 120g,Snacks,30.0,180.0
+ORD1106,P005,9.0,2025-01-02,Mumbai,Cash On Delivery,Returned,Toor Dal 500g,Staples,68.0,612.0
+ORD2361,P032,8.0,2025-03-01,Chennai,Cash On Delivery,Delivered,Head & Shoulders 340ml,Personal Care,299.0,2392.0
+ORD1023,P012,0.0,2025-02-26,Chennai,Net Banking,Delivered,Bingo Mad Angles 90g,Snacks,35.0,0.0
+ORD2368,P026,7.0,2024-12-29,Pune,Credit Card,Delivered,Surf Excel 1kg,Household,195.0,1365.0
+ORD2750,P038,5.0,2024-12-26,Hyderabad,Debit Card,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,200.0
+ORD2573,P014,8.0,2025-02-15,Chennai,UPI,Delivered,Haldiram Bhujia 200g,Snacks,80.0,640.0
+ORD2858,P023,3.0,2024-12-09,Kolkata,UPI,Delivered,Potato 1kg,Vegetables,25.0,75.0
+ORD1402,P024,8.0,2025-01-11,Ahmedabad,Cash On Delivery,Delivered,Spinach 250g,Vegetables,20.0,160.0
+ORD1046,P028,2.0,2025-01-04,Pune,Credit Card,Returned,Harpic Power Plus 500ml,Household,115.0,230.0
+ORD2066,P039,7.0,2025-02-05,Pune,Net Banking,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,98.0
+ORD1549,P014,2.0,2025-02-08,Mumbai,Cash On Delivery,Cancelled,Haldiram Bhujia 200g,Snacks,80.0,160.0
+ORD2423,P009,0.0,2025-02-07,Mumbai,Cash On Delivery,Delivered,Amul Cheese Slices 200g,Dairy,135.0,0.0
+ORD1129,P018,4.0,2024-12-12,Kolkata,Net Banking,Delivered,Red Bull 250ml,Beverages,125.0,500.0
+ORD2838,P037,9.0,2024-12-27,Hyderabad,Debit Card,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,495.0
+ORD2575,P026,4.0,2025-02-18,Kolkata,UPI,Delivered,Surf Excel 1kg,Household,195.0,780.0
+ORD1905,P024,3.0,2025-02-12,Pune,Net Banking,Delivered,Spinach 250g,Vegetables,20.0,60.0
+ORD1848,P013,6.0,2024-12-02,Bangalore,Cash On Delivery,Delivered,Britannia Good Day 120g,Snacks,30.0,180.0
+ORD2163,P023,7.0,2025-02-19,Kolkata,Net Banking,Delivered,Potato 1kg,Vegetables,25.0,175.0
+ORD2490,P007,5.0,2024-12-23,Pune,UPI,Returned,Amul Butter 500g,Dairy,285.0,1425.0
+ORD2581,P020,8.0,2024-12-25,Bangalore,Debit Card,Cancelled,Nescafe Classic 50g,Beverages,185.0,1480.0
+ORD2459,P008,9.0,2025-02-21,Bangalore,Cash On Delivery,Returned,Mother Dairy Curd 400g,Dairy,48.0,432.0
+ORD1983,P002,7.0,2024-12-31,Chennai,Debit Card,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1925.0
+ORD2894,P013,10.0,2025-01-16,Kolkata,Net Banking,Delivered,Britannia Good Day 120g,Snacks,30.0,300.0
+ORD1461,P036,7.0,2025-01-23,Ahmedabad,Debit Card,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,98.0
+ORD2378,P022,0.0,2024-12-28,Pune,Cash On Delivery,Delivered,Onion 1kg,Vegetables,28.0,0.0
+ORD2743,P028,6.0,2025-01-02,Pune,Cash On Delivery,Cancelled,Harpic Power Plus 500ml,Household,115.0,690.0
+ORD1830,P020,10.0,2025-01-12,Delhi,UPI,Cancelled,Nescafe Classic 50g,Beverages,185.0,1850.0
+ORD2900,P039,8.0,2024-12-01,Mumbai,Debit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,112.0
+ORD1465,P100,10.0,2025-02-19,Ahmedabad,UPI,Delivered,,,,
+ORD2259,P016,3.0,2024-12-20,Pune,UPI,Delivered,Coca-Cola 750ml,Beverages,40.0,120.0
+ORD2825,P013,4.0,2025-01-11,Ahmedabad,Credit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,120.0
+ORD2301,P021,8.0,2024-12-01,Pune,Credit Card,Returned,Tomato 1kg,Vegetables,35.0,280.0
+ORD2009,P007,1.0,2024-12-21,Delhi,Debit Card,Delivered,Amul Butter 500g,Dairy,285.0,285.0
+ORD1338,P013,0.0,2025-01-03,Bangalore,Debit Card,Delivered,Britannia Good Day 120g,Snacks,30.0,0.0
+ORD1635,P039,4.0,2024-12-08,Pune,Credit Card,Returned,Sunfeast Yippee Noodles,Ready to Cook,14.0,56.0
+ORD2756,P032,10.0,2025-02-19,Chennai,UPI,Delivered,Head & Shoulders 340ml,Personal Care,299.0,2990.0
+ORD1959,P002,4.0,2024-12-28,Delhi,Cash On Delivery,Returned,Aashirvaad Atta 5kg,Staples,275.0,1100.0
+ORD2237,P016,0.0,2024-01-12,Delhi,UPI,Delivered,Coca-Cola 750ml,Beverages,40.0,0.0
+ORD1097,P022,2.0,2025-02-26,Pune,Debit Card,Delivered,Onion 1kg,Vegetables,28.0,56.0
+ORD1389,P018,1.0,2024-12-24,Hyderabad,Debit Card,Returned,Red Bull 250ml,Beverages,125.0,125.0
+ORD1558,P034,9.0,2025-02-10,Chennai,Cash On Delivery,Delivered,Dettol Handwash 250ml,Personal Care,89.0,801.0
+ORD1153,P015,3.0,2025-01-18,Hyderabad,Credit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,195.0
+ORD1015,P003,8.0,2025-02-23,Kolkata,Debit Card,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,1080.0
+ORD2254,P034,5.0,2024-12-24,Hyderabad,Cash On Delivery,Delivered,Dettol Handwash 250ml,Personal Care,89.0,445.0
+ORD1398,P101,2.0,2024-12-16,Chennai,Credit Card,Delivered,,,,
+ORD2543,P014,4.0,2025-01-16,Kolkata,Debit Card,Delivered,Haldiram Bhujia 200g,Snacks,80.0,320.0
+ORD1219,P011,9.0,2024-12-23,Mumbai,Cash On Delivery,Returned,Lay's Classic Salted 26g,Snacks,20.0,180.0
+ORD2680,P011,7.0,2025-02-28,Hyderabad,Credit Card,Returned,Lay's Classic Salted 26g,Snacks,20.0,140.0
+ORD1708,P039,3.0,2025-02-26,Kolkata,Debit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,42.0
+ORD2641,P019,2.0,2025-01-14,Pune,Net Banking,Cancelled,Tata Tea Premium 500g,Beverages,220.0,440.0
+ORD1473,P039,0.0,2025-01-14,Pune,Credit Card,Returned,Sunfeast Yippee Noodles,Ready to Cook,14.0,0.0
+ORD2987,P013,7.0,2025-03-02,Bangalore,UPI,Returned,Britannia Good Day 120g,Snacks,30.0,210.0
+ORD1175,P021,5.0,2025-01-01,Bangalore,Cash On Delivery,Delivered,Tomato 1kg,Vegetables,35.0,175.0
+ORD2596,P022,5.0,2024-12-30,Pune,Debit Card,Delivered,Onion 1kg,Vegetables,28.0,140.0
+ORD1554,P022,7.0,2024-12-31,Ahmedabad,Net Banking,Cancelled,Onion 1kg,Vegetables,28.0,196.0
+ORD1440,P008,6.0,2025-01-26,Pune,Cash On Delivery,Delivered,Mother Dairy Curd 400g,Dairy,48.0,288.0
+ORD2103,P015,2.0,2024-12-01,Pune,Cash On Delivery,Delivered,Parle-G Biscuits 800g,Snacks,65.0,130.0
+ORD2094,P016,2.0,2025-01-20,Mumbai,Cash On Delivery,Delivered,Coca-Cola 750ml,Beverages,40.0,80.0
+ORD1273,P016,0.0,2025-02-12,Ahmedabad,UPI,Returned,Coca-Cola 750ml,Beverages,40.0,0.0
+ORD1263,P007,2.0,2025-02-26,Mumbai,Debit Card,Delivered,Amul Butter 500g,Dairy,285.0,570.0
+ORD1931,P003,4.0,2024-12-13,Ahmedabad,Credit Card,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,540.0
+ORD2902,P025,0.0,2025-02-13,Delhi,UPI,Delivered,Capsicum 500g,Vegetables,45.0,0.0
+ORD1094,P004,10.0,2024-12-03,Pune,Credit Card,Returned,India Gate Basmati 1kg,Staples,110.0,1100.0
+ORD1835,P036,7.0,2024-12-28,Bangalore,Debit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,98.0
+ORD2218,P021,8.0,2025-01-03,Chennai,Net Banking,Returned,Tomato 1kg,Vegetables,35.0,280.0
+ORD2080,P039,4.0,2025-02-14,Hyderabad,Cash On Delivery,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,56.0
+ORD2441,P011,10.0,2025-01-05,Delhi,Net Banking,Delivered,Lay's Classic Salted 26g,Snacks,20.0,200.0
+ORD1730,P006,0.0,2025-11-01,Kolkata,Credit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,0.0
+ORD2630,P006,4.0,2025-02-17,Delhi,Debit Card,Cancelled,Amul Full Cream Milk 1L,Dairy,68.0,272.0
+ORD2380,P024,8.0,2025-01-21,Mumbai,Net Banking,Returned,Spinach 250g,Vegetables,20.0,160.0
+ORD2801,P021,8.0,2025-01-26,Mumbai,Cash On Delivery,Cancelled,Tomato 1kg,Vegetables,35.0,280.0
+ORD1754,P001,9.0,2025-02-01,Bangalore,Debit Card,Returned,Tata Salt 1kg,Staples,22.0,198.0
+ORD1492,P023,5.0,2025-01-22,Chennai,Debit Card,Cancelled,Potato 1kg,Vegetables,25.0,125.0
+ORD1997,P006,2.0,2025-02-24,Mumbai,Debit Card,Returned,Amul Full Cream Milk 1L,Dairy,68.0,136.0
+ORD1878,P033,1.0,2024-12-08,Chennai,Cash On Delivery,Returned,Colgate Strong Teeth 300g,Personal Care,129.0,129.0
+ORD2907,P008,4.0,2025-02-10,Delhi,UPI,Delivered,Mother Dairy Curd 400g,Dairy,48.0,192.0
+ORD1406,P008,8.0,2024-12-18,Mumbai,Credit Card,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,384.0
+ORD1723,P009,6.0,2024-12-24,Delhi,UPI,Delivered,Amul Cheese Slices 200g,Dairy,135.0,810.0
+ORD1512,P018,2.0,2025-02-02,Delhi,Credit Card,Delivered,Red Bull 250ml,Beverages,125.0,250.0
+ORD2387,P023,7.0,2025-02-22,Pune,Credit Card,Delivered,Potato 1kg,Vegetables,25.0,175.0
+ORD1823,P021,2.0,2025-02-21,Chennai,Debit Card,Delivered,Tomato 1kg,Vegetables,35.0,70.0
+MISSING_ORDER_ID,P006,2.0,2025-02-24,Bangalore,Debit Card,Returned,Amul Full Cream Milk 1L,Dairy,68.0,136.0
+ORD1869,P023,1.0,2024-12-22,Pune,Net Banking,Delivered,Potato 1kg,Vegetables,25.0,25.0
+ORD2199,P036,10.0,2025-02-04,Delhi,UPI,Returned,Maggi Noodles 70g,Ready to Cook,14.0,140.0
+ORD2621,P100,8.0,2025-03-01,Mumbai,Credit Card,Cancelled,,,,
+ORD2579,P018,4.0,2025-01-25,Ahmedabad,Cash On Delivery,Returned,Red Bull 250ml,Beverages,125.0,500.0
+ORD2126,P013,1.0,2025-01-15,Ahmedabad,Net Banking,Cancelled,Britannia Good Day 120g,Snacks,30.0,30.0
+ORD2362,P036,3.0,2024-12-19,Hyderabad,Cash On Delivery,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,42.0
+ORD1485,P003,4.0,2025-01-14,Pune,Cash On Delivery,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,540.0
+ORD2599,P017,2.0,2025-02-25,Kolkata,Credit Card,Delivered,Tropicana Orange 1L,Beverages,120.0,240.0
+ORD2660,P015,7.0,2024-12-02,Hyderabad,Cash On Delivery,Delivered,Parle-G Biscuits 800g,Snacks,65.0,455.0
+ORD2185,P030,3.0,2025-01-18,Bangalore,UPI,Cancelled,Lizol Disinfectant 1L,Household,175.0,525.0
+ORD1748,P008,2.0,2025-02-03,Bangalore,Credit Card,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,96.0
+ORD2635,P017,5.0,2025-02-22,Chennai,UPI,Delivered,Tropicana Orange 1L,Beverages,120.0,600.0
+MISSING_ORDER_ID,P031,7.0,2025-02-15,Mumbai,Credit Card,Delivered,Dove Soap 100g,Personal Care,55.0,385.0
+ORD1225,P039,1.0,2024-12-13,Hyderabad,Credit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,14.0
+ORD1320,P013,8.0,2025-01-05,Hyderabad,Net Banking,Returned,Britannia Good Day 120g,Snacks,30.0,240.0
+ORD2442,P007,10.0,2025-02-13,Delhi,Cash On Delivery,Delivered,Amul Butter 500g,Dairy,285.0,2850.0
+ORD2852,P023,9.0,2024-12-11,Kolkata,Debit Card,Delivered,Potato 1kg,Vegetables,25.0,225.0
+ORD1815,P011,1.0,2025-01-20,Ahmedabad,Cash On Delivery,Delivered,Lay's Classic Salted 26g,Snacks,20.0,20.0
+ORD2393,P002,5.0,2025-01-11,Chennai,Net Banking,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1375.0
+ORD1643,P001,10.0,2025-10-02,Ahmedabad,UPI,Delivered,Tata Salt 1kg,Staples,22.0,220.0
+ORD1641,P033,2.0,2025-01-18,Chennai,Cash On Delivery,Delivered,Colgate Strong Teeth 300g,Personal Care,129.0,258.0
+ORD2084,P031,5.0,2025-02-04,Delhi,Cash On Delivery,Cancelled,Dove Soap 100g,Personal Care,55.0,275.0
+ORD1365,P040,4.0,2025-01-26,Bangalore,Cash On Delivery,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,340.0
+ORD2224,P036,10.0,2024-12-03,Bangalore,Net Banking,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,140.0
+ORD2436,P030,7.0,2025-02-18,Bangalore,Cash On Delivery,Cancelled,Lizol Disinfectant 1L,Household,175.0,1225.0
+ORD1886,P003,4.0,2024-08-12,Ahmedabad,Net Banking,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,540.0
+ORD2113,P040,4.0,2024-06-12,Delhi,Cash On Delivery,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,340.0
+ORD2960,P004,9.0,2025-01-28,Pune,Net Banking,Delivered,India Gate Basmati 1kg,Staples,110.0,990.0
+ORD1069,P036,3.0,2025-02-18,Hyderabad,Cash On Delivery,Returned,Maggi Noodles 70g,Ready to Cook,14.0,42.0
+ORD2177,P011,0.0,2024-12-22,Hyderabad,Debit Card,Returned,Lay's Classic Salted 26g,Snacks,20.0,0.0
+ORD1553,P039,2.0,2024-12-24,Mumbai,UPI,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,28.0
+ORD2324,P001,7.0,2025-01-14,Bangalore,UPI,Returned,Tata Salt 1kg,Staples,22.0,154.0
+ORD2620,P036,0.0,2024-12-28,Kolkata,Net Banking,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,0.0
+ORD2174,P039,6.0,2025-02-21,Kolkata,Credit Card,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,84.0
+ORD2940,P018,4.0,2025-01-14,Kolkata,Cash On Delivery,Delivered,Red Bull 250ml,Beverages,125.0,500.0
+ORD1785,P014,0.0,2025-01-26,Mumbai,Credit Card,Delivered,Haldiram Bhujia 200g,Snacks,80.0,0.0
+ORD1073,P011,3.0,2025-01-26,Mumbai,Net Banking,Delivered,Lay's Classic Salted 26g,Snacks,20.0,60.0
+ORD1898,P005,3.0,2024-12-10,Pune,Cash On Delivery,Returned,Toor Dal 500g,Staples,68.0,204.0
+ORD1215,P006,9.0,2025-01-05,Delhi,UPI,Returned,Amul Full Cream Milk 1L,Dairy,68.0,612.0
+ORD2553,P031,1.0,2024-12-31,Chennai,UPI,Delivered,Dove Soap 100g,Personal Care,55.0,55.0
+ORD1081,P006,0.0,2024-12-17,Chennai,Credit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,0.0
+ORD2734,P022,1.0,2025-01-10,Hyderabad,UPI,Delivered,Onion 1kg,Vegetables,28.0,28.0
+ORD2350,P021,9.0,2025-01-11,Chennai,Credit Card,Delivered,Tomato 1kg,Vegetables,35.0,315.0
+ORD1064,P012,4.0,2025-02-08,Kolkata,Cash On Delivery,Returned,Bingo Mad Angles 90g,Snacks,35.0,140.0
+ORD2389,P023,4.0,2025-01-14,Chennai,Cash On Delivery,Cancelled,Potato 1kg,Vegetables,25.0,100.0
+ORD2262,P040,0.0,2025-02-20,Bangalore,Credit Card,Cancelled,Haldiram Dal Makhani 300g,Ready to Cook,85.0,0.0
+ORD1713,P039,1.0,2025-02-12,Mumbai,Debit Card,Returned,Sunfeast Yippee Noodles,Ready to Cook,14.0,14.0
+ORD1943,P026,2.0,2025-01-11,Hyderabad,Net Banking,Delivered,Surf Excel 1kg,Household,195.0,390.0
+ORD1160,P036,8.0,2024-12-28,Hyderabad,UPI,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,112.0
+ORD1040,P023,1.0,2024-12-04,Kolkata,Net Banking,Delivered,Potato 1kg,Vegetables,25.0,25.0
+ORD1207,P023,2.0,2025-09-01,Kolkata,Credit Card,Delivered,Potato 1kg,Vegetables,25.0,50.0
+ORD1796,P023,10.0,2025-01-23,Delhi,Net Banking,Cancelled,Potato 1kg,Vegetables,25.0,250.0
+ORD2689,P002,6.0,2024-12-10,Kolkata,Cash On Delivery,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1650.0
+ORD2247,P014,1.0,2024-12-13,Bangalore,Credit Card,Delivered,Haldiram Bhujia 200g,Snacks,80.0,80.0
+ORD1392,P036,7.0,2025-02-07,Pune,Cash On Delivery,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,98.0
+ORD1053,P020,7.0,2025-01-27,Ahmedabad,Debit Card,Returned,Nescafe Classic 50g,Beverages,185.0,1295.0
+ORD1946,P030,5.0,2024-12-18,Kolkata,Credit Card,Cancelled,Lizol Disinfectant 1L,Household,175.0,875.0
+ORD1252,P002,5.0,2025-01-05,Pune,Debit Card,Delivered,Aashirvaad Atta 5kg,Staples,275.0,1375.0
+ORD1076,P004,9.0,2024-12-30,Ahmedabad,UPI,Cancelled,India Gate Basmati 1kg,Staples,110.0,990.0
+ORD2570,P029,0.0,2025-01-01,Hyderabad,Credit Card,Delivered,Colin Glass Cleaner 500ml,Household,95.0,0.0
+ORD2463,P039,10.0,2025-01-13,Mumbai,Net Banking,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,140.0
+ORD1581,P035,8.0,2025-02-13,Ahmedabad,Credit Card,Cancelled,Himalaya Face Wash 100ml,Personal Care,105.0,840.0
+ORD2923,P010,3.0,2025-02-12,Bangalore,UPI,Cancelled,Nandini Paneer 200g,Dairy,90.0,270.0
+ORD2023,P015,3.0,2025-01-25,Delhi,Net Banking,Delivered,Parle-G Biscuits 800g,Snacks,65.0,195.0
+ORD1444,P009,10.0,2025-01-25,Hyderabad,Net Banking,Returned,Amul Cheese Slices 200g,Dairy,135.0,1350.0
+ORD2460,P007,2.0,2025-01-06,Kolkata,Credit Card,Delivered,Amul Butter 500g,Dairy,285.0,570.0
+ORD2062,P038,4.0,2024-12-22,Hyderabad,UPI,Returned,Knorr Soup Tomato 44g,Ready to Cook,40.0,160.0
+ORD1086,P025,2.0,2025-01-30,Delhi,UPI,Returned,Capsicum 500g,Vegetables,45.0,90.0
+ORD1697,P010,0.0,2025-02-11,Mumbai,Net Banking,Returned,Nandini Paneer 200g,Dairy,90.0,0.0
+ORD2172,P040,2.0,2024-12-15,Kolkata,Net Banking,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,170.0
+ORD1655,P028,7.0,2025-09-02,Ahmedabad,UPI,Returned,Harpic Power Plus 500ml,Household,115.0,805.0
+ORD2462,P014,5.0,2024-12-21,Kolkata,Net Banking,Returned,Haldiram Bhujia 200g,Snacks,80.0,400.0
+ORD2139,P013,5.0,2025-01-13,Delhi,Debit Card,Cancelled,Britannia Good Day 120g,Snacks,30.0,150.0
+ORD1255,P037,4.0,2025-02-26,Pune,UPI,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,220.0
+ORD1596,P035,7.0,2025-01-23,Hyderabad,Credit Card,Returned,Himalaya Face Wash 100ml,Personal Care,105.0,735.0
+ORD1503,P022,6.0,2025-01-11,Chennai,Credit Card,Delivered,Onion 1kg,Vegetables,28.0,168.0
+ORD2421,P035,4.0,2024-12-06,Chennai,Net Banking,Delivered,Himalaya Face Wash 100ml,Personal Care,105.0,420.0
+ORD2681,P027,0.0,2025-02-13,Delhi,UPI,Delivered,Vim Dishwash Bar 200g,Household,35.0,0.0
+ORD2652,P018,3.0,2025-01-19,Kolkata,Credit Card,Returned,Red Bull 250ml,Beverages,125.0,375.0
+ORD2658,P021,4.0,2025-02-16,Chennai,Debit Card,Returned,Tomato 1kg,Vegetables,35.0,140.0
+ORD2476,P036,5.0,2025-01-25,Delhi,Debit Card,Cancelled,Maggi Noodles 70g,Ready to Cook,14.0,70.0
+ORD2002,P031,1.0,2025-01-05,Bangalore,Debit Card,Returned,Dove Soap 100g,Personal Care,55.0,55.0
+ORD2209,P026,8.0,2024-12-29,Kolkata,Cash On Delivery,Returned,Surf Excel 1kg,Household,195.0,1560.0
+ORD2372,P027,3.0,2024-03-12,Delhi,Net Banking,Delivered,Vim Dishwash Bar 200g,Household,35.0,105.0
+ORD2010,P100,7.0,2024-12-18,Pune,Debit Card,Delivered,,,,
+ORD2495,P014,5.0,2024-12-19,Bangalore,UPI,Delivered,Haldiram Bhujia 200g,Snacks,80.0,400.0
+ORD1522,P037,0.0,2024-12-24,Hyderabad,Credit Card,Delivered,MTR Upma Mix 200g,Ready to Cook,55.0,0.0
+ORD2468,P037,4.0,2025-01-03,Pune,UPI,Cancelled,MTR Upma Mix 200g,Ready to Cook,55.0,220.0
+ORD2298,P021,1.0,2025-01-21,Bangalore,Cash On Delivery,Cancelled,Tomato 1kg,Vegetables,35.0,35.0
+ORD1911,P019,4.0,2024-12-18,Ahmedabad,UPI,Delivered,Tata Tea Premium 500g,Beverages,220.0,880.0
+ORD2215,P031,3.0,2024-12-28,Bangalore,UPI,Delivered,Dove Soap 100g,Personal Care,55.0,165.0
+MISSING_ORDER_ID,P028,9.0,2025-01-08,Mumbai,Credit Card,Delivered,Harpic Power Plus 500ml,Household,115.0,1035.0
+ORD1821,P001,10.0,2025-01-05,Ahmedabad,Credit Card,Delivered,Tata Salt 1kg,Staples,22.0,220.0
+ORD1516,P006,3.0,2025-01-21,Delhi,UPI,Returned,Amul Full Cream Milk 1L,Dairy,68.0,204.0
+ORD1209,P004,2.0,2024-12-04,Pune,Cash On Delivery,Delivered,India Gate Basmati 1kg,Staples,110.0,220.0
+ORD1953,P038,3.0,2024-12-16,Chennai,Debit Card,Delivered,Knorr Soup Tomato 44g,Ready to Cook,40.0,120.0
+MISSING_ORDER_ID,P015,10.0,2024-12-27,Kolkata,Cash On Delivery,Returned,Parle-G Biscuits 800g,Snacks,65.0,650.0
+ORD1616,P018,7.0,2025-02-27,Pune,UPI,Cancelled,Red Bull 250ml,Beverages,125.0,875.0
+ORD1004,P023,4.0,2025-01-16,Hyderabad,UPI,Delivered,Potato 1kg,Vegetables,25.0,100.0
+ORD1910,P024,1.0,2024-12-30,Delhi,Cash On Delivery,Returned,Spinach 250g,Vegetables,20.0,20.0
+ORD1619,P037,6.0,2024-12-12,Delhi,Net Banking,Cancelled,MTR Upma Mix 200g,Ready to Cook,55.0,330.0
+ORD2307,P033,4.0,2024-12-24,Bangalore,Debit Card,Cancelled,Colgate Strong Teeth 300g,Personal Care,129.0,516.0
+ORD2971,P018,2.0,2024-12-17,Chennai,Credit Card,Delivered,Red Bull 250ml,Beverages,125.0,250.0
+ORD2612,P027,1.0,2024-12-15,Kolkata,Cash On Delivery,Delivered,Vim Dishwash Bar 200g,Household,35.0,35.0
+ORD2342,P027,2.0,2025-02-02,Pune,Credit Card,Cancelled,Vim Dishwash Bar 200g,Household,35.0,70.0
+ORD2508,P008,10.0,2025-02-26,Ahmedabad,Credit Card,Returned,Mother Dairy Curd 400g,Dairy,48.0,480.0
+ORD2519,P015,1.0,2025-01-11,Hyderabad,Debit Card,Delivered,Parle-G Biscuits 800g,Snacks,65.0,65.0
+ORD1438,P023,3.0,2024-12-27,Chennai,UPI,Delivered,Potato 1kg,Vegetables,25.0,75.0
+ORD1489,P032,2.0,2025-01-30,Kolkata,Credit Card,Delivered,Head & Shoulders 340ml,Personal Care,299.0,598.0
+ORD1344,P001,1.0,2025-01-01,Kolkata,Cash On Delivery,Delivered,Tata Salt 1kg,Staples,22.0,22.0
+ORD1841,P001,1.0,2025-02-24,Kolkata,Cash On Delivery,Returned,Tata Salt 1kg,Staples,22.0,22.0
+ORD1397,P017,5.0,2024-12-06,Delhi,Net Banking,Cancelled,Tropicana Orange 1L,Beverages,120.0,600.0
+ORD2591,P016,8.0,2025-01-29,Ahmedabad,Cash On Delivery,Delivered,Coca-Cola 750ml,Beverages,40.0,320.0
+ORD1241,P007,7.0,2024-12-25,Bangalore,UPI,Delivered,Amul Butter 500g,Dairy,285.0,1995.0
+ORD2312,P003,5.0,2025-02-18,Bangalore,Cash On Delivery,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,675.0
+ORD2287,P025,2.0,2025-02-24,Pune,Credit Card,Cancelled,Capsicum 500g,Vegetables,45.0,90.0
+ORD1538,P020,9.0,2024-12-19,Kolkata,Cash On Delivery,Cancelled,Nescafe Classic 50g,Beverages,185.0,1665.0
+ORD2862,P007,4.0,2025-02-21,Chennai,Debit Card,Returned,Amul Butter 500g,Dairy,285.0,1140.0
+ORD2584,P006,10.0,2024-12-21,Hyderabad,Debit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,680.0
+ORD2088,P006,6.0,2025-02-02,Ahmedabad,Cash On Delivery,Cancelled,Amul Full Cream Milk 1L,Dairy,68.0,408.0
+ORD2864,P034,9.0,2024-12-28,Kolkata,Cash On Delivery,Returned,Dettol Handwash 250ml,Personal Care,89.0,801.0
+ORD2839,P033,7.0,2025-01-19,Hyderabad,Net Banking,Returned,Colgate Strong Teeth 300g,Personal Care,129.0,903.0
+ORD2613,P035,5.0,2024-12-07,Delhi,Cash On Delivery,Cancelled,Himalaya Face Wash 100ml,Personal Care,105.0,525.0
+ORD1319,P040,4.0,2025-01-21,Pune,Cash On Delivery,Delivered,Haldiram Dal Makhani 300g,Ready to Cook,85.0,340.0
+ORD1091,P018,9.0,2025-01-26,Kolkata,Debit Card,Delivered,Red Bull 250ml,Beverages,125.0,1125.0
+ORD1825,P001,9.0,2025-02-27,Hyderabad,Net Banking,Cancelled,Tata Salt 1kg,Staples,22.0,198.0
+ORD1838,P026,1.0,2025-01-02,Chennai,UPI,Returned,Surf Excel 1kg,Household,195.0,195.0
+ORD2339,P036,8.0,2025-02-23,Delhi,Net Banking,Delivered,Maggi Noodles 70g,Ready to Cook,14.0,112.0
+ORD1201,P001,4.0,2025-02-22,Bangalore,Cash On Delivery,Delivered,Tata Salt 1kg,Staples,22.0,88.0
+ORD2028,P039,2.0,2024-12-25,Mumbai,UPI,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,28.0
+ORD2901,P006,0.0,2024-12-19,Delhi,Credit Card,Delivered,Amul Full Cream Milk 1L,Dairy,68.0,0.0
+ORD1742,P024,9.0,2025-01-27,Pune,Debit Card,Delivered,Spinach 250g,Vegetables,20.0,180.0
+ORD2000,P031,4.0,2025-10-02,Pune,Net Banking,Cancelled,Dove Soap 100g,Personal Care,55.0,220.0
+ORD2706,P022,9.0,2025-01-17,Kolkata,Credit Card,Delivered,Onion 1kg,Vegetables,28.0,252.0
+ORD1618,P022,7.0,2024-12-11,Hyderabad,Cash On Delivery,Delivered,Onion 1kg,Vegetables,28.0,196.0
+ORD2225,P023,8.0,2024-12-26,Mumbai,Net Banking,Delivered,Potato 1kg,Vegetables,25.0,200.0
+ORD2530,P008,1.0,2024-12-19,Delhi,Net Banking,Delivered,Mother Dairy Curd 400g,Dairy,48.0,48.0
+ORD1996,P010,5.0,2024-12-26,Mumbai,Cash On Delivery,Delivered,Nandini Paneer 200g,Dairy,90.0,450.0
+ORD1705,P014,8.0,2025-02-11,Kolkata,UPI,Delivered,Haldiram Bhujia 200g,Snacks,80.0,640.0
+ORD2714,P017,6.0,2024-12-07,Delhi,Credit Card,Returned,Tropicana Orange 1L,Beverages,120.0,720.0
+ORD2983,P028,3.0,2025-02-12,Pune,Net Banking,Delivered,Harpic Power Plus 500ml,Household,115.0,345.0
+ORD2610,P039,0.0,2025-01-27,Mumbai,Cash On Delivery,Delivered,Sunfeast Yippee Noodles,Ready to Cook,14.0,0.0
+ORD2193,P008,6.0,2024-12-07,Chennai,UPI,Cancelled,Mother Dairy Curd 400g,Dairy,48.0,288.0
+ORD2536,P025,0.0,2025-02-14,Kolkata,Debit Card,Delivered,Capsicum 500g,Vegetables,45.0,0.0
+ORD2381,P016,10.0,2025-01-19,Mumbai,Cash On Delivery,Returned,Coca-Cola 750ml,Beverages,40.0,400.0
+ORD2588,P037,0.0,2025-01-23,Mumbai,Cash On Delivery,Returned,MTR Upma Mix 200g,Ready to Cook,55.0,0.0
+ORD2709,P033,10.0,2024-12-01,Kolkata,Cash On Delivery,Cancelled,Colgate Strong Teeth 300g,Personal Care,129.0,1290.0
+ORD1037,P003,9.0,2025-01-06,Hyderabad,Debit Card,Delivered,Fortune Sunflower Oil 1L,Staples,135.0,1215.0
+ORD2132,P039,10.0,2024-12-15,Ahmedabad,Cash On Delivery,Returned,Sunfeast Yippee Noodles,Ready to Cook,14.0,140.0
+ORD1716,P016,4.0,2025-02-13,Mumbai,Debit Card,Returned,Coca-Cola 750ml,Beverages,40.0,160.0
+ORD1764,P011,7.0,2024-12-13,Ahmedabad,Debit Card,Cancelled,Lay's Classic Salted 26g,Snacks,20.0,140.0
